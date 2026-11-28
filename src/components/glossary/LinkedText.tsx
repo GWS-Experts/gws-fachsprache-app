@@ -76,7 +76,7 @@ function TermPopup({ term, preview, onClose }: { term: LinkedTerm; preview: bool
   }
 
   return (
-    <div className="fixed inset-x-0 bottom-0 z-50 p-3 pb-20 sm:pb-6" role="dialog" aria-modal="false" aria-labelledby="term-popup-title">
+    <div className="fixed inset-x-0 bottom-0 z-50 p-3 pb-32 xl:pb-6" role="dialog" aria-modal="false" aria-labelledby="term-popup-title">
       <div className="card mx-auto max-w-lg space-y-2 border-accent shadow-xl">
         <div className="flex items-start justify-between gap-3">
           <div>

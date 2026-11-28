@@ -16,7 +16,7 @@ export function NavLinks({ items, variant }: { items: NavItem[]; variant: "top" 
           <li key={item.href}>
             <Link
               href={item.href}
-              className={`relative rounded-md px-3 py-2 text-sm font-semibold ${isActive(item) ? "bg-primary-light text-primary" : "text-ink hover:text-primary"}`}
+              className={`relative whitespace-nowrap rounded-md px-2.5 py-2 text-sm font-semibold ${isActive(item) ? "bg-primary-light text-primary" : "text-ink hover:text-primary"}`}
             >
               {item.label}
               {item.badge ? <span className="badge ml-1.5 bg-accent text-white">{item.badge}</span> : null}
@@ -27,13 +27,20 @@ export function NavLinks({ items, variant }: { items: NavItem[]; variant: "top" 
     );
   }
 
+  // Auf dem Handy zweizeilig: die Menüpunkte werden auf zwei Reihen verteilt,
+  // damit jede Spalte breit genug für die Bezeichnung ist (keine Überlappung).
+  const columns = items.length > 5 ? Math.ceil(items.length / 2) : items.length;
+
   return (
-    <ul className="grid" style={{ gridTemplateColumns: `repeat(${items.length}, minmax(0, 1fr))` }}>
+    <ul className="grid gap-y-1 px-1 pt-1" style={{ gridTemplateColumns: `repeat(${columns}, minmax(0, 1fr))` }}>
       {items.map((item) => (
-        <li key={item.href}>
-          <Link href={item.href} className={`relative flex flex-col items-center gap-0.5 py-2 text-[11px] font-semibold ${isActive(item) ? "text-primary" : "text-muted"}`}>
+        <li key={item.href} className="min-w-0">
+          <Link
+            href={item.href}
+            className={`relative flex flex-col items-center gap-0.5 rounded-md px-0.5 py-1.5 text-center text-[11px] font-semibold leading-tight ${isActive(item) ? "bg-primary-light text-primary" : "text-muted"}`}
+          >
             <span aria-hidden className="text-lg leading-none">{item.icon}</span>
-            {item.label}
+            <span className="block w-full hyphens-auto break-words">{item.label}</span>
             {item.badge ? <span className="absolute right-1/4 top-1 h-2 w-2 rounded-full bg-accent" /> : null}
           </Link>
         </li>
