@@ -46,6 +46,11 @@ SPEAKER_VOICES = {
     "Frau Roth": "ramona", "Ahmed": "thorsten", "Lea": "kerstin", "Herr Brenner": "karlsson",
     "Frau Lorenz": "ramona", "Frau Becker": "ramona", "Herr Vogel": "karlsson", "Herr Graf": "karlsson",
     "Herr Huber": "karlsson", "Frau Hansen": "ramona",
+    # Probeprüfungen 2 und 3
+    "Dr. Fuchs": "karlsson", "Herr Becker": "thorsten",
+    "Pflegerin Maria": "kerstin", "Herr Koch": "thorsten", "Frau Koch": "ramona",
+    "Frau Petersen": "ramona", "Frau Lehmann": "ramona", "Pfleger Jan": "thorsten",
+    "Pflegerin Lena": "kerstin", "Frau Schuster": "ramona",
 }
 # Einzelsprecher (Hörtexte ohne Sprecherangabe) pro Datei.
 NARRATOR = {"m2-meldung-arzt": "thorsten", "m3-muendliche-uebergabe": "ramona"}

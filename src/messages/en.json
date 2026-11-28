@@ -535,8 +535,8 @@
     "remindEmail": "Also remind me by email"
   },
   "exam": {
-    "title": "Mock exam",
-    "intro": "Test yourself under real conditions: all parts in a row, with time limits and a results report at the end.",
+    "title": "Mock exams",
+    "intro": "Test yourself under real conditions: all parts in a row, with time limits and a results report at the end. Each mock exam has its own cases, texts and recordings. Choose one; your results are shown with each exam.",
     "empty": "No mock exam available yet.",
     "minutes": "{count} minutes",
     "minutesShort": "{count} min",

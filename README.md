@@ -38,6 +38,7 @@ Die Logins (Supabase Auth) teilen sich beide Apps; Zugang zur Trainings-App hat 
 - `supabase/seed/fsp_pruefungsthemen.sql` – 7 weitere Module (Pflegeprozess, Medikamentenmanagement, Schmerzmanagement,
   Expertenstandards, Ethik/Recht/Schweigepflicht, Beschwerden und Deeskalation, Hörtraining Umgangssprache und schnelles Sprechen) mit 43 Lektionen
 - `supabase/seed/fsp_probepruefung.sql` – Probeprüfung 1 mit 10 Teilen (benötigt Migration `20261120220000_fsp_exams.sql`)
+- `supabase/seed/fsp_probepruefung_2_3.sql` – Probeprüfungen 2 (Innere Medizin/Kardiologie) und 3 (Geriatrie/Neurologie), gleicher Aufbau mit neuen Fällen und Hörtexten (`public/audio/pp2-*`, `pp3-*`)
 - `supabase/seed/fsp_audio_beispielinhalte.sql` – verknüpft die Beispiellektionen mit den fertigen Audiodateien
 - `supabase/seed/fsp_fachbegriffe.sql` – Fachwortschatz Pflege (1.920 Begriffe in 27 Themen, u. a. Patientensprache und Redemittel) für Glossar und Vokabeltrainer; Quelle: `supabase/seed/fachbegriffe/*.txt`, neu erzeugen mit `node scripts/build-fachbegriffe-seed.mjs supabase/seed/fachbegriffe supabase/seed/fsp_fachbegriffe.sql`
 
