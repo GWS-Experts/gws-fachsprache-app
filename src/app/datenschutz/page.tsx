@@ -78,6 +78,10 @@ export default function PrivacyPage() {
           Gesprächsbeiträge und das Übungsszenario übermittelt, damit die KI antworten und das Gespräch
           auswerten kann – ebenfalls ohne deinen Namen oder deine E-Mail-Adresse. Die Auswertung ist
           eine Lernhilfe und hat keine Folgen für deinen Vertrag oder deine Prüfung.
+          Ebenso im Schreibtraining (Übergabe und Pflegebericht): Wenn du einen Text abgibst, werden
+          dein Text und das Fallbeispiel übermittelt, damit die KI ihn sofort korrigiert – ohne deinen
+          Namen oder deine E-Mail-Adresse. Bitte schreib dort keine echten Patientendaten, sondern nur
+          die Angaben aus dem Fallbeispiel.
         </li>
       </ul>
       <p>

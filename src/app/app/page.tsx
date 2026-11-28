@@ -9,6 +9,7 @@ import { getStudyOverview } from "@/lib/study-data";
 import { InstallApp } from "@/components/pwa/InstallApp";
 import { MistakeCard } from "@/components/mistakes/MistakeCard";
 import { TalkCard } from "@/components/talk/TalkCard";
+import { WriteCard } from "@/components/write/WriteCard";
 
 export default async function LearnPage() {
   const profile = await requireCustomer();
@@ -38,6 +39,8 @@ export default async function LearnPage() {
       <MistakeCard userId={profile.id} />
 
       <TalkCard />
+
+      <WriteCard />
 
       {stats.modules.length === 0 ? (
         <p className="card text-muted">{t("empty")}</p>
