@@ -15,6 +15,7 @@ import { DeleteCustomerForm } from "@/components/privacy/DeleteCustomerForm";
 import { StaffMistakes } from "@/components/mistakes/StaffMistakes";
 import { StaffRoleplays } from "@/components/talk/StaffRoleplays";
 import { StaffReports } from "@/components/write/StaffReports";
+import { StaffLiveBookings } from "@/components/live/StaffLiveBookings";
 
 export default async function CustomerDetailPage({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
@@ -53,6 +54,7 @@ export default async function CustomerDetailPage({ params }: { params: Promise<{
       {customer.role === "customer" && <StaffMistakes customerId={customer.id} />}
       {customer.role === "customer" && <StaffRoleplays customerId={customer.id} />}
       {customer.role === "customer" && <StaffReports customerId={customer.id} />}
+      {customer.role === "customer" && <StaffLiveBookings customerId={customer.id} />}
       <section className="space-y-3">
         <h2 className="text-xl font-bold text-primary">{t("submissions")}</h2>
         <FeedbackList submissions={stats.submissions} />

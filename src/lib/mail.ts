@@ -13,11 +13,13 @@ export interface MailOptions {
   html?: string;
   /** Optional: Abbestellen-Link (Kopfzeile List-Unsubscribe mit Ein-Klick-Abmeldung, RFC 8058). */
   unsubscribeUrl?: string;
+  /** Optional: Anhänge, z. B. eine Kalenderdatei (.ics). */
+  attachments?: { filename: string; content: string; contentType: string }[];
 }
 
 // Verschickt eine E-Mail über SMTP. Ohne SMTP-Konfiguration wird nichts
 // verschickt und false zurückgegeben.
-export async function sendMail({ to, subject, text, html, unsubscribeUrl }: MailOptions) {
+export async function sendMail({ to, subject, text, html, unsubscribeUrl, attachments }: MailOptions) {
   if (!mailConfigured()) return false;
   const port = Number(process.env.SMTP_PORT ?? 465);
   const transporter = nodemailer.createTransport({
@@ -33,6 +35,7 @@ export async function sendMail({ to, subject, text, html, unsubscribeUrl }: Mail
       subject,
       text,
       ...(html ? { html } : {}),
+      ...(attachments?.length ? { attachments } : {}),
       ...(unsubscribeUrl
         ? { list: { unsubscribe: unsubscribeUrl }, headers: { "List-Unsubscribe-Post": "List-Unsubscribe=One-Click" } }
         : {}),
