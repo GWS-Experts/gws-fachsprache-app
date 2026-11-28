@@ -43,9 +43,14 @@ SPEAKER_VOICES = {
     "Herr Kaya": "karlsson", "Jonas": "thorsten", "Kollegin": "ramona",
     "Ansage": "kerstin", "Herr Brandt": "thorsten", "Frau Dr. Lindner": "ramona", "Herr Wagner": "karlsson",
     "Dr. Peters": "karlsson", "Herr Lorenz": "thorsten", "Ana": "kerstin",
+    "Frau Roth": "ramona", "Ahmed": "thorsten", "Lea": "kerstin", "Herr Brenner": "karlsson",
+    "Frau Lorenz": "ramona", "Frau Becker": "ramona", "Herr Vogel": "karlsson", "Herr Graf": "karlsson",
+    "Herr Huber": "karlsson", "Frau Hansen": "ramona",
 }
 # Einzelsprecher (Hörtexte ohne Sprecherangabe) pro Datei.
 NARRATOR = {"m2-meldung-arzt": "thorsten", "m3-muendliche-uebergabe": "ramona"}
+# Absichtlich schneller gesprochene Hörtexte (Hörtraining schnelles Sprechen). <1 = schneller.
+FILE_SPEED = {"m15-herr-huber": 0.82, "m15-schnelle-uebergabe": 0.78, "m15-anrufbeantworter": 0.8}
 
 LESSON_RE = re.compile(r"\('(2\d{7}-[0-9a-f-]+)',\s*'[^']+',\s*'(\w+)',.*?\$j\$(.*?)\$j\$::jsonb", re.S)
 EXTRA_RE = re.compile(r"\('(2\d{7}-[0-9a-f-]+)',\s*'(/audio/[^']+\.mp3)'\)")
@@ -134,7 +139,7 @@ def main():
 
     OUT.mkdir(parents=True, exist_ok=True)
     loaded = {}
-    config = SynthesisConfig(length_scale=args.length_scale)
+    default_config = SynthesisConfig(length_scale=args.length_scale)
     for name, lines in sorted(jobs.items()):
         if args.only and name != args.only:
             continue
@@ -143,6 +148,7 @@ def main():
             print(f"überspringe {target.name} (existiert)")
             continue
         voices = assign_voices(lines, name)
+        config = SynthesisConfig(length_scale=FILE_SPEED[name]) if name in FILE_SPEED else default_config
         print(f"{target.name}: {len(lines)} Zeilen, Stimmen {voices}")
         with tempfile.TemporaryDirectory() as tmp:
             parts = []
