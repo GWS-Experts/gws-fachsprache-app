@@ -37,13 +37,13 @@ export default async function ContentPage() {
         </div>
         <span className="text-primary" aria-hidden>→</span>
       </Link>
-      <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      <ul className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {modules.map((m) => (
           <li key={m.id}>
             <Link href={`/admin/content/${m.id}`} className="card flex h-full flex-col hover:border-primary">
               <div className="flex items-start justify-between gap-2">
-                <h2 className="font-bold text-primary">{m.title_de}</h2>
-                <span className={`badge ${m.published ? "bg-success-light text-success" : "bg-page text-muted"}`}>{m.published ? t("published") : t("draft")}</span>
+                <h2 className="min-w-0 flex-1 font-bold break-words hyphens-auto text-primary">{m.title_de}</h2>
+                <span className={`badge shrink-0 ${m.published ? "bg-success-light text-success" : "bg-page text-muted"}`}>{m.published ? t("published") : t("draft")}</span>
               </div>
               <p className="mt-1 flex-1 text-sm text-muted">{m.description_de}</p>
               <p className="mt-3 text-xs font-semibold text-muted">{t("lessonCount", { count: lessons.filter((l) => l.module_id === m.id).length })}</p>
