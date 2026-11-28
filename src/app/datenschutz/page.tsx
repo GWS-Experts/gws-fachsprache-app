@@ -74,6 +74,10 @@ export default function PrivacyPage() {
           Schreibübung und die Aufgabenstellung übermittelt – ohne deinen Namen oder deine
           E-Mail-Adresse. Der Vorschlag wird von GWS geprüft, bevor du ihn als Feedback erhältst; es
           findet keine automatisierte Entscheidung im Sinne von Art. 22 DSGVO statt.
+          Außerdem für das Gesprächstraining mit KI: Wenn du ein Übungsgespräch führst, werden deine
+          Gesprächsbeiträge und das Übungsszenario übermittelt, damit die KI antworten und das Gespräch
+          auswerten kann – ebenfalls ohne deinen Namen oder deine E-Mail-Adresse. Die Auswertung ist
+          eine Lernhilfe und hat keine Folgen für deinen Vertrag oder deine Prüfung.
         </li>
       </ul>
       <p>
@@ -93,6 +97,13 @@ export default function PrivacyPage() {
         Zum Vorlesen von Übungstexten nutzt die App die Sprachausgabe deines Browsers. Je nach Browser
         kann dabei der vorzulesende Übungstext an den Browser-Anbieter (z. B. Google, Microsoft, Apple)
         übermittelt werden. Es handelt sich um Lerninhalte, nicht um deine persönlichen Daten.
+      </p>
+      <p>
+        Im Gesprächstraining mit KI kannst du deine Antworten sprechen statt tippen. Dafür nutzt die
+        App die Spracherkennung deines Browsers. Je nach Browser wird deine Sprache dabei vom
+        Browser-Anbieter (z. B. Google bei Chrome, Microsoft bei Edge, Apple bei Safari) in Text
+        umgewandelt; die App selbst speichert keine Tonaufnahme, sondern nur den Text, den du absendest.
+        Möchtest du das nicht, kannst du deine Antworten auch tippen.
       </p>
       <p>
         Benachrichtigungen aufs Handy (Lern-Erinnerungen, neue Nachrichten) gibt es nur, wenn du sie

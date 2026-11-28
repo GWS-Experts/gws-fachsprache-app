@@ -13,7 +13,7 @@ export default async function MistakesPage() {
   const [overview, reviews] = await Promise.all([getMistakeOverview(profile.id, { sync: true }), getGlossaryReviews(profile.id)]);
   const learningTerms = reviews.filter((r) => !r.known).length;
 
-  const bySource = { lesson: 0, exam: 0, writing: 0 };
+  const bySource = { lesson: 0, exam: 0, writing: 0, talk: 0 };
   for (const m of overview.open) bySource[m.source]++;
 
   const items: TrainerItem[] = nextSession(overview.open).map((m) => {
@@ -49,6 +49,7 @@ export default async function MistakesPage() {
             <li>{t("fromLessons", { count: bySource.lesson })}</li>
             <li>{t("fromExams", { count: bySource.exam })}</li>
             <li>{t("fromWriting", { count: bySource.writing })}</li>
+            {bySource.talk > 0 && <li>{t("fromTalk", { count: bySource.talk })}</li>}
           </ul>
         </div>
       </section>
