@@ -54,3 +54,93 @@
 |CRP||C-reaktives Protein, Entzündungswert im Blut|C-reactive protein|Das CRP ist deutlich erhöht.
 |Leukos||Leukozyten, weiße Blutkörperchen|white blood cells|Die Leukos sind bei 14.000.
 |ASS||Acetylsalicylsäure, z. B. Aspirin|acetylsalicylic acid; aspirin|ASS 100 mg 1-0-0.
+|GCS||Glasgow-Koma-Skala, Einschätzung des Bewusstseins (3 bis 15 Punkte)|Glasgow Coma Scale|GCS 14, zeitlich nicht orientiert.
+|NRS||numerische Rating-Skala für Schmerzen von 0 bis 10|numeric rating scale (pain)|Schmerz NRS 7, Bedarfsmedikation gegeben.
+|BGA||Blutgasanalyse|blood gas analysis (ABG)|Die BGA zeigt einen niedrigen Sauerstoffwert.
+|BB||Blutbild|full blood count (FBC)|BB und CRP sind für morgen angeordnet.
+|INR||Laborwert für die Blutgerinnung, vor allem unter Marcumar|INR (international normalised ratio)|INR 2,5 – im Zielbereich.
+|HbA1c||Langzeitblutzucker|HbA1c|HbA1c 7,8 %.
+|Krea||Kreatinin, Nierenwert|creatinine|Krea steigt, die Trinkmenge ist zu gering.
+|K+||Kalium|potassium|K+ 5,9 mmol/l – Arzt informiert.
+|Na+||Natrium|sodium|Na+ ist erniedrigt.
+|U-Status||Urinuntersuchung mit Teststreifen|urinalysis|U-Status: Leukozyten und Nitrit positiv.
+|Thrombos||Thrombozyten, Blutplättchen|platelets|Thrombos 80 000 – Blutungsgefahr.
+|TSH||Laborwert der Schilddrüse|TSH (thyroid-stimulating hormone)|TSH erhöht, V. a. Hypothyreose.
+|O2||Sauerstoff|oxygen|2 l O2 über Nasenbrille.
+|l/min||Liter pro Minute, z. B. bei Sauerstoffgabe|litres per minute|O2 3 l/min.
+|/min||pro Minute|per minute|Puls 96/min.
+|°C||Grad Celsius|degrees Celsius|Temp. 38,4 °C.
+|kg||Kilogramm|kilogram|Gewicht heute 72 kg.
+|cm||Zentimeter|centimetre|Wunde 2 x 3 cm.
+|mmol/l||Millimol pro Liter, Einheit z. B. für Blutzucker oder Kalium|millimoles per litre|BZ 6,1 mmol/l.
+|µg||Mikrogramm|microgram|Fentanylpflaster 25 µg/h.
+|h||Stunde|hour|Perfusor läuft mit 2 ml/h.
+|tgl.||täglich|daily|Heparin 1 x tgl. s. c.
+|stdl.||stündlich|hourly|Vitalzeichen stdl. kontrollieren.
+|max.||maximal, höchstens|maximum|Paracetamol max. 4 g pro Tag.
+|n. Rs.||nach Rücksprache, z. B. mit dem Arzt|after consultation|Antibiotikum n. Rs. mit Dr. Wolf abgesetzt.
+|lt.||laut, gemäß|according to|Lt. Anordnung 500 ml NaCl.
+|AO||ärztliche Anordnung|doctor's order|Lt. AO Bilanz.
+|Inf.||Infusion|infusion|Inf. 1000 ml Ringer über 8 h.
+|Inj.||Injektion|injection|Inj. i. m. in den Oberschenkel.
+|Supp.||Zäpfchen, Suppositorium|suppository|Paracetamol Supp. 1 g.
+|Gtt.||Tropfen|drops|Novalgin 20 Gtt.
+|ret.||retard, Medikament mit verzögerter Freisetzung|prolonged release|Oxycodon ret. 10 mg 1-0-1.
+|s. l.||sublingual, unter der Zunge|sublingual|Nitro 2 Hübe s. l.
+|ASE||atemstimulierende Einreibung|breath-stimulating rub|ASE vor dem Schlafen durchgeführt.
+|PSA||persönliche Schutzausrüstung|personal protective equipment (PPE)|PSA vor dem Betreten des Zimmers anlegen.
+|MNS||Mund-Nasen-Schutz, OP-Maske|surgical mask|MNS bei Erkältung tragen.
+|VRE||Vancomycin-resistente Enterokokken, multiresistenter Erreger|vancomycin-resistant enterococci (VRE)|VRE im Rektalabstrich – Kontaktisolierung.
+|MRGN||multiresistente gramnegative Erreger (3MRGN, 4MRGN)|multidrug-resistant gram-negative bacteria|4MRGN: Einzelzimmer und Schutzkittel.
+|ESBL||Bakterien, die bestimmte Antibiotika unwirksam machen|ESBL (extended-spectrum beta-lactamase)|ESBL im Urin nachgewiesen.
+|HWS||Halswirbelsäule|cervical spine|Nach dem Sturz HWS-Röntgen.
+|BWS||Brustwirbelsäule|thoracic spine|Fraktur der BWS.
+|LWS||Lendenwirbelsäule|lumbar spine|Schmerzen im Bereich der LWS.
+|re.||rechts|right|Schwäche im re. Arm.
+|li.||links|left|Ödem li. Unterschenkel.
+|bds.||beidseits, auf beiden Seiten|bilateral; both sides|Knöchelödeme bds.
+|US||Unterschenkel|lower leg|Ulcus cruris am US li.
+|OS||Oberschenkel|thigh|Hämatom am OS re.
+|SHF||Schenkelhalsfraktur|hip fracture (femoral neck)|Z. n. SHF re., Teilbelastung.
+|ACVB||Bypass-Operation am Herzen|coronary artery bypass graft (CABG)|Z. n. ACVB 2019.
+|PAVK||periphere arterielle Verschlusskrankheit|peripheral arterial disease (PAD)|Wegen PAVK keine Kompressionsstrümpfe.
+|TVT||tiefe Venenthrombose|deep vein thrombosis (DVT)|V. a. TVT li. Bein.
+|LE||Lungenembolie|pulmonary embolism (PE)|Ausschluss LE per CT.
+|AP||Angina pectoris|angina pectoris|AP-Beschwerden in Ruhe.
+|HI||Herzinsuffizienz|heart failure|HI mit Beinödemen.
+|NI||Niereninsuffizienz|kidney failure; renal insufficiency|Chronische NI, Trinkmenge max. 1,5 l.
+|VHF||Vorhofflimmern|atrial fibrillation (AF)|Bekanntes VHF, Antikoagulation mit Apixaban.
+|SM||Herzschrittmacher|pacemaker|Träger eines SM – MRT nur nach Rücksprache.
+|ED||Erstdiagnose|first diagnosis|ED Diabetes mellitus 2015.
+|DD||Differenzialdiagnose, andere mögliche Diagnose|differential diagnosis|DD Pneumonie.
+|Anamn.||Anamnese|medical history|Anamn.: Penicillinallergie.
+|Rö||Röntgen|X-ray|Rö-Thorax heute Nachmittag.
+|Sono||Sonografie, Ultraschall|ultrasound|Sono Abdomen morgen nüchtern.
+|ÖGD||Ösophago-Gastro-Duodenoskopie, Magenspiegelung|upper GI endoscopy|ÖGD wegen Teerstuhl.
+|Kolo||Koloskopie, Darmspiegelung|colonoscopy|Abführen für die Kolo morgen.
+|ZVD||zentraler Venendruck|central venous pressure (CVP)|ZVD über den ZVK gemessen.
+|NG-Sonde||Magensonde durch die Nase|nasogastric tube (NG tube)|NG-Sonde auf Ablauf.
+|SPK||suprapubischer Katheter|suprapubic catheter|SPK-Wechsel geplant.
+|NPWT / VAC||Vakuumtherapie einer Wunde|negative pressure wound therapy|VAC-Wechsel dreimal pro Woche.
+|PDK||Periduralkatheter, Schmerzkatheter im Rücken|epidural catheter|PDK läuft mit 6 ml/h.
+|PCA||patientenkontrollierte Schmerztherapie|patient-controlled analgesia|PCA-Pumpe angeschlossen.
+|AWR||Aufwachraum|recovery room (PACU)|Patient aus dem AWR übernommen.
+|IMC||Intermediate Care, Überwachungsstation zwischen Normal- und Intensivstation|intermediate care unit|Verlegung auf die IMC.
+|RTW||Rettungswagen|ambulance|Transport mit dem RTW in die ZNA.
+|NEF||Notarzteinsatzfahrzeug|emergency doctor vehicle|NEF ist alarmiert.
+|SAPV||spezialisierte ambulante Palliativversorgung|specialised outpatient palliative care|SAPV ist eingeschaltet.
+|PDL||Pflegedienstleitung|director of nursing|Bitte die PDL informieren.
+|SIS||Strukturierte Informationssammlung|structured information collection|SIS bei Einzug erstellt.
+|MD||Medizinischer Dienst|Medical Service (of health insurance)|Begutachtung durch den MD am Freitag.
+|PG||Pflegegrad|care level|Bewohnerin hat PG 4.
+|FEM||freiheitsentziehende Maßnahme|restrictive measure; restraint|FEM nur mit richterlicher Genehmigung.
+|CIRS||Fehlermeldesystem|critical incident reporting system|Verwechslung im CIRS gemeldet.
+|AHB||Anschlussheilbehandlung|follow-up rehabilitation|AHB nach Knie-TEP beantragt.
+|AU||Arbeitsunfähigkeitsbescheinigung|sick note|AU bis Ende der Woche.
+|Wo.||Woche|week|Wundkontrolle in 1 Wo.
+|J.||Jahr, Jahre|year(s)|72 J., weiblich.
+|w / m||weiblich / männlich|female / male|Pat., 81 J., w.
+|anschl.||anschließend, danach|afterwards|Anschl. Mobilisation in den Stuhl.
+|Ø||nicht, kein, ohne|none; no|Ø Stuhlgang seit 3 Tagen.
+|↑ / ↓||steigend / fallend; erhöht / erniedrigt|rising / falling|RR ↓, Puls ↑.
+|+ / –||vorhanden, positiv / nicht vorhanden, negativ|positive / negative|Fieber –, Schmerzen +.

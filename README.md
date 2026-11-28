@@ -32,7 +32,7 @@ Die Logins (Supabase Auth) teilen sich beide Apps; Zugang zur Trainings-App hat 
   Angehörigengespräch, Pflegebericht) mit 30 Lektionen
 - `supabase/seed/fsp_probepruefung.sql` – Probeprüfung 1 mit 10 Teilen (benötigt Migration `20261120220000_fsp_exams.sql`)
 - `supabase/seed/fsp_audio_beispielinhalte.sql` – verknüpft die Beispiellektionen mit den fertigen Audiodateien
-- `supabase/seed/fsp_fachbegriffe.sql` – Fachwortschatz Pflege (698 Begriffe in 21 Themen) für Glossar und Vokabeltrainer; Quelle: `supabase/seed/fachbegriffe/*.txt`, neu erzeugen mit `node scripts/build-fachbegriffe-seed.mjs supabase/seed/fachbegriffe supabase/seed/fsp_fachbegriffe.sql`
+- `supabase/seed/fsp_fachbegriffe.sql` – Fachwortschatz Pflege (1.920 Begriffe in 27 Themen, u. a. Patientensprache und Redemittel) für Glossar und Vokabeltrainer; Quelle: `supabase/seed/fachbegriffe/*.txt`, neu erzeugen mit `node scripts/build-fachbegriffe-seed.mjs supabase/seed/fachbegriffe supabase/seed/fsp_fachbegriffe.sql`
 
 Jede Tabelle hat RLS: Kunden sehen nur ihre eigenen Profile, Ergebnisse, Abgaben und Nachrichten; GWS-Mitarbeiter
 (`role = 'staff'`) sehen alles. Die Rolle kann ein Kunde nicht selbst ändern.

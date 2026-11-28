@@ -20,6 +20,40 @@ der|Verstorbene|die Verstorbenen|Person, die gestorben ist|deceased|Wir versorge
 die|Totenversorgung|die Totenversorgungen|Pflege und Vorbereitung eines Verstorbenen|care of the deceased; last offices|Die Totenversorgung erfolgt nach den Wünschen der Familie.
 der|Seelsorger|die Seelsorger|Person, die Menschen bei Glaubensfragen und in schweren Zeiten begleitet|chaplain; pastoral carer|Möchten Sie mit dem Seelsorger sprechen?
 der|Therapieverzicht|die Therapieverzichte|bewusste Entscheidung, eine Behandlung nicht (mehr) zu machen|withholding treatment|Nach dem Gespräch mit der Familie wird Therapieverzicht vereinbart.
+die|Gedächtnisstörung|die Gedächtnisstörungen|Probleme, sich Dinge zu merken oder zu erinnern|memory impairment|Die Gedächtnisstörung betrifft vor allem das Kurzzeitgedächtnis.
+das|Kurzzeitgedächtnis|| Gedächtnis für Dinge, die gerade erst passiert sind|short-term memory|Das Kurzzeitgedächtnis ist bei Demenz früh gestört.
+das|Langzeitgedächtnis|| Gedächtnis für lange zurückliegende Ereignisse|long-term memory|Aus dem Langzeitgedächtnis erzählt sie viel von ihrer Kindheit.
+die|Wortfindungsstörung|die Wortfindungsstörungen|man findet die passenden Wörter nicht|word-finding difficulty|Wegen der Wortfindungsstörung beschreibt er Dinge mit anderen Worten.
+die|Hinlauftendenz|die Hinlauftendenzen|Mensch mit Demenz will an einen bestimmten Ort gehen, z. B. nach Hause; neuer Begriff für Weglauftendenz|tendency to wander (towards a goal)|Am Nachmittag zeigt sie eine starke Hinlauftendenz.
+das|Sundowning|| zunehmende Unruhe und Verwirrtheit am späten Nachmittag und Abend|sundowning|Durch Sundowning ist er abends sehr unruhig.
+der|Tag-Nacht-Rhythmus|| Wechsel von Wachsein am Tag und Schlafen in der Nacht|sleep-wake cycle|Bei ihr ist der Tag-Nacht-Rhythmus gestört.
+die|Milieutherapie|| Gestaltung der Umgebung, damit sich Menschen mit Demenz sicher und wohl fühlen|milieu therapy|Zur Milieutherapie gehören vertraute Möbel und Fotos.
+die|basale Stimulation|| Pflegekonzept, das über Berührung und Sinne Wahrnehmung fördert|basal stimulation|Mit basaler Stimulation beruhigt sich die Bewohnerin bei der Körperpflege.
+die|Erinnerungspflege|| Gespräche und Gegenstände, die an früher erinnern|reminiscence therapy|Bei der Erinnerungspflege schauen wir alte Fotos an.
+die|Biografie|die Biografien|Lebensgeschichte eines Menschen|life story; biography|Aus der Biografie wissen wir, dass er Bäcker war.
+die|Gewohnheit|die Gewohnheiten|etwas, das man regelmäßig und immer gleich macht|habit|Sie hat die Gewohnheit, abends ein Glas Milch zu trinken.
+die|Beschäftigung|die Beschäftigungen|sinnvolle Tätigkeit, z. B. Singen, Basteln, Spazierengehen|activity; occupation|Die Beschäftigung am Nachmittag tut ihm gut.
+die|Alltagsbegleiterin|die Alltagsbegleiterinnen|Betreuungskraft, die Bewohner im Alltag begleitet und beschäftigt|activities coordinator; care companion|Die Alltagsbegleiterin singt mit den Bewohnern.
+die|Schmerzeinschätzung bei Demenz|| Beobachtung von Mimik, Atmung, Lautäußerungen und Körperhaltung, z. B. mit der BESD-Skala|pain assessment in dementia|Zur Schmerzeinschätzung bei Demenz nutzen wir die BESD-Skala.
+die|Palliativstation|die Palliativstationen|Station für schwerkranke Menschen zur Linderung von Beschwerden|palliative care unit|Er wird auf die Palliativstation verlegt.
+die|spezialisierte ambulante Palliativversorgung|| Palliativteam, das Schwerkranke zu Hause betreut; Abkürzung: SAPV|specialised outpatient palliative care|Mit der SAPV kann sie zu Hause sterben.
+der|Hospizdienst|die Hospizdienste|ehrenamtliche Begleitung von Sterbenden und Angehörigen|hospice volunteer service|Eine Mitarbeiterin vom Hospizdienst besucht ihn zweimal pro Woche.
+das|Lebensende|| letzte Lebensphase|end of life|Am Lebensende stehen Wohlbefinden und Würde im Vordergrund.
+die|Würde|| Wert und Achtung jedes Menschen|dignity|Wir pflegen bis zuletzt mit Würde.
+die|Mundbefeuchtung|| Befeuchten des Mundes, z. B. mit Spray oder Lieblingsgetränk|mouth moistening|Zur Mundbefeuchtung nehmen wir seinen Lieblingssaft.
+die|terminale Unruhe|| starke Unruhe in den letzten Lebenstagen|terminal restlessness|Gegen die terminale Unruhe bekommt er ein Beruhigungsmittel.
+die|Sterbezeichen|| Zeichen, dass der Tod nahe ist, z. B. veränderte Atmung, kalte Hände, Marmorierung (Plural)|signs of approaching death|Die Sterbezeichen nehmen zu, ich informiere die Familie.
+die|Todeszeichen|| sichere Zeichen des Todes, z. B. Totenflecken und Leichenstarre (Plural)|signs of death|Der Arzt stellt die sicheren Todeszeichen fest.
+die|Leichenschau|die Leichenschauen|Untersuchung eines Verstorbenen durch den Arzt|post-mortem examination (external)|Nach der Leichenschau stellt der Arzt den Totenschein aus.
+der|Totenschein|die Totenscheine|ärztliche Bescheinigung des Todes|death certificate|Der Totenschein liegt im Dienstzimmer.
+der|Abschied|die Abschiede|letztes Zusammensein mit einem Sterbenden oder Verstorbenen|farewell|Die Familie hat Zeit für den Abschied.
+das|Ritual|die Rituale|feste Handlung, z. B. religiös oder kulturell, beim Sterben|ritual|Wir fragen nach religiösen Ritualen.
+die|Religion|die Religionen|Glaube|religion|Die Religion ist ihm sehr wichtig.
+die|Spiritualität|| Suche nach Sinn und innerem Halt|spirituality|Auch Spiritualität gehört zur Palliativpflege.
+der|Sterbewunsch|die Sterbewünsche|Wunsch, nicht mehr weiterleben zu wollen|wish to die|Den Sterbewunsch nehme ich ernst und spreche mit dem Team.
+die|Trauerbegleitung|| Unterstützung von Angehörigen in der Trauer|bereavement support|Der Hospizdienst bietet Trauerbegleitung an.
+|lindern (lindert, hat gelindert)||Beschwerden schwächer machen|relieve; ease|Wir lindern die Atemnot mit Morphin.
+|sterben (stirbt, ist gestorben)||das Leben beenden, tot sein|die|Sie ist heute Nacht ruhig gestorben.
 
 ## verben|🏃|Wichtige Verben in der Pflege|Key verbs in nursing|Verben für Pflegehandlungen, Berichte und Übergaben – mit Perfektform.|Verbs for nursing tasks, reports and handovers – with perfect tense.
 |messen (misst, hat gemessen)||einen Wert mit einem Gerät bestimmen|measure|Ich habe um 6 Uhr den Blutdruck gemessen.
@@ -59,3 +93,45 @@ der|Therapieverzicht|die Therapieverzichte|bewusste Entscheidung, eine Behandlun
 |beruhigen (beruhigt, hat beruhigt)||jemandem die Angst oder Unruhe nehmen|calm; reassure|Ich habe die ängstliche Patientin beruhigt.
 |schlucken (schluckt, hat geschluckt)||Essen, Trinken oder Tabletten vom Mund in den Magen bringen|swallow|Können Sie die Tablette gut schlucken?
 |ausscheiden (scheidet aus, hat ausgeschieden)||Urin oder Stuhl abgeben|excrete; pass|Er hat heute 1.200 ml Urin ausgeschieden.
+|absaugen (saugt ab, hat abgesaugt)||Sekret mit einem Gerät aus Mund oder Atemwegen entfernen|suction|Ich habe ihn zweimal oral abgesaugt.
+|abnehmen (nimmt ab, hat abgenommen)||Körpergewicht verlieren; auch: Blut entnehmen oder einen Verband entfernen|lose weight; take (blood); remove|Sie hat in einem Monat 3 kg abgenommen.
+|zunehmen (nimmt zu, hat zugenommen)||mehr werden, z. B. Gewicht oder Schmerzen|increase; gain weight|Die Schmerzen haben in der Nacht zugenommen.
+|abklären (klärt ab, hat abgeklärt)||eine Ursache durch Untersuchungen herausfinden|investigate; clarify|Der Schwindel muss noch abgeklärt werden.
+|anmelden (meldet an, hat angemeldet)||einen Termin für eine Untersuchung vereinbaren|book; register|Ich habe ihn für das Röntgen angemeldet.
+|ansetzen (setzt an, hat angesetzt)||ein Medikament neu verordnen und beginnen|start (a medication)|Der Arzt hat ein Antibiotikum angesetzt.
+|ausfallen (fällt aus, ist ausgefallen)||nicht stattfinden oder nicht funktionieren|be cancelled; fail|Die Untersuchung ist heute ausgefallen.
+|auswerten (wertet aus, hat ausgewertet)||Ergebnisse prüfen und beurteilen|evaluate; analyse|Das Trinkprotokoll habe ich ausgewertet.
+|bemerken (bemerkt, hat bemerkt)||etwas wahrnehmen|notice|Ich habe eine Rötung am Steißbein bemerkt.
+|benachrichtigen (benachrichtigt, hat benachrichtigt)||jemanden über etwas informieren|notify|Ich habe den Arzt und die Angehörigen benachrichtigt.
+|betten (bettet, hat gebettet)||jemanden im Bett hinlegen oder lagern|bed; settle in bed|Wir betten ihn nach dem Essen wieder.
+|durchführen (führt durch, hat durchgeführt)||eine Maßnahme machen|carry out; perform|Die Ganzkörperwaschung wurde im Bett durchgeführt.
+|einführen (führt ein, hat eingeführt)||etwas in eine Körperöffnung schieben, z. B. einen Katheter|insert|Der Katheter wurde problemlos eingeführt.
+|einleiten (leitet ein, hat eingeleitet)||eine Maßnahme beginnen|initiate; start|Wir haben sofort die Reanimation eingeleitet.
+|einreiben (reibt ein, hat eingerieben)||Creme oder Öl mit Druck auf die Haut verteilen|rub in|Ich reibe den Rücken mit Lotion ein.
+|einstellen (stellt ein, hat eingestellt)||die richtige Dosis finden, z. B. für Insulin; ein Gerät justieren|adjust; stabilise (on medication)|Der Blutzucker ist gut eingestellt.
+|erhöhen (erhöht, hat erhöht)||mehr oder höher machen|increase; raise|Der Arzt hat die Dosis erhöht.
+|reduzieren (reduziert, hat reduziert)||weniger machen|reduce|Die Sauerstoffgabe wurde auf 1 Liter reduziert.
+|fördern (fördert, hat gefördert)||unterstützen, damit etwas besser wird; Drainage: Sekret ableiten|promote; drain|Die Drainage hat 100 ml gefördert.
+|fixieren (fixiert, hat fixiert)||festmachen, z. B. einen Verband oder einen Zugang|secure; fix|Ich fixiere den Zugang mit einem Pflaster.
+|kühlen (kühlt, hat gekühlt)||kalt machen, z. B. eine Schwellung|cool; apply cold|Ich kühle das geschwollene Knie.
+|leiden an (leidet, hat gelitten)||eine Krankheit haben|suffer from|Sie leidet an Diabetes.
+|nachlassen (lässt nach, hat nachgelassen)||schwächer werden|ease off; subside|Die Schmerzen haben nach der Tablette nachgelassen.
+|pausieren (pausiert, hat pausiert)||vorübergehend nicht geben|pause; withhold|Das Marcumar wird vor der OP pausiert.
+|prüfen (prüft, hat geprüft)||genau kontrollieren|check; test|Ich prüfe die Lage der Magensonde.
+|punktieren (punktiert, hat punktiert)||mit einer Nadel in ein Gefäß oder eine Körperhöhle stechen|puncture|Die Vene wurde beim ersten Versuch punktiert.
+|schonen (schont, hat geschont)||nicht belasten|rest; spare|Bitte schonen Sie den Arm noch.
+|sinken (sinkt, ist gesunken)||niedriger werden|fall; drop|Der Blutdruck ist auf 90/60 gesunken.
+|steigen (steigt, ist gestiegen)||höher werden|rise|Das Fieber ist auf 39,2 °C gestiegen.
+|stürzen (stürzt, ist gestürzt)||hinfallen|fall|Die Bewohnerin ist in der Nacht im Bad gestürzt.
+|überwachen (überwacht, hat überwacht)||ständig kontrollieren|monitor|Nach der OP wird er engmaschig überwacht.
+|umstellen (stellt um, hat umgestellt)||ändern, z. B. von Infusion auf Tabletten|switch; change over|Das Antibiotikum wurde auf Tabletten umgestellt.
+|untersuchen (untersucht, hat untersucht)||genau ansehen und prüfen, um eine Diagnose zu stellen|examine|Der Arzt hat den Bauch untersucht.
+|verweigern (verweigert, hat verweigert)||etwas nicht wollen, ablehnen|refuse|Er hat das Essen und die Medikamente verweigert.
+|vorbereiten (bereitet vor, hat vorbereitet)||alles bereitstellen, was man braucht|prepare|Ich bereite die Patientin für die OP vor.
+|wiegen (wiegt, hat gewogen)||das Körpergewicht messen|weigh|Wir wiegen ihn jeden Morgen vor dem Frühstück.
+|zuführen (führt zu, hat zugeführt)||geben, z. B. Flüssigkeit oder Sauerstoff|administer; supply|Wir führen 2 Liter Flüssigkeit pro Tag zu.
+|sich erholen (erholt sich, hat sich erholt)||wieder gesund und kräftig werden|recover|Sie hat sich gut von der Operation erholt.
+|sich übergeben (übergibt sich, hat sich übergeben)||erbrechen|be sick; throw up|Er hat sich nach dem Essen übergeben.
+|sich verschlucken (verschluckt sich, hat sich verschluckt)||Essen oder Trinken gerät in die Luftröhre|choke; swallow the wrong way|Sie verschluckt sich häufig beim Trinken.
+|sich verletzen (verletzt sich, hat sich verletzt)||eine Verletzung bekommen|injure oneself|Er hat sich beim Sturz am Kopf verletzt.
+|sich wundliegen (liegt sich wund, hat sich wundgelegen)||durch langes Liegen eine Druckwunde bekommen|develop a pressure sore|Damit er sich nicht wundliegt, lagern wir ihn alle zwei Stunden um.

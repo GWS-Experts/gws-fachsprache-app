@@ -26,6 +26,38 @@ die|Wechseldruckmatratze|die Wechseldruckmatratzen|Matratze, deren Luftkammern a
 der|Lagerungsplan|die Lagerungspläne|Plan, wann der Patient wie gelagert wird|positioning schedule|Laut Lagerungsplan ist um 14 Uhr die linke Seite dran.
 die|Sturzgefahr|| Risiko, hinzufallen|fall risk|Wegen Sturzgefahr soll sie nachts klingeln.
 die|Kontraktur|die Kontrakturen|Gelenk ist versteift und lässt sich nicht mehr ganz bewegen|contracture|Durch lange Bettlägerigkeit hat sich eine Kontraktur im Knie gebildet.
+die|Bettkante|die Bettkanten|Rand des Bettes|edge of the bed|Zuerst setzen wir Sie an die Bettkante.
+das|Sitzen an der Bettkante|| erster Schritt der Mobilisation nach Bettruhe|sitting on the edge of the bed|Nach dem Sitzen an der Bettkante ist ihm schwindelig.
+die|Bauchlage|die Bauchlagen|Patient liegt auf dem Bauch|prone position|Bei schwerem Lungenversagen wird er in Bauchlage gebracht.
+die|Herzbettlage|die Herzbettlagen|Oberkörper hoch, Beine tief; entlastet das Herz bei Atemnot|cardiac chair position|Wegen der Atemnot lagern wir ihn in Herzbettlage.
+die|Mikrolagerung|die Mikrolagerungen|kleine Veränderungen der Lage, z. B. mit einem gefalteten Handtuch|micro-positioning|Nachts machen wir Mikrolagerungen, damit sie durchschlafen kann.
+die|Freilagerung|die Freilagerungen|Lagerung, bei der eine gefährdete Stelle keinen Druck bekommt|offloading|Die Fersen werden mit einem Kissen frei gelagert.
+das|Lagerungskissen|die Lagerungskissen|Kissen zur Unterstützung der Lagerung|positioning pillow|Ein Lagerungskissen kommt zwischen die Knie.
+die|Antirutschmatte|die Antirutschmatten|Matte, die das Wegrutschen verhindert|non-slip mat|Die Antirutschmatte liegt im Rollstuhl.
+der|Rollstuhltransfer|die Rollstuhltransfers|Umsetzen vom Bett in den Rollstuhl oder umgekehrt|transfer to the wheelchair|Beim Rollstuhltransfer sind die Bremsen festgestellt.
+die|Bremse|die Bremsen|Vorrichtung, die Bett oder Rollstuhl festhält|brake|Zuerst stelle ich die Bremsen fest.
+die|Gangschulung|die Gangschulungen|Üben des sicheren Gehens|gait training|Die Physiotherapeutin macht mit ihm Gangschulung.
+das|Gehtraining|die Gehtrainings|regelmäßiges Üben des Gehens|walking practice|Nachmittags machen wir Gehtraining auf dem Flur.
+die|Gehstrecke|die Gehstrecken|wie weit ein Patient gehen kann|walking distance|Die Gehstrecke beträgt heute 20 Meter.
+der|Gehstock|die Gehstöcke|Stock als Gehhilfe|walking stick; cane|Den Gehstock hält er auf der gesunden Seite.
+der|Gehwagen|die Gehwagen|stabile Gehhilfe mit Rollen und Unterarmauflagen|walking frame with forearm support|Nach der Hüft-OP geht sie zuerst mit dem Gehwagen.
+das|Standbein|die Standbeine|Bein, das das Körpergewicht trägt|supporting leg|Das gesunde Bein ist das Standbein.
+die|Belastung|die Belastungen|Gewicht, das auf ein Bein oder Gelenk kommt|weight bearing; load|Teilbelastung mit 20 kg ist erlaubt.
+die|Vollbelastung|| das operierte Bein darf voll belastet werden|full weight bearing|Ab heute ist Vollbelastung erlaubt.
+die|Teilbelastung|| das Bein darf nur mit einem Teil des Körpergewichts belastet werden|partial weight bearing|Teilbelastung bedeutet: nur 15 kg auf das operierte Bein.
+die|Beweglichkeit|| Fähigkeit, Gelenke und Körper zu bewegen|mobility; range of motion|Die Beweglichkeit im Knie ist eingeschränkt.
+die|Bewegungsübung|die Bewegungsübungen|Übung, um Gelenke und Muskeln beweglich zu halten|range-of-motion exercise|Wir machen täglich passive Bewegungsübungen.
+die|Bewegungseinschränkung|die Bewegungseinschränkungen|Bewegung ist nur begrenzt möglich|restricted movement|Durch die Arthrose hat sie eine Bewegungseinschränkung.
+der|Spitzfuß|die Spitzfüße|Fehlstellung, bei der der Fuß nach unten gestreckt bleibt|foot drop; equinus|Gegen den Spitzfuß stützen wir die Füße ab.
+das|Bobath-Konzept|| Pflege- und Therapiekonzept bei Lähmungen, z. B. nach Schlaganfall; fördert die betroffene Seite|Bobath concept|Nach dem Bobath-Konzept spreche ich ihn von der betroffenen Seite an.
+die|betroffene Seite|| die gelähmte oder beeinträchtigte Körperseite|affected side|Das Nachtschränkchen steht auf der betroffenen Seite.
+|hochlagern (lagert hoch, hat hochgelagert)||einen Körperteil höher als das Herz legen|elevate|Das geschwollene Bein lagern wir hoch.
+|aufrichten (richtet auf, hat aufgerichtet)||in eine aufrechte Position bringen|sit up; raise|Ich richte Sie jetzt im Bett auf.
+|hochrutschen (rutscht hoch, ist hochgerutscht)||im Bett nach oben bewegen|move up (in bed)|Können Sie mit mir zusammen im Bett hochrutschen?
+|aufstehen (steht auf, ist aufgestanden)||vom Sitzen oder Liegen in den Stand kommen|stand up; get up|Bitte stehen Sie nicht allein auf.
+|stützen (stützt, hat gestützt)||festhalten, damit jemand nicht fällt|support|Ich stütze Sie auf der linken Seite.
+|drehen (dreht, hat gedreht)||die Lage verändern, z. B. auf die Seite|turn|Wir drehen Sie jetzt auf die rechte Seite.
+|umsetzen (setzt um, hat umgesetzt)||von einem Sitzplatz auf einen anderen bringen|transfer (seated)|Ich setze Sie jetzt vom Bett in den Rollstuhl um.
 
 ## prophylaxen|🛡️|Prophylaxen|Prophylaxis|Vorbeugende Maßnahmen gegen typische Komplikationen – ein Kernthema in Prüfung und Praxis.|Preventive measures against typical complications – a core topic in the exam and in practice.
 die|Prophylaxe|die Prophylaxen|vorbeugende Maßnahme, damit eine Komplikation nicht entsteht|prophylaxis; prevention|Die Prophylaxen werden im Pflegeplan festgelegt.
@@ -48,6 +80,37 @@ die|Braden-Skala|| Punkteskala zur Einschätzung des Dekubitusrisikos|Braden sca
 der|Fingertest|die Fingertests|Test auf Dekubitus Kategorie 1: Rötung bleibt nach Fingerdruck bestehen|blanch test; finger test|Der Fingertest ist positiv, die Rötung bleibt.
 die|Risikoeinschätzung|die Risikoeinschätzungen|Prüfen, ob ein Patient gefährdet ist, z. B. für Sturz oder Dekubitus|risk assessment|Bei der Aufnahme machen wir die Risikoeinschätzung.
 der|Expertenstandard|die Expertenstandards|verbindliche Empfehlung für die Pflege, z. B. Dekubitusprophylaxe, Sturzprophylaxe|national nursing standard|Wir arbeiten nach dem Expertenstandard Sturzprophylaxe.
+die|Druckentlastung|die Druckentlastungen|Verringern von Druck auf gefährdete Hautstellen|pressure relief|Regelmäßige Druckentlastung ist die wichtigste Dekubitusprophylaxe.
+die|Hautinspektion|die Hautinspektionen|gezieltes Kontrollieren gefährdeter Hautstellen|skin check|Bei der Hautinspektion schaue ich auf Steißbein und Fersen.
+die|Weichlagerung|die Weichlagerungen|Lagerung auf weicher Matratze zur Druckverteilung|soft positioning|Weichlagerung allein reicht nicht, wir müssen auch umlagern.
+die|Norton-Skala|| Skala zur Einschätzung des Dekubitusrisikos|Norton scale|Auf der Norton-Skala hat sie 18 Punkte.
+das|Ausstreichen der Beine|| Streichen von den Füßen zum Herzen, um den venösen Rückfluss zu fördern|leg stroking towards the heart|Das Ausstreichen der Beine unterstützt die Thromboseprophylaxe.
+die|Venenpumpe|die Venenpumpen|Muskeltätigkeit der Waden, die das Blut zum Herzen zurückdrückt|calf muscle pump|Fußkreisen aktiviert die Venenpumpe.
+das|Fußkreisen|| Übung: die Füße kreisen lassen, um die Venenpumpe zu aktivieren|ankle circles|Bitte machen Sie stündlich Fußkreisen.
+der|Kompressionsverband|die Kompressionsverbände|Verband mit elastischen Binden, der Druck auf die Venen ausübt|compression bandage|Den Kompressionsverband lege ich morgens vor dem Aufstehen an.
+das|Abhusten|| Sekret aus den Atemwegen durch Husten nach oben bringen|coughing up (secretions)|Ich unterstütze sie beim Abhusten mit einem Kissen auf der Wunde.
+die|atemstimulierende Einreibung|die atemstimulierenden Einreibungen|rhythmische Einreibung des Rückens, die tiefes und ruhiges Atmen fördert; Abkürzung: ASE|breath-stimulating rub|Die atemstimulierende Einreibung beruhigt ihn am Abend.
+die|Atemgymnastik|| Übungen zur Verbesserung der Atmung|breathing exercises|Nach der Bauch-OP ist Atemgymnastik besonders wichtig.
+das|Absauggerät|die Absauggeräte|Gerät zum Absaugen von Sekret|suction unit|Das Absauggerät steht betriebsbereit am Bett.
+die|Sturzrisikoeinschätzung|die Sturzrisikoeinschätzungen|systematische Bewertung der Sturzgefahr|fall risk assessment|Bei der Aufnahme mache ich eine Sturzrisikoeinschätzung.
+die|Sturzursache|die Sturzursachen|Grund, warum jemand gestürzt ist|cause of a fall|Häufige Sturzursachen sind Schwindel und Stolperfallen.
+die|Stolperfalle|die Stolperfallen|Gegenstand oder Stelle, an der man leicht stolpert|trip hazard|Das Kabel am Boden ist eine Stolperfalle.
+der|Hüftprotektor|die Hüftprotektoren|Hose mit Polstern, schützt bei einem Sturz die Hüfte|hip protector|Sie trägt tagsüber einen Hüftprotektor.
+die|Niedrigflurbett|die Niedrigflurbetten|Bett, das sich sehr tief absenken lässt|low-floor bed; ultra-low bed|Statt Bettgitter nutzen wir ein Niedrigflurbett.
+die|Antirutschsocken|| Socken mit Gummisohle gegen Ausrutschen (Plural)|non-slip socks|Bitte ziehen Sie nachts die Antirutschsocken an.
+die|Sensormatte|die Sensormatten|Matte vor dem Bett, die beim Betreten einen Alarm auslöst|sensor mat|Die Sensormatte meldet, wenn er aufsteht.
+die|Spitzfußprophylaxe|| Maßnahmen gegen einen Spitzfuß, z. B. Abstützen der Füße|foot drop prevention|Zur Spitzfußprophylaxe kommt ein Kissen an das Fußende.
+die|Mundinspektion|die Mundinspektionen|Kontrolle der Mundhöhle auf Beläge, Wunden und Trockenheit|mouth inspection|Bei der Mundinspektion sehe ich weiße Beläge – Verdacht auf Soor.
+der|Soor|| Pilzinfektion der Mundschleimhaut mit weißen Belägen|thrush; oral candidiasis|Gegen den Soor bekommt er eine Suspension.
+das|Kauen|| Zerkleinern der Nahrung mit den Zähnen; regt den Speichelfluss an|chewing|Kauen fördert den Speichelfluss und schützt vor Parotitis.
+die|Intertrigo|| wunde, gerötete Haut in Hautfalten|intertrigo; skin-fold irritation|Unter der Brust hat sie eine Intertrigo.
+die|Hautfalte|die Hautfalten|Stelle, an der Haut auf Haut liegt|skin fold|Die Hautfalten gut abtrocknen und mit einer Kompresse trennen.
+der|Flüssigkeitsmangel|| zu wenig Flüssigkeit im Körper|lack of fluids; dehydration|Bei Flüssigkeitsmangel steigt die Gefahr für ein Delir.
+die|Trinkerinnerung|die Trinkerinnerungen|regelmäßiges Anbieten und Erinnern ans Trinken|reminder to drink|Bei jedem Kontakt gibt es eine Trinkerinnerung.
+die|Intimhygiene|| Sauberkeit im Intimbereich|intimate hygiene|Gute Intimhygiene ist Teil der Zystitisprophylaxe.
+die|Reorientierung|| Hilfe, sich wieder in Zeit, Ort und Situation zurechtzufinden|reorientation|Uhr und Kalender helfen bei der Reorientierung.
+|vorbeugen (beugt vor, hat vorgebeugt)||etwas Schlechtes durch frühzeitige Maßnahmen verhindern|prevent|Mit Bewegung beugen wir einer Thrombose vor.
+|gefährdet||mit erhöhtem Risiko für etwas|at risk|Er ist dekubitusgefährdet.
 
 ## ernaehrung-ausscheidung|🍽️|Ernährung und Ausscheidung|Nutrition and elimination|Essen, Trinken, Sonden, Urin und Stuhl – beobachten, beschreiben und dokumentieren.|Eating, drinking, feeding tubes, urine and stool – observe, describe and document.
 die|Ernährung|| was jemand isst und trinkt|nutrition; diet|Die Ernährung ist ausgewogen.
@@ -79,3 +142,50 @@ die|Ein- und Ausfuhr|| Menge an Flüssigkeit, die hinein- und hinausgeht; Grundl
 der|Schluckakt|die Schluckakte|der Vorgang des Schluckens|swallowing|Der Schluckakt ist verzögert.
 die|Aspiration|die Aspirationen|Essen, Trinken oder Speichel gelangt in die Luftröhre und Lunge|aspiration|Husten beim Trinken kann ein Zeichen für Aspiration sein.
 das|Mangelernährungsrisiko|| Risiko, zu wenig Nährstoffe zu bekommen; wird mit Screening erfasst|risk of malnutrition|Beim Screening zeigt sich ein Mangelernährungsrisiko.
+die|Mahlzeit|die Mahlzeiten|Essen zu einer bestimmten Zeit, z. B. Frühstück|meal|Zu jeder Mahlzeit gibt es ein Glas Wasser.
+die|Zwischenmahlzeit|die Zwischenmahlzeiten|kleine Mahlzeit zwischen den Hauptmahlzeiten|snack|Bei Mangelernährung bieten wir Zwischenmahlzeiten an.
+die|Vollkost|| normale Kost ohne Einschränkungen|regular diet|Ab morgen darf er wieder Vollkost essen.
+die|Diabeteskost|| Kost für Menschen mit Diabetes mit berechneten Kohlenhydraten|diabetic diet|Er bekommt Diabeteskost.
+die|natriumarme Kost|| salzarme Kost, z. B. bei Bluthochdruck oder Herzinsuffizienz|low-sodium diet|Wegen der Herzinsuffizienz bekommt sie natriumarme Kost.
+die|pürierte Kost|| fein zerkleinerte, breiige Kost bei Kau- oder Schluckproblemen|pureed diet|Wegen der Schluckstörung bekommt er pürierte Kost.
+der|Kostaufbau|| schrittweise Steigerung der Kost, z. B. nach einer Operation|gradual reintroduction of food|Nach der Darm-OP beginnt heute der Kostaufbau mit Tee.
+die|Trinknahrung|die Trinknahrungen|kalorienreiche Zusatznahrung zum Trinken|oral nutritional supplement; sip feed|Zweimal täglich bekommt sie eine Flasche Trinknahrung.
+das|Ernährungsprotokoll|die Ernährungsprotokolle|Aufzeichnung, was und wie viel ein Patient isst|food chart|Im Ernährungsprotokoll steht: Frühstück zur Hälfte gegessen.
+der|Appetit|| Lust zu essen|appetite|Wie ist Ihr Appetit heute?
+die|Kalorie|die Kalorien|Maßeinheit für den Energiegehalt von Nahrung|calorie|Die Trinknahrung hat 300 Kalorien.
+die|Kohlenhydrate|| Nährstoffe wie Zucker und Stärke (Plural)|carbohydrates|Bei Diabetes rechnen wir die Kohlenhydrate.
+das|Eiweiß|| Nährstoff für Muskeln und Wundheilung; Fachwort: Protein|protein|Für die Wundheilung braucht er viel Eiweiß.
+der|Ernährungszustand|| Zustand des Körpers in Bezug auf Ernährung, z. B. normal, mangelernährt|nutritional status|Der Ernährungszustand ist reduziert.
+die|Sondenernährung|| Ernährung über eine Magensonde oder PEG|tube feeding|Die Sondenernährung läuft über die Pumpe mit 80 ml pro Stunde.
+die|Ernährungspumpe|die Ernährungspumpen|Pumpe, die Sondenkost gleichmäßig zuführt|enteral feeding pump|Die Ernährungspumpe gibt Alarm, der Schlauch ist abgeknickt.
+das|Spülen der Sonde|| Durchspülen der Sonde mit Wasser vor und nach Nahrung oder Medikamenten|flushing the tube|Nach der Medikamentengabe spüle ich die Sonde mit 20 ml Wasser.
+die|Lagekontrolle|die Lagekontrollen|Prüfung, ob eine Sonde richtig liegt|position check|Vor jeder Gabe mache ich eine Lagekontrolle der Magensonde.
+die|Schluckstörung|die Schluckstörungen|Probleme beim Schlucken; Fachwort: Dysphagie|swallowing disorder|Bei Schluckstörung immer aufrecht sitzend essen.
+das|Verschlucken|| Nahrung oder Flüssigkeit gerät in die Luftröhre|choking; swallowing the wrong way|Nach dem Verschlucken hustet er stark.
+die|Ausscheidungsgewohnheit|die Ausscheidungsgewohnheiten|wann und wie oft jemand gewöhnlich zur Toilette geht|toileting habit|Wir fragen nach den Ausscheidungsgewohnheiten.
+das|Toilettentraining|| feste Zeiten für den Toilettengang bei Inkontinenz|toilet training; timed voiding|Mit Toilettentraining alle drei Stunden bleibt sie trocken.
+der|Toilettengang|die Toilettengänge|Gehen zur Toilette|trip to the toilet|Ich begleite ihn beim Toilettengang.
+die|Urinmenge|die Urinmengen|Menge des ausgeschiedenen Urins|urine output|Die Urinmenge war in der Nacht nur 200 ml.
+die|Urinfarbe|die Urinfarben|Farbe des Urins, z. B. hellgelb, dunkel, rötlich|colour of urine|Die Urinfarbe ist dunkel und konzentriert.
+|konzentriert||Urin: dunkel und mit wenig Wasser|concentrated|Der Urin ist konzentriert, er trinkt zu wenig.
+|trüb||nicht klar|cloudy|Der Urin ist trüb und riecht streng.
+|flockig||mit kleinen Flocken|flaky; with sediment|Im Urinbeutel ist der Urin flockig.
+der|Uringeruch|die Uringerüche|Geruch des Urins|urine odour|Ein strenger Uringeruch kann auf eine Infektion hinweisen.
+der|Harnverhalt|| Patient kann die volle Blase nicht entleeren|urinary retention|Bei Harnverhalt legen wir nach Anordnung einen Katheter.
+der|suprapubische Katheter|die suprapubischen Katheter|Blasenkatheter durch die Bauchdecke|suprapubic catheter|Der suprapubische Katheter wird alle sechs Wochen gewechselt.
+das|Katheterisieren|| Einführen eines Katheters in die Harnblase|catheterisation|Das Katheterisieren erfolgt unter sterilen Bedingungen.
+die|Stuhlfrequenz|die Stuhlfrequenzen|wie oft jemand Stuhlgang hat|bowel frequency|Die Stuhlfrequenz ist einmal in drei Tagen.
+die|Stuhlkonsistenz|die Stuhlkonsistenzen|Festigkeit des Stuhls, z. B. hart, geformt, breiig, flüssig|stool consistency|Die Stuhlkonsistenz ist breiig.
+|geformt||normaler, fester Stuhl|formed|Er hatte heute geformten Stuhl.
+|breiig||weicher Stuhl wie Brei|mushy; loose|Der Stuhl ist breiig.
+|wässrig||sehr dünner, flüssiger Stuhl|watery|Sie hatte dreimal wässrigen Durchfall.
+das|Klistier|die Klistiere|kleiner Einlauf mit wenig Flüssigkeit|enema; mini-enema|Nach Anordnung gebe ich ein Klistier.
+das|Abführen|| Darmentleerung mit Hilfe von Abführmitteln|bowel clearance|Vor der Darmspiegelung muss er abführen.
+die|Stomaversorgung|die Stomaversorgungen|Pflege des Stomas und Wechsel des Beutels|stoma care|Die Stomaversorgung lernt er vor der Entlassung selbst.
+die|Stomaplatte|die Stomaplatten|Hautschutzplatte, auf die der Stomabeutel kommt|stoma baseplate|Die Stomaplatte wird alle zwei Tage gewechselt.
+das|Erbrochene|| was ein Patient erbrochen hat|vomit|Das Erbrochene war kaffeesatzartig.
+|kaffeesatzartig||dunkel wie Kaffeesatz, Zeichen für Blut aus dem Magen|coffee-ground|Kaffeesatzartiges Erbrechen melde ich sofort.
+die|Nierenschale|die Nierenschalen|nierenförmige Schale, z. B. zum Erbrechen|kidney dish; emesis basin|Ich stelle Ihnen eine Nierenschale hin.
+|ausfüllen (füllt aus, hat ausgefüllt)||ein Formular oder Protokoll mit Angaben ergänzen|fill in|Bitte füllen Sie das Trinkprotokoll aus.
+|anreichen (reicht an, hat angereicht)||Essen geben, wenn jemand nicht selbst essen kann|assist with eating; feed|Ich reiche ihm das Essen langsam an.
+|abhängen (hängt ab, hat abgehängt)||eine Infusion oder Sondenkost vom Patienten trennen|disconnect|Ich hänge die Sondenkost ab und spüle die Sonde.

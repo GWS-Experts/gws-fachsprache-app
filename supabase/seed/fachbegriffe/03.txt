@@ -52,6 +52,58 @@ das|Verfallsdatum|die Verfallsdaten|Datum, bis zu dem ein Medikament verwendet w
 |verabreichen (verabreicht, hat verabreicht)||ein Medikament geben (Fachsprache)|administer|Ich habe um 8 Uhr 1 g Paracetamol verabreicht.
 |verordnen (verordnet, hat verordnet)||ein Arzt legt fest, welche Behandlung jemand bekommt|prescribe; order|Der Arzt hat ein neues Schmerzmittel verordnet.
 |absetzen (setzt ab, hat abgesetzt)||ein Medikament nicht mehr geben|discontinue; stop|Das Antibiotikum wird morgen abgesetzt.
+die|Arzneiform|die Arzneiformen|Form, in der ein Medikament gegeben wird, z. B. Tablette oder Saft|dosage form|Wegen der Schluckstörung brauchen wir eine andere Arzneiform.
+die|Retardtablette|die Retardtabletten|Tablette, die den Wirkstoff langsam freisetzt; darf nicht geteilt oder gemörsert werden|prolonged-release tablet|Die Retardtablette darf nicht gemörsert werden.
+die|Filmtablette|die Filmtabletten|Tablette mit dünnem Überzug|film-coated tablet|Die Filmtablette schlucken Sie bitte mit einem Glas Wasser.
+das|Granulat|die Granulate|Arzneimittel in kleinen Körnchen|granules|Das Granulat wird in Wasser aufgelöst.
+die|Lösung|die Lösungen|flüssiges Medikament, in dem der Wirkstoff gelöst ist|solution|Die Lösung wird mit der Spritze abgemessen.
+das|Pulver|die Pulver|Medikament in Staubform|powder|Das Pulver muss vor der Injektion aufgelöst werden.
+das|Gel|die Gele|durchsichtige, halbfeste Zubereitung für die Haut|gel|Das Schmerzgel wird dünn auf das Knie aufgetragen.
+die|Augentropfen|| Tropfen für das Auge (Plural)|eye drops|Die Augentropfen gebe ich in den unteren Bindehautsack.
+die|Nasentropfen|| Tropfen für die Nase (Plural)|nose drops|Nasentropfen nur höchstens eine Woche verwenden.
+der|Wirkstoff|die Wirkstoffe|Substanz im Medikament, die die Wirkung hat|active ingredient|Generika haben den gleichen Wirkstoff wie das Original.
+das|Generikum|die Generika|Nachahmerpräparat mit gleichem Wirkstoff, meist günstiger|generic drug|Die Apotheke hat ein Generikum geliefert.
+die|Packungsbeilage|die Packungsbeilagen|Informationszettel in der Medikamentenpackung; auch: Beipackzettel|package leaflet|In der Packungsbeilage stehen die Nebenwirkungen.
+das|Rezept|die Rezepte|ärztliche Verordnung für ein Medikament|prescription|Für das Antibiotikum braucht man ein Rezept.
+|verschreibungspflichtig||nur mit Rezept erhältlich|prescription-only|Dieses Schmerzmittel ist verschreibungspflichtig.
+die|Wirkung|die Wirkungen|was ein Medikament im Körper bewirkt|effect|Die Wirkung tritt nach etwa 30 Minuten ein.
+der|Wirkungseintritt|| Zeitpunkt, ab dem ein Medikament wirkt|onset of action|Der Wirkungseintritt ist bei i. v.-Gabe schneller.
+die|Wirkdauer|| wie lange ein Medikament wirkt|duration of action|Die Wirkdauer beträgt etwa acht Stunden.
+die|Überdosierung|die Überdosierungen|Gabe einer zu hohen Dosis|overdose|Bei Überdosierung von Opioiden kann die Atmung aussetzen.
+die|Unterdosierung|die Unterdosierungen|Gabe einer zu niedrigen Dosis|underdosing|Eine Unterdosierung des Antibiotikums kann Resistenzen fördern.
+die|Arzneimittelallergie|die Arzneimittelallergien| allergische Reaktion auf ein Arzneimittel; muss gut sichtbar dokumentiert werden|drug allergy|Die Allergie gegen Penicillin steht rot in der Kurve.
+das|Schmerzmittel|die Schmerzmittel|Medikament gegen Schmerzen; Fachwort: Analgetikum|painkiller|Sie bekommt das Schmerzmittel nach festem Zeitplan.
+das|Schlafmittel|die Schlafmittel|Medikament zum Einschlafen und Durchschlafen; Fachwort: Hypnotikum|sleeping pill|Das Schlafmittel gibt es nur bei Bedarf.
+das|Beruhigungsmittel|die Beruhigungsmittel|Medikament gegen Unruhe und Angst; Fachwort: Sedativum|sedative|Vor der Untersuchung bekam er ein Beruhigungsmittel.
+das|Antihypertensivum|die Antihypertensiva|Medikament gegen Bluthochdruck|antihypertensive|Vor der Gabe des Antihypertensivums messe ich den Blutdruck.
+das|Antidiabetikum|die Antidiabetika|Medikament gegen Diabetes, z. B. Metformin|antidiabetic drug|Am OP-Tag wird das orale Antidiabetikum pausiert.
+das|Antidepressivum|die Antidepressiva|Medikament gegen Depression|antidepressant|Das Antidepressivum wirkt erst nach einigen Wochen.
+das|Neuroleptikum|die Neuroleptika|Medikament gegen Psychosen und starke Unruhe; auch: Antipsychotikum|antipsychotic; neuroleptic|Bei Menschen mit Demenz werden Neuroleptika nur vorsichtig eingesetzt.
+das|Antiepileptikum|die Antiepileptika|Medikament gegen Krampfanfälle|anti-epileptic drug|Das Antiepileptikum muss pünktlich gegeben werden.
+das|Antihistaminikum|die Antihistaminika|Medikament gegen Allergien|antihistamine|Gegen den Juckreiz bekommt sie ein Antihistaminikum.
+das|Kortison|| Hormon-Medikament gegen Entzündungen; Fachwort: Glukokortikoid|cortisone; steroid|Unter Kortison steigt der Blutzucker.
+der|Betablocker|die Betablocker|Medikament, das Puls und Blutdruck senkt|beta blocker|Vor der Gabe des Betablockers kontrolliere ich den Puls.
+der|Protonenpumpenhemmer|die Protonenpumpenhemmer|Magenschutz, senkt die Magensäure, z. B. Pantoprazol|proton pump inhibitor (PPI)|Den Protonenpumpenhemmer nimmt er morgens vor dem Frühstück.
+das|Heparin|| Medikament zur Blutverdünnung, meist subkutan gespritzt|heparin|Zur Thromboseprophylaxe bekommt er abends Heparin s. c.
+das|Zytostatikum|die Zytostatika|Medikament der Chemotherapie, hemmt das Zellwachstum|cytotoxic drug; chemotherapy drug|Beim Umgang mit Zytostatika trage ich Schutzhandschuhe.
+die|Chemotherapie|die Chemotherapien|Behandlung von Krebs mit Zytostatika|chemotherapy|Nach der Chemotherapie ist ihm oft übel.
+der|Impfstoff|die Impfstoffe|Präparat, das vor einer Infektionskrankheit schützt|vaccine|Der Impfstoff wird im Kühlschrank gelagert.
+die|Impfung|die Impfungen|Gabe eines Impfstoffs|vaccination|Die Grippeimpfung wird jedes Jahr empfohlen.
+die|Medikamentengabe|die Medikamentengaben|Verabreichung eines Medikaments|administration of medication|Jede Medikamentengabe wird dokumentiert.
+die|Kühlkette|die Kühlketten|ununterbrochene Kühlung, z. B. für Insulin oder Impfstoffe|cold chain|Insulin im Vorrat muss in der Kühlkette bleiben.
+der|Medikamentenkühlschrank|die Medikamentenkühlschränke|Kühlschrank nur für Arzneimittel, Temperatur 2 bis 8 °C|medication fridge|Die Temperatur im Medikamentenkühlschrank wird täglich kontrolliert.
+der|Anbruch|die Anbrüche|Zeitpunkt, an dem eine Packung oder Flasche geöffnet wurde|opening (of a container)|Auf die Tropfflasche schreibe ich das Anbruchdatum.
+|mörsern (mörsert, hat gemörsert)||eine Tablette zu Pulver zerkleinern|crush (a tablet)|Retardtabletten darf man nicht mörsern.
+|aufziehen (zieht auf, hat aufgezogen)||ein Medikament in eine Spritze füllen|draw up|Ich ziehe das Medikament mit einer frischen Kanüle auf.
+|auflösen (löst auf, hat aufgelöst)||in Flüssigkeit vollständig lösen|dissolve|Die Brausetablette in einem Glas Wasser auflösen.
+|dosieren (dosiert, hat dosiert)||die richtige Menge eines Medikaments festlegen|dose|Das Insulin wird nach Blutzucker dosiert.
+|vertragen (verträgt, hat vertragen)||ein Medikament ohne Beschwerden einnehmen können|tolerate|Haben Sie die Tabletten gut vertragen?
+das|Nitrospray|die Nitrosprays|Spray unter die Zunge bei Angina pectoris, erweitert die Gefäße|nitroglycerin spray|Vor der Gabe von Nitrospray messe ich den Blutdruck.
+das|Morphin|| starkes Opioid gegen Schmerzen und Atemnot|morphine|Morphin wird im Betäubungsmittelbuch dokumentiert.
+das|Paracetamol|| Schmerz- und Fiebermittel|paracetamol; acetaminophen|Gegen das Fieber bekommt sie 1 g Paracetamol.
+das|Ibuprofen|| Schmerzmittel, das auch Entzündungen hemmt|ibuprofen|Ibuprofen nimmt man am besten nach dem Essen.
+das|Metamizol|| starkes Schmerz- und Fiebermittel, als Tropfen oder Infusion|metamizole|Metamizol als Kurzinfusion langsam laufen lassen, sonst fällt der Blutdruck.
+das|Insulinschema|die Insulinschemata|ärztlicher Plan, wie viel Insulin bei welchem Blutzucker gespritzt wird|insulin sliding scale|Laut Insulinschema bekommt er bei 250 mg/dl 4 I. E.
 
 ## grundpflege|🧼|Grundpflege und Körperpflege|Basic care and personal hygiene|Waschen, Mundpflege, Anziehen, Hilfe im Alltag – und wie man darüber mit Patienten spricht.|Washing, oral care, dressing, daily support – and how to talk about it with patients.
 die|Grundpflege|| Hilfe bei Körperpflege, Ernährung, Ausscheidung und Bewegung|basic nursing care|Die Grundpflege übernimmt heute die Pflegehelferin.
@@ -81,3 +133,40 @@ die|Ressource|die Ressourcen|Fähigkeit, die der Patient noch hat und die die Pf
 die|aktivierende Pflege|| Pflege, bei der der Patient so viel wie möglich selbst macht|activating care; enabling care|Durch aktivierende Pflege bleibt er länger selbstständig.
 die|Intimsphäre|| privater, persönlicher Bereich eines Menschen|privacy; intimate sphere|Bei der Körperpflege achte ich auf die Intimsphäre.
 der|Sichtschutz||Wand oder Vorhang, damit niemand zusehen kann|privacy screen|Vor dem Waschen stelle ich einen Sichtschutz auf.
+die|Morgentoilette|die Morgentoiletten|Körperpflege am Morgen: Waschen, Zähneputzen, Kämmen, Anziehen|morning care; morning wash|Bei der Morgentoilette wäscht er Gesicht und Oberkörper selbst.
+die|Abendtoilette|die Abendtoiletten|Körperpflege vor dem Schlafen|evening care|Nach der Abendtoilette lagere ich sie in 30-Grad-Seitenlage.
+die|Bettwäsche|| Bezüge und Laken für das Bett|bed linen|Die Bettwäsche ist nass und wird gewechselt.
+das|Laken|die Laken|großes Tuch auf der Matratze|sheet|Das Laken muss faltenfrei sein, sonst droht ein Dekubitus.
+die|Einmalunterlage|die Einmalunterlagen|saugfähige Unterlage zum Schutz des Bettes|disposable underpad; bed pad|Ich lege eine Einmalunterlage unter das Gesäß.
+das|Handtuch|die Handtücher|Tuch zum Abtrocknen|towel|Bitte reichen Sie mir das Handtuch.
+die|Waschlotion|die Waschlotionen|milde, flüssige Seife für die Körperpflege|body wash|Für trockene Haut nehmen wir eine rückfettende Waschlotion.
+die|Hautcreme|die Hautcremes|Pflegeprodukt gegen trockene Haut|skin cream; moisturiser|Nach dem Waschen creme ich die Beine mit Hautcreme ein.
+die|Hautbeobachtung|die Hautbeobachtungen|genaues Ansehen der Haut auf Rötungen, Verletzungen und Veränderungen|skin inspection|Die Hautbeobachtung mache ich bei jeder Körperpflege.
+die|Zahnbürste|die Zahnbürsten|Bürste zum Zähneputzen|toothbrush|Er kann die Zahnbürste noch selbst halten.
+die|Zahnpasta|die Zahnpasten|Paste zum Zähneputzen|toothpaste|Ich gebe etwas Zahnpasta auf die Zahnbürste.
+die|Prothesendose|die Prothesendosen|Behälter für die Zahnprothese|denture box|Nachts liegt die Zahnprothese in der Prothesendose.
+das|Hörgerät|die Hörgeräte|kleines Gerät hinter oder im Ohr, das den Schall verstärkt|hearing aid|Bitte setzen Sie Ihr Hörgerät ein, dann können wir besser sprechen.
+die|Brille|die Brillen|Sehhilfe|glasses|Die Brille liegt auf dem Nachttisch.
+das|Nachthemd|die Nachthemden|Hemd zum Schlafen|nightgown; nightshirt|Möchten Sie ein frisches Nachthemd?
+die|Wäsche|| Kleidung und Textilien, die gewaschen werden|laundry; clothes|Die Tochter bringt frische Wäsche mit.
+die|Bettruhe|| Patient muss im Bett bleiben|bed rest|Er hat heute noch strenge Bettruhe.
+das|Bettbad|die Bettbäder|Ganzkörperwaschung im Bett|bed bath|Wegen der Bettruhe machen wir ein Bettbad.
+das|Duschen|| Körperpflege unter der Dusche|showering|Mit dem Duschstuhl ist Duschen wieder möglich.
+der|Duschstuhl|die Duschstühle|Stuhl für die Dusche, damit der Patient sitzen kann|shower chair|Der Duschstuhl steht schon im Bad.
+der|Haltegriff|die Haltegriffe|Griff an der Wand zum Festhalten|grab bar|Halten Sie sich bitte am Haltegriff fest.
+die|Selbstpflege|| alles, was ein Mensch selbst für seine Pflege tun kann|self-care|Unser Ziel ist, die Selbstpflege zu fördern.
+das|Selbstpflegedefizit|die Selbstpflegedefizite|Bereich, in dem ein Mensch sich nicht mehr selbst versorgen kann|self-care deficit|Beim Ankleiden besteht ein Selbstpflegedefizit.
+|teilweise Übernahme||Pflegekraft übernimmt nur einen Teil der Pflege, den Rest macht der Patient|partial assistance|Bei der Körperpflege ist eine teilweise Übernahme nötig: Rücken und Beine.
+|vollständige Übernahme||Pflegekraft übernimmt die Pflege ganz|full assistance|Bei der Körperpflege ist eine vollständige Übernahme nötig.
+|Hilfe zur Selbsthilfe||Unterstützung, damit der Mensch möglichst viel selbst tun kann|helping people to help themselves|In der aktivierenden Pflege bieten wir Hilfe zur Selbsthilfe.
+das|Schamgefühl|die Schamgefühle|Gefühl der Peinlichkeit, z. B. bei der Intimpflege|sense of shame; modesty|Ich achte auf ihr Schamgefühl und decke sie zu.
+die|Schlafgewohnheit|die Schlafgewohnheiten|wie und wann jemand gewöhnlich schläft|sleep habit|Im Aufnahmegespräch frage ich nach den Schlafgewohnheiten.
+die|Ohrenpflege|| Reinigung der Ohrmuschel; keine Wattestäbchen in den Gehörgang|ear care|Bei der Ohrenpflege reinige ich nur die Ohrmuschel.
+die|Augenpflege|| Reinigung der Augen vom äußeren zum inneren Augenwinkel, für jedes Auge ein frischer Tupfer|eye care|Bei der Augenpflege nehme ich für jedes Auge einen neuen Tupfer.
+die|Fußpflege|| Pflege der Füße und Nägel; bei Diabetes nur durch Fachpersonal|foot care|Die Fußpflege macht bei Diabetikern die Podologin.
+|abtrocknen (trocknet ab, hat abgetrocknet)||mit einem Handtuch trocken machen|dry (off)|Die Zehenzwischenräume gut abtrocknen.
+|eincremen (cremt ein, hat eingecremt)||Creme auf die Haut auftragen|apply cream|Ich creme die trockene Haut ein.
+|kämmen (kämmt, hat gekämmt)||die Haare mit einem Kamm ordnen|comb|Sie möchte sich die Haare selbst kämmen.
+|rasieren (rasiert, hat rasiert)||Bart- oder Körperhaare entfernen|shave|Darf ich Sie rasieren?
+|ausziehen (zieht aus, hat ausgezogen)||Kleidung ablegen|undress|Bei einer Lähmung zuerst den gesunden Arm ausziehen.
+|anziehen (zieht an, hat angezogen)||Kleidung anlegen|dress; put on|Beim Anziehen beginne ich mit dem betroffenen Arm.

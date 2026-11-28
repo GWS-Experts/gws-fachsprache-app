@@ -1,0 +1,290 @@
+## patientensprache|🗣️|Patientensprache verstehen|Understanding patients' language|So beschreiben Patienten ihre Beschwerden im Alltag – mit dem passenden Fachbegriff für Bericht und Übergabe.|How patients describe their complaints in everyday words – with the matching medical term for reports and handovers.
+|Wasser in den Beinen||Patientensprache für Ödeme an den Beinen|fluid in the legs; swollen legs|„Ich habe Wasser in den Beinen.“ – Im Bericht: Beinödeme beidseits.
+|Es ist mir schwarz vor Augen geworden.||Patientensprache für kurzen Schwindel bis zur Ohnmacht, oft bei niedrigem Blutdruck|I blacked out; everything went black|„Beim Aufstehen ist mir schwarz vor Augen geworden.“ – Fachlich: orthostatische Dysregulation, V. a. Synkope.
+|Mir dreht sich alles.||Patientensprache für Drehschwindel; Fachwort: Vertigo|everything is spinning|„Mir dreht sich alles, wenn ich den Kopf bewege.“
+|Ich bekomme keine Luft.||Patientensprache für Atemnot; Fachwort: Dyspnoe|I can't breathe|„Ich bekomme keine Luft, wenn ich die Treppe gehe.“ – Belastungsdyspnoe.
+|Mir ist die Luft weggeblieben.||Patientensprache für plötzliche Atemnot|I couldn't catch my breath|„Nachts ist mir die Luft weggeblieben.“
+|Es pfeift beim Atmen.||Patientensprache für ein pfeifendes Atemgeräusch, z. B. bei Asthma oder COPD; Fachwort: Giemen|there's a wheeze when I breathe|„Es pfeift beim Atmen.“ – Exspiratorisches Giemen.
+|Ich habe es mit dem Herzen.||Patientensprache für eine Herzerkrankung, meist Herzinsuffizienz oder KHK|I have heart trouble|„Ich habe es mit dem Herzen.“ – Ich frage nach: Was genau hat der Arzt gesagt?
+|Mein Herz rast.||Patientensprache für schnellen Puls; Fachwort: Tachykardie|my heart is racing|„Seit heute Morgen rast mein Herz.“
+|Mein Herz stolpert.||Patientensprache für unregelmäßigen Herzschlag; Fachwort: Arrhythmie, Extrasystolen|my heart skips a beat|„Mein Herz stolpert manchmal.“
+|Es drückt auf der Brust.||Patientensprache für Druckgefühl in der Brust; Warnzeichen für Angina pectoris oder Herzinfarkt|there's pressure on my chest|„Es drückt auf der Brust, wie ein Elefant.“ – Sofort Arzt informieren.
+|Ich habe Zucker.||Patientensprache für Diabetes mellitus|I have diabetes ("sugar")|„Ich habe Zucker und spritze Insulin.“
+|Ich habe Blutdruck.||Patientensprache für Bluthochdruck; Fachwort: Hypertonie|I have high blood pressure|„Ich habe Blutdruck und nehme Tabletten.“ – Arterielle Hypertonie.
+|Ich habe einen Schlag gehabt.||Patientensprache für Schlaganfall; Fachwort: Apoplex, Insult|I had a stroke|„Mein Mann hat letztes Jahr einen Schlag gehabt.“
+|Ich habe Rheuma.||Patientensprache für Gelenk- oder Muskelerkrankungen, oft rheumatoide Arthritis|I have rheumatism|„Ich habe Rheuma in den Händen.“
+|Ich habe Wasser in der Lunge.||Patientensprache für Flüssigkeit in oder um die Lunge; Fachwort: Lungenödem oder Pleuraerguss|I have fluid on my lungs|„Der Arzt sagt, ich habe Wasser in der Lunge.“
+|Ich habe es an der Galle.||Patientensprache für Gallenbeschwerden, meist Gallensteine|I have gallbladder trouble|„Ich habe es an der Galle, nach fettem Essen tut es weh.“
+|Ich habe es mit dem Magen.||Patientensprache für Magenbeschwerden, z. B. Gastritis oder Sodbrennen|I have stomach trouble|„Ich habe es mit dem Magen, deshalb esse ich nur Zwieback.“
+|Mir ist schlecht.||Patientensprache für Übelkeit; Fachwort: Nausea|I feel sick|„Mir ist schlecht, ich glaube, ich muss mich übergeben.“
+|Ich muss mich übergeben.||Patientensprache für Erbrechen; Fachwort: Emesis|I'm going to be sick|„Schnell, ich muss mich übergeben!“ – Ich reiche die Nierenschale.
+|Ich spucke Blut.||Patientensprache für Bluterbrechen oder Bluthusten; nachfragen: Kommt es aus dem Magen oder aus der Lunge?|I'm spitting blood|„Ich spucke Blut.“ – Ich frage: Haben Sie es erbrochen oder ausgehustet?
+|Ich kann nicht.||Patientensprache für Verstopfung oder Probleme beim Wasserlassen; nachfragen|I can't go (to the toilet)|„Ich kann seit drei Tagen nicht.“ – Meinen Sie Stuhlgang?
+|Ich habe Dünnpfiff.||umgangssprachlich für Durchfall; Fachwort: Diarrhö|I've got the runs|„Ich habe seit gestern Dünnpfiff.“
+|Ich muss ständig aufs Klo.||Patientensprache für häufiges Wasserlassen; Fachwort: Pollakisurie|I keep needing the loo|„Ich muss ständig aufs Klo und es brennt.“
+|Ich muss mal.||höfliche Patientensprache: ich muss zur Toilette|I need the toilet|„Schwester, ich muss mal.“ – Ich bringe Sie gleich zur Toilette.
+|Ich kann das Wasser nicht halten.||Patientensprache für Harninkontinenz|I can't hold my water|„Ich kann das Wasser nicht mehr halten, das ist mir peinlich.“
+|Es brennt beim Pinkeln.||umgangssprachlich für Schmerzen beim Wasserlassen; Fachwort: Dysurie|it burns when I pee|„Es brennt beim Pinkeln.“ – V. a. Harnwegsinfekt.
+|Ich habe einen Blähbauch.||Patientensprache für aufgeblähten Bauch; Fachwort: Meteorismus|my belly is bloated|„Ich habe einen Blähbauch nach dem Essen.“
+|Mir ist ganz flau.||Patientensprache für Schwäche, leichte Übelkeit oder Unterzucker-Gefühl|I feel queasy; I feel faint|„Mir ist ganz flau im Magen.“ – Ich messe den Blutzucker.
+|Ich bin so schlapp.||Patientensprache für Schwäche und Müdigkeit|I feel so run-down|„Ich bin so schlapp, ich komme kaum aus dem Bett.“
+|Ich bin ganz kaputt.||umgangssprachlich für sehr müde und erschöpft|I'm worn out|„Nach der Physiotherapie bin ich ganz kaputt.“
+|Ich habe Kreislauf.||Patientensprache für Kreislaufprobleme mit Schwindel, oft niedriger Blutdruck|I've got circulation problems|„Ich habe heute wieder Kreislauf.“ – RR messen.
+|Ich habe Fieber.||Patient fühlt sich heiß; immer messen, ob wirklich Fieber vorliegt|I have a temperature|„Ich glaube, ich habe Fieber.“ – Ich messe nach: 37,6 °C, subfebril.
+|Ich friere so.||Patientensprache für Kältegefühl, evtl. Schüttelfrost im Fieberanstieg|I'm freezing|„Ich friere so, mir klappern die Zähne.“ – Schüttelfrost, Blutkultur nach AO.
+|Mir kribbelt es in den Füßen.||Patientensprache für Missempfindung; Fachwort: Parästhesie|my feet are tingling|„Mir kribbelt es in den Füßen.“ – z. B. bei Polyneuropathie.
+|Mein Bein ist eingeschlafen.||Patientensprache für Taubheitsgefühl und Kribbeln nach Druck|my leg has gone to sleep|„Mein Bein ist eingeschlafen.“
+|Ich kann den Arm nicht mehr bewegen.||mögliches Zeichen einer Lähmung; Fachwort: Parese|I can't move my arm|„Ich kann den Arm nicht mehr bewegen.“ – Sofort an Schlaganfall denken.
+|Ich sehe alles doppelt.||Patientensprache für Doppelbilder; Fachwort: Diplopie|I'm seeing double|„Seit heute Morgen sehe ich alles doppelt.“
+|Ich höre schlecht.||Patientensprache für Hörminderung|I'm hard of hearing|„Sprechen Sie bitte lauter, ich höre schlecht.“
+|Ich bin durcheinander.||Patientensprache für Verwirrtheit oder Desorientierung|I'm confused|„Ich bin ganz durcheinander, wo bin ich?“
+|Ich kann nicht schlafen.||Patientensprache für Schlafstörung; Fachwort: Insomnie|I can't sleep|„Ich kann nachts nicht schlafen.“ – Ich frage nach Ursachen: Schmerzen, Sorgen, Lärm?
+|Ich habe keinen Hunger.||Patientensprache für Appetitlosigkeit; Fachwort: Inappetenz|I'm not hungry|„Ich habe keinen Hunger, nur Durst.“
+|Ich kann nicht richtig schlucken.||Patientensprache für Schluckstörung; Fachwort: Dysphagie|I can't swallow properly|„Ich kann nicht richtig schlucken, es bleibt stecken.“
+|Das Essen bleibt mir im Hals stecken.||Patientensprache für Schluckstörung oder Engstelle in der Speiseröhre|food gets stuck in my throat|„Das Essen bleibt mir im Hals stecken.“
+|Mir läuft die Nase.||Patientensprache für Schnupfen; Fachwort: Rhinitis|my nose is running|„Mir läuft die Nase und ich niese ständig.“
+|Ich habe einen Frosch im Hals.||Redewendung für Heiserkeit oder Räuspern|I have a frog in my throat|„Ich habe einen Frosch im Hals.“
+|Ich habe einen Kater.||umgangssprachlich für Beschwerden nach zu viel Alkohol|I have a hangover|„Ich habe einen Kater.“ – Ich frage nach der Trinkmenge.
+|Mir tut alles weh.||Patientensprache für Schmerzen am ganzen Körper; genau nachfragen|everything hurts|„Mir tut alles weh.“ – Wo ist es am schlimmsten?
+|Es sticht.||Patientensprache für stechenden Schmerz|it's stabbing|„Es sticht beim Einatmen.“ – Atemabhängiger Schmerz.
+|Es zieht.||Patientensprache für ziehenden Schmerz|it's pulling; it aches|„Es zieht vom Rücken ins Bein.“ – Ausstrahlender Schmerz.
+|Es pocht.||Patientensprache für pochenden Schmerz|it's throbbing|„Der Finger pocht.“ – Zeichen für Entzündung.
+|Es juckt.||Patientensprache für Juckreiz; Fachwort: Pruritus|it itches|„Es juckt am ganzen Körper.“
+|Ich habe Hexenschuss.||Patientensprache für plötzlichen Rückenschmerz; Fachwort: Lumbago|I've put my back out|„Beim Bücken hatte ich einen Hexenschuss.“
+|Ich habe einen Bluterguss.||Patientensprache für blauen Fleck; Fachwort: Hämatom|I have a bruise|„Ich habe einen Bluterguss am Arm.“
+|ein blauer Fleck||Patientensprache für Hämatom|a bruise|„Ich habe einen blauen Fleck am Knie.“
+|offenes Bein||Patientensprache für Ulcus cruris|leg ulcer|„Ich habe seit Monaten ein offenes Bein.“
+|Raucherbein||Patientensprache für periphere arterielle Verschlusskrankheit (pAVK)|smoker's leg; peripheral arterial disease|„Mein Vater hat ein Raucherbein.“
+|Schaufensterkrankheit||Patientensprache für pAVK: Schmerzen beim Gehen zwingen zum Stehenbleiben|intermittent claudication|„Ich habe die Schaufensterkrankheit, nach 100 Metern muss ich stehen bleiben.“
+|Blutvergiftung||Patientensprache für Sepsis|blood poisoning|„Hat er eine Blutvergiftung?“ – Der Arzt erklärt die Sepsis.
+|Gehirnerschütterung||Patientensprache für leichte Verletzung des Gehirns; Fachwort: Commotio cerebri|concussion|„Habe ich eine Gehirnerschütterung?“
+|großes Geschäft / kleines Geschäft||umgangssprachlich für Stuhlgang / Wasserlassen|number two / number one|„Ich muss ein großes Geschäft machen.“
+|Stuhlgang haben||neutral für Darmentleerung; Fachwort: Defäkation|have a bowel movement|Hatten Sie heute schon Stuhlgang?
+|Pipi / Kaka||Kindersprache, manchmal auch bei Menschen mit Demenz|wee / poo|Bei Demenz übernehme ich die Wörter, die die Bewohnerin versteht.
+|Bauchweh||umgangssprachlich für Bauchschmerzen|tummy ache|„Ich habe Bauchweh.“
+|Halsweh||umgangssprachlich für Halsschmerzen|sore throat|„Ich habe Halsweh und Schluckbeschwerden.“
+|Zipperlein||umgangssprachlich für kleine Beschwerden, besonders im Alter|aches and pains|„Das sind nur die Zipperlein vom Alter.“
+|Herzkasper||umgangssprachlich für Herzanfall oder Herzinfarkt|heart attack (slang)|„Ich dachte, ich bekomme einen Herzkasper.“
+|Tropf||Patientensprache für Infusion|drip|„Wann kommt der Tropf ab?“ – Die Infusion läuft noch eine Stunde.
+|Braunüle||Markenname, oft für peripheren Venenkatheter benutzt|cannula; IV line|„Die Braunüle tut weh.“ – Ich kontrolliere die Einstichstelle.
+|Spritze in den Bauch||Patientensprache für subkutane Injektion, z. B. Heparin|injection in the tummy|„Bekomme ich heute wieder die Spritze in den Bauch?“
+|Wassertablette||Patientensprache für Diuretikum|water tablet|„Nach der Wassertablette muss ich ständig zur Toilette.“
+|Pille gegen den Druck||Patientensprache für Blutdruckmedikament|blood pressure pill|„Meine Pille gegen den Druck habe ich vergessen.“
+|Schlaftablette||Patientensprache für Schlafmittel; Fachwort: Hypnotikum|sleeping pill|„Kann ich eine Schlaftablette haben?“
+|künstlicher Darmausgang||Patientensprache für Stoma|artificial bowel outlet; stoma|„Seit der OP habe ich einen künstlichen Darmausgang.“
+|Schlauch in der Blase||Patientensprache für Blasenkatheter|tube in the bladder|„Wann kommt der Schlauch aus der Blase?“ – Der Dauerkatheter wird morgen entfernt.
+|Magenschlauch||Patientensprache für Magensonde|stomach tube|„Ich will den Magenschlauch nicht.“
+|Herzschrittmacher||Gerät, das den Herzschlag steuert; Patienten sagen oft nur „Schrittmacher“|pacemaker|„Ich habe einen Schrittmacher.“ – Kein MRT ohne Rücksprache.
+|Wechseljahre||Lebensphase von Frauen, in der die Hormonproduktion nachlässt; Fachwort: Klimakterium|menopause|„Ich bin in den Wechseljahren und habe Hitzewallungen.“
+
+## redemittel-uebergabe|🔄|Redemittel: Übergabe und Pflegebericht|Phrases: handover and nursing report|Feste Formulierungen für die mündliche Übergabe und den schriftlichen Pflegebericht – sachlich, kurz und vollständig.|Set phrases for verbal handovers and written nursing reports – factual, brief and complete.
+|Ich übergebe jetzt …||Einstieg in die Übergabe eines Patienten|I'm now handing over …|Ich übergebe jetzt Frau Meier, Zimmer 12, Bett am Fenster.
+|Es handelt sich um …||Patienten vorstellen: Name, Alter, Diagnose|This is … / We're talking about …|Es handelt sich um Herrn Schmidt, 78 Jahre, aufgenommen mit Pneumonie.
+|… wurde gestern mit … aufgenommen.||Aufnahmegrund nennen|… was admitted yesterday with …|Er wurde gestern mit Verdacht auf Herzinfarkt aufgenommen.
+|Er ist am … postoperativen Tag.||Stand nach einer Operation angeben|He is on day … after surgery|Sie ist am zweiten postoperativen Tag nach Hüft-TEP.
+|Bekannte Vorerkrankungen sind …||Vorerkrankungen nennen|Known pre-existing conditions are …|Bekannte Vorerkrankungen sind Diabetes mellitus Typ 2 und eine KHK.
+|Der Allgemeinzustand ist …||den Gesamtzustand beschreiben: gut, reduziert, stark reduziert|The general condition is …|Der Allgemeinzustand ist reduziert, sie ist sehr müde.
+|Die Vitalzeichen sind stabil.||alle Vitalwerte im Normbereich|Vital signs are stable|Die Vitalzeichen sind stabil, RR 130/80, Puls 76.
+|Der Blutdruck lag bei …||Messwert berichten|Blood pressure was …|Der Blutdruck lag um 6 Uhr bei 160/95 mmHg.
+|Er ist zu allen Qualitäten orientiert.||Patient ist zeitlich, örtlich, situativ und zur Person orientiert|He is fully oriented|Er ist wach und zu allen Qualitäten orientiert.
+|Sie ist zeitlich nicht orientiert.||Orientierungsstörung genau benennen|She is not oriented to time|Sie ist zeitlich nicht orientiert, weiß aber, dass sie im Krankenhaus ist.
+|In der Nacht war er unruhig.||Verlauf der Nacht beschreiben|He was restless during the night|In der Nacht war er unruhig und wollte mehrmals aufstehen.
+|Die Nacht verlief ruhig.||Nacht ohne Besonderheiten|The night was uneventful|Die Nacht verlief ruhig, sie hat durchgeschlafen.
+|Es gab keine besonderen Vorkommnisse.||feste Formel: nichts Auffälliges passiert|There were no incidents|Im Spätdienst gab es keine besonderen Vorkommnisse.
+|Er klagt über …||Beschwerden des Patienten berichten|He complains of …|Er klagt über Schmerzen im rechten Knie, NRS 5.
+|Sie gibt Schmerzen von … auf der Skala an.||Schmerzstärke berichten|She rates her pain at … on the scale|Sie gibt Schmerzen von 6 auf der Skala von 0 bis 10 an.
+|Nach Gabe von … besserten sich die Beschwerden.||Wirkung einer Maßnahme beschreiben|After giving … the symptoms improved|Nach Gabe von 1 g Metamizol besserten sich die Schmerzen auf NRS 2.
+|Die Bedarfsmedikation wurde um … Uhr gegeben.||Bedarfsgabe mit Uhrzeit berichten|The PRN medication was given at …|Die Bedarfsmedikation wurde um 2 Uhr gegeben.
+|Er hat gut gegessen und getrunken.||Ernährung kurz beschreiben|He ate and drank well|Er hat gut gegessen und getrunken, Trinkmenge 1,5 Liter.
+|Die Trinkmenge lag bei …||Trinkmenge berichten|Fluid intake was …|Die Trinkmenge lag bei nur 800 ml, bitte weiter motivieren.
+|Die Bilanz ist positiv / negativ.||Ein- und Ausfuhr vergleichen: mehr Einfuhr = positiv|The fluid balance is positive / negative|Die Bilanz ist seit gestern um 600 ml positiv.
+|Letzter Stuhlgang war am …||Stuhlgang angeben|Last bowel movement was on …|Letzter Stuhlgang war vor drei Tagen, heute Abführmittel nach AO.
+|Er ist kontinent / inkontinent.||Kontinenz angeben|He is continent / incontinent|Er ist tagsüber kontinent, nachts trägt er eine Vorlage.
+|Er wird zweistündlich gelagert.||Lagerungsintervall angeben|He is repositioned every two hours|Er wird zweistündlich gelagert, zuletzt um 4 Uhr in 30-Grad-Seitenlage links.
+|Sie wurde an die Bettkante mobilisiert.||Mobilisationsstand angeben|She was mobilised to the edge of the bed|Sie wurde heute zum ersten Mal an die Bettkante mobilisiert.
+|Er braucht Unterstützung bei …||Hilfebedarf beschreiben|He needs help with …|Er braucht Unterstützung beim Waschen des Rückens und der Beine.
+|Sie ist selbstständig.||Patient braucht keine Hilfe|She is independent|Bei der Körperpflege ist sie selbstständig.
+|Die Wunde ist reizlos.||feste Formel: keine Entzündungszeichen|The wound is clean and dry / shows no signs of infection|Die Wunde ist reizlos, der Verband ist trocken.
+|Der Verband ist trocken und intakt.||Verband ist in Ordnung|The dressing is dry and intact|Der Verband ist trocken und intakt, nächster Wechsel morgen.
+|Der Zugang liegt seit … Tagen.||Liegedauer eines Zugangs angeben|The cannula has been in for … days|Der Zugang liegt seit drei Tagen, die Einstichstelle ist reizlos.
+|Die Infusion läuft mit …||Infusion und Laufrate angeben|The infusion is running at …|Die Infusion läuft mit 100 ml pro Stunde.
+|Der Dauerkatheter fördert klaren Urin.||Urinausscheidung über Katheter beschreiben|The catheter is draining clear urine|Der Dauerkatheter fördert klaren, hellgelben Urin.
+|Der Arzt wurde informiert.||Weitergabe an den Arzt dokumentieren|The doctor was informed|Der Arzt wurde informiert und hat eine Blutkultur angeordnet.
+|Es wurde angeordnet, dass …||ärztliche Anordnung weitergeben|It was ordered that …|Es wurde angeordnet, dass er ab Mitternacht nüchtern bleibt.
+|Für heute ist … geplant.||geplante Untersuchungen und Termine nennen|… is planned for today|Für heute ist eine Gastroskopie um 10 Uhr geplant.
+|Bitte achtet auf …||Hinweis an das nächste Team|Please watch out for …|Bitte achtet auf den Blutzucker, er war abends niedrig.
+|Bitte noch erledigen: …||offene Aufgaben übergeben|Still to do: …|Bitte noch erledigen: Blutentnahme um 8 Uhr und Anmeldung zum Röntgen.
+|Die Angehörigen sind informiert.||Kommunikation mit der Familie berichten|The relatives have been informed|Die Angehörigen sind informiert und kommen um 15 Uhr.
+|Bei Rückfragen bin ich unter … erreichbar.||Erreichbarkeit nennen|For questions I can be reached at …|Bei Rückfragen bin ich unter der 345 erreichbar.
+|Gibt es noch Fragen zu …?||Abschluss der Übergabe|Are there any questions about …?|Gibt es noch Fragen zu Frau Meier?
+|Laut Angaben des Patienten …||kennzeichnen, dass eine Information vom Patienten stammt|According to the patient …|Laut Angaben des Patienten hat er seit gestern nichts gegessen.
+|Pat. gibt an, …||Kurzform im Pflegebericht: Aussage des Patienten|Pt. states that …|Pat. gibt an, dass er schlecht geschlafen hat.
+|Pat. wirkt …||eigene Beobachtung vorsichtig beschreiben|Pt. appears …|Pat. wirkt ängstlich und fragt häufig nach seiner Frau.
+|Pat. lehnt … ab.||Ablehnung einer Maßnahme dokumentieren|Pt. declines …|Pat. lehnt die Körperpflege heute ab, erneutes Angebot im Spätdienst.
+|Maßnahme durchgeführt, Wirkung: …||Maßnahme und Ergebnis im Bericht verbinden|Intervention done, effect: …|Wadenwickel angelegt, Wirkung: Temperatur nach 30 Minuten 38,2 °C.
+|Im Verlauf …||zeitliche Entwicklung beschreiben|Over time … / Subsequently …|Im Verlauf besserte sich die Atemnot.
+|Zustand unverändert.||feste Formel: keine Veränderung|Condition unchanged|Zustand unverändert, Vitalzeichen stabil.
+|Zustand verschlechtert, Arzt informiert.||feste Formel bei Verschlechterung|Condition deteriorated, doctor informed|Zustand verschlechtert, Arzt informiert, Verlegung auf die IMC.
+
+## redemittel-gespraech|🤝|Redemittel: Gespräche mit Patienten|Phrases: talking to patients|Freundlich, klar und höflich: Formulierungen für Begrüßung, Anamnese, Erklären, Beruhigen und schwierige Situationen.|Friendly, clear and polite: phrases for greeting, taking a history, explaining, reassuring and difficult situations.
+|Guten Morgen, mein Name ist …, ich bin heute Ihre Pflegefachkraft.||Begrüßung und Vorstellung zu Dienstbeginn|Good morning, my name is …, I'm your nurse today|Guten Morgen, mein Name ist Ana, ich bin heute Ihre Pflegefachkraft.
+|Wie geht es Ihnen heute?||offene Frage nach dem Befinden|How are you today?|Wie geht es Ihnen heute? Haben Sie gut geschlafen?
+|Darf ich …?||höflich um Erlaubnis bitten, z. B. vor einer Berührung|May I …?|Darf ich mir Ihre Wunde ansehen?
+|Ich würde jetzt gerne …||Maßnahme freundlich ankündigen|I'd like to … now|Ich würde jetzt gerne Ihren Blutdruck messen.
+|Ich erkläre Ihnen kurz, was ich mache.||vor einer Maßnahme informieren|Let me briefly explain what I'm doing|Ich erkläre Ihnen kurz, was ich mache: Ich lege einen neuen Verband an.
+|Das kann jetzt kurz unangenehm sein.||auf Schmerz oder Unbehagen vorbereiten|This may be a bit uncomfortable|Das kann jetzt kurz unangenehm sein, ich steche gleich.
+|Sagen Sie mir bitte sofort, wenn …||Patient zur Rückmeldung auffordern|Please tell me immediately if …|Sagen Sie mir bitte sofort, wenn Ihnen schwindelig wird.
+|Seit wann haben Sie die Beschwerden?||Beginn der Beschwerden erfragen|How long have you had these symptoms?|Seit wann haben Sie die Bauchschmerzen?
+|Wo genau tut es weh?||Schmerzlokalisation erfragen|Where exactly does it hurt?|Wo genau tut es weh? Können Sie mit dem Finger darauf zeigen?
+|Wie würden Sie den Schmerz beschreiben?||Schmerzcharakter erfragen|How would you describe the pain?|Wie würden Sie den Schmerz beschreiben – stechend, dumpf oder brennend?
+|Wie stark sind die Schmerzen von 0 bis 10?||Schmerzintensität mit der Skala erfragen|How bad is the pain from 0 to 10?|Wie stark sind die Schmerzen von 0 bis 10, wenn 10 der stärkste vorstellbare Schmerz ist?
+|Strahlt der Schmerz aus?||nach Ausstrahlung fragen|Does the pain spread anywhere?|Strahlt der Schmerz in den Arm oder in den Rücken aus?
+|Was macht es besser oder schlechter?||lindernde und verstärkende Faktoren erfragen|What makes it better or worse?|Was macht es besser oder schlechter – Liegen, Gehen, Essen?
+|Nehmen Sie regelmäßig Medikamente?||Medikamentenanamnese|Do you take any regular medication?|Nehmen Sie regelmäßig Medikamente? Haben Sie einen Medikamentenplan dabei?
+|Haben Sie Allergien?||Allergien erfragen|Do you have any allergies?|Haben Sie Allergien, zum Beispiel gegen Medikamente oder Pflaster?
+|Hatten Sie schon einmal eine Operation?||Vorgeschichte erfragen|Have you ever had an operation?|Hatten Sie schon einmal eine Operation oder eine Narkose?
+|Wer ist Ihre Kontaktperson?||Bezugsperson für Notfälle erfragen|Who is your contact person?|Wer ist Ihre Kontaktperson, falls wir jemanden informieren müssen?
+|Haben Sie eine Patientenverfügung?||nach Vorsorgedokumenten fragen|Do you have a living will?|Haben Sie eine Patientenverfügung oder eine Vorsorgevollmacht?
+|Brauchen Sie Hilfe beim …?||Hilfebedarf erfragen|Do you need help with …?|Brauchen Sie Hilfe beim Anziehen?
+|Was können Sie noch selbst machen?||Ressourcen erfragen|What can you still do yourself?|Was können Sie noch selbst machen? Das Gesicht waschen Sie bestimmt allein.
+|Habe ich Sie richtig verstanden, dass …?||Verständnis sichern|Have I understood correctly that …?|Habe ich Sie richtig verstanden, dass die Schmerzen nachts schlimmer sind?
+|Können Sie das bitte wiederholen?||um Wiederholung bitten|Could you repeat that, please?|Entschuldigung, können Sie das bitte wiederholen?
+|Was meinen Sie mit …?||Patientensprache klären|What do you mean by …?|Was meinen Sie mit „Ich habe Kreislauf“?
+|Können Sie mir mit eigenen Worten sagen, was …?||prüfen, ob der Patient die Erklärung verstanden hat|Can you tell me in your own words what …?|Können Sie mir mit eigenen Worten sagen, wie Sie das Insulin spritzen?
+|Ich verstehe, dass Sie …||Gefühle anerkennen|I understand that you …|Ich verstehe, dass Sie Angst vor der Operation haben.
+|Das ist eine ganz normale Reaktion.||beruhigen und normalisieren|That's a completely normal reaction|Dass Sie nervös sind, ist eine ganz normale Reaktion.
+|Machen Sie sich keine Sorgen, wir …||beruhigen mit konkreter Information|Don't worry, we …|Machen Sie sich keine Sorgen, wir kontrollieren den Blutzucker regelmäßig.
+|Es tut mir leid, dass Sie warten mussten.||sich für eine Verzögerung entschuldigen|I'm sorry you had to wait|Es tut mir leid, dass Sie warten mussten, es gab einen Notfall.
+|Ich kümmere mich darum.||Hilfe zusagen|I'll take care of it|Sie haben noch kein Mittagessen? Ich kümmere mich darum.
+|Ich gebe das an den Arzt weiter.||Frage oder Problem weitergeben, wenn man nicht zuständig ist|I'll pass that on to the doctor|Das ist eine gute Frage, ich gebe das an den Arzt weiter.
+|Dazu kann Ihnen der Arzt mehr sagen.||bei Fragen zur Diagnose an den Arzt verweisen|The doctor can tell you more about that|Dazu kann Ihnen der Arzt bei der Visite mehr sagen.
+|Darüber darf ich Ihnen leider keine Auskunft geben.||Schweigepflicht freundlich einhalten|I'm afraid I can't give you any information about that|Darüber darf ich Ihnen am Telefon leider keine Auskunft geben.
+|Bitte klingeln Sie, wenn Sie etwas brauchen.||auf die Klingel hinweisen|Please ring if you need anything|Bitte klingeln Sie, wenn Sie etwas brauchen – auch nachts.
+|Bitte stehen Sie nicht allein auf.||Sturzgefahr ansprechen|Please don't get up on your own|Bitte stehen Sie nicht allein auf, sondern klingeln Sie.
+|Ich bin gleich wieder bei Ihnen.||kurze Abwesenheit ankündigen|I'll be right back with you|Ich hole nur die Medikamente, ich bin gleich wieder bei Ihnen.
+|Möchten Sie lieber … oder …?||Wahlmöglichkeit geben, Selbstbestimmung fördern|Would you rather … or …?|Möchten Sie lieber duschen oder sich am Waschbecken waschen?
+|Ich respektiere Ihre Entscheidung.||Ablehnung des Patienten annehmen|I respect your decision|Ich respektiere Ihre Entscheidung, darf ich später noch einmal fragen?
+|Wie kann ich Ihnen helfen?||offenes Hilfsangebot|How can I help you?|Sie haben geklingelt – wie kann ich Ihnen helfen?
+|Haben Sie noch Fragen?||Gespräch abschließen|Do you have any more questions?|Haben Sie noch Fragen zur Untersuchung morgen?
+|Ich wünsche Ihnen eine gute Nacht.||Verabschiedung am Abend|I wish you a good night|Ich wünsche Ihnen eine gute Nacht, der Nachtdienst kommt um 22 Uhr vorbei.
+|Ich verstehe Ihren Ärger.||auf eine Beschwerde eingehen|I understand your frustration|Ich verstehe Ihren Ärger, lassen Sie uns gemeinsam eine Lösung finden.
+|Was kann ich konkret für Sie tun?||Beschwerde lösungsorientiert aufnehmen|What can I do for you specifically?|Was kann ich konkret für Sie tun, damit Sie besser schlafen?
+|Bitte sprechen Sie in einem ruhigen Ton mit mir.||Grenze setzen bei verbaler Aggression|Please speak to me calmly|Ich möchte Ihnen helfen. Bitte sprechen Sie in einem ruhigen Ton mit mir.
+|Wir finden gemeinsam eine Lösung.||Kooperation anbieten|We'll find a solution together|Wir finden gemeinsam eine Lösung für die Besuchszeiten.
+|Ich nehme mir jetzt Zeit für Sie.||Zuwendung zeigen|I'm taking time for you now|Setzen Sie sich, ich nehme mir jetzt Zeit für Sie.
+|Möchten Sie darüber sprechen?||Gesprächsangebot bei Trauer oder Sorgen|Would you like to talk about it?|Sie wirken traurig. Möchten Sie darüber sprechen?
+|Mein herzliches Beileid.||Beileid aussprechen, wenn jemand gestorben ist|My sincere condolences|Mein herzliches Beileid. Sie können sich in Ruhe verabschieden.
+
+## redemittel-team|📞|Redemittel: Arzt, Team und Telefon|Phrases: doctors, team and phone|Strukturiert melden, nachfragen und telefonieren – zum Beispiel nach dem SBAR-Schema.|Report, ask and phone in a structured way – for example with the SBAR scheme.
+|Hier spricht …, Pflegefachkraft auf Station …||Vorstellung am Telefon|This is …, nurse on ward …|Hier spricht Ana Lopez, Pflegefachkraft auf Station 3B.
+|Ich rufe an wegen …||Grund des Anrufs nennen (S wie Situation)|I'm calling about …|Ich rufe an wegen Herrn Weber in Zimmer 7.
+|Ich mache mir Sorgen um …||Dringlichkeit deutlich machen|I'm worried about …|Ich mache mir Sorgen um Frau Kaya, ihr Zustand hat sich verschlechtert.
+|Seit … hat sich … verändert.||Veränderung mit Zeitangabe beschreiben|Since … there has been a change in …|Seit einer Stunde hat sich seine Atmung verändert, er atmet schnell und flach.
+|Zum Hintergrund: …||Vorgeschichte kurz nennen (B wie Background)|For background: …|Zum Hintergrund: Er ist am ersten Tag nach Darm-OP und hat eine bekannte COPD.
+|Die aktuellen Werte sind: …||Messwerte nennen (A wie Assessment)|The current readings are: …|Die aktuellen Werte sind: RR 90/50, Puls 118, SpO2 89 %, Temperatur 38,9 °C.
+|Meine Einschätzung ist, dass …||eigene fachliche Einschätzung äußern|My assessment is that …|Meine Einschätzung ist, dass er eine Sepsis entwickeln könnte.
+|Ich bitte Sie, … zu kommen.||klare Bitte formulieren (R wie Recommendation)|I'd ask you to come …|Ich bitte Sie, sofort zu kommen und ihn anzusehen.
+|Könnten Sie bitte … anordnen?||um eine Anordnung bitten|Could you please prescribe / order …?|Könnten Sie bitte ein Schmerzmittel für die Nacht anordnen?
+|Was soll ich bis dahin tun?||Handlungsanweisung erfragen|What should I do in the meantime?|Sie kommen in zehn Minuten – was soll ich bis dahin tun?
+|Ich wiederhole: …||Anordnung zur Sicherheit wiederholen (Read-back)|Let me repeat: …|Ich wiederhole: 500 ml NaCl 0,9 % i. v. über eine Stunde. Ist das richtig?
+|Können Sie mir das bitte schriftlich anordnen?||um schriftliche Anordnung bitten|Could you put that in writing, please?|Können Sie mir das bitte schriftlich in der Kurve anordnen?
+|Wie ist das Medikament zu dosieren?||bei unklarer Dosierung nachfragen|What dose should be given?|Wie ist das Medikament zu dosieren – 5 oder 10 mg?
+|Ist das so richtig angeordnet?||eine auffällige Anordnung hinterfragen|Is this order correct?|Hier steht 10 mg Morphin i. v. – ist das so richtig angeordnet?
+|Das traue ich mir nicht zu.||eine Aufgabe ablehnen, die man nicht sicher kann (Remonstration)|I don't feel competent to do that|Einen ZVK zu legen, traue ich mir nicht zu – das ist ärztliche Aufgabe.
+|Kannst du mir kurz helfen?||Kollegen um Hilfe bitten|Can you give me a hand for a moment?|Kannst du mir kurz helfen, Herrn Bauer hochzulagern?
+|Kannst du bitte kurz nach … schauen?||Kollegen um Vertretung bitten|Could you please check on …?|Kannst du bitte kurz nach Zimmer 4 schauen? Ich bin bei einem Notfall.
+|Ich bin gleich zurück, ich muss nur …||Kollegen über kurze Abwesenheit informieren|I'll be right back, I just need to …|Ich bin gleich zurück, ich muss nur die Blutproben ins Labor bringen.
+|Wer übernimmt …?||Aufgaben im Team verteilen|Who's taking …?|Wer übernimmt heute die Zimmer 1 bis 6?
+|Ich habe einen Fehler bemerkt.||Fehler offen ansprechen|I've noticed a mistake|Ich habe einen Fehler bemerkt: Das Medikament wurde doppelt gegeben.
+|Das ist bei mir angekommen.||bestätigen, dass man eine Information verstanden hat|Got it / Message received|Danke, das ist bei mir angekommen, ich kümmere mich.
+|Notfall in Zimmer …!||Notfall laut und klar melden|Emergency in room …!|Notfall in Zimmer 12! Bitte den Notfallwagen!
+|Bitte Reanimationsteam rufen!||klare Anweisung im Notfall|Call the resuscitation team, please!|Patient nicht ansprechbar, keine Atmung – bitte Reanimationsteam rufen!
+|Ich verbinde Sie mit …||Telefonat weiterleiten|I'll put you through to …|Einen Moment bitte, ich verbinde Sie mit dem Stationsarzt.
+|Kann ich etwas ausrichten?||anbieten, eine Nachricht weiterzugeben|Can I take a message?|Der Arzt ist gerade in einer Besprechung. Kann ich etwas ausrichten?
+|Unter welcher Nummer sind Sie erreichbar?||Rückrufnummer erfragen|What number can you be reached on?|Unter welcher Nummer sind Sie erreichbar? Er ruft zurück.
+|Ich rufe Sie zurück.||Rückruf zusagen|I'll call you back|Ich kläre das und rufe Sie in zehn Minuten zurück.
+|Könnten Sie das bitte buchstabieren?||Namen oder Medikamente genau erfragen|Could you spell that, please?|Könnten Sie den Namen bitte buchstabieren?
+|Die Verbindung ist schlecht.||Problem am Telefon benennen|The line is bad|Entschuldigung, die Verbindung ist schlecht – können Sie das wiederholen?
+|Ich melde mich, sobald …||Rückmeldung ankündigen|I'll get back to you as soon as …|Ich melde mich, sobald der Laborbefund da ist.
+
+## geraete-material|🧰|Geräte, Material und Hilfsmittel|Equipment, supplies and aids|Was im Patientenzimmer, im Dienstzimmer und im Pflegewagen liegt – richtig benennen und anfordern.|What you find in the patient's room, the nurses' station and the care trolley – name and request it correctly.
+das|Pflegebett|die Pflegebetten|verstellbares Bett mit elektrischer Steuerung|hospital bed; care bed|Das Pflegebett wird auf Arbeitshöhe gestellt.
+die|Fernbedienung|die Fernbedienungen|Steuerung für Bett oder Fernseher|remote control|Mit der Fernbedienung können Sie das Kopfteil hochstellen.
+das|Kopfteil|die Kopfteile|oberer, verstellbarer Teil des Bettes|head section (of the bed)|Ich stelle das Kopfteil auf 30 Grad.
+das|Nachtschränkchen|die Nachtschränkchen|kleiner Schrank neben dem Bett|bedside cabinet|Ihre Brille liegt im Nachtschränkchen.
+der|Nachttisch|die Nachttische|kleiner Tisch neben dem Bett|bedside table|Das Glas Wasser steht auf dem Nachttisch.
+die|Patientenrufanlage|die Patientenrufanlagen|Klingelsystem, mit dem Patienten die Pflege rufen|nurse call system|Die Patientenrufanlage ist in Reichweite.
+der|Pflegewagen|die Pflegewagen|fahrbarer Wagen mit Pflegematerial|care trolley|Am Pflegewagen fehlen Handschuhe.
+der|Verbandwagen|die Verbandwagen|fahrbarer Wagen mit Verbandmaterial|dressing trolley|Der Verbandwagen wird nach jedem Gebrauch desinfiziert.
+der|Infusionsständer|die Infusionsständer|Ständer, an den Infusionen gehängt werden|drip stand; IV pole|Hängen Sie die Infusion an den Infusionsständer.
+die|Infusionspumpe|die Infusionspumpen|Gerät, das Infusionen mit genauer Geschwindigkeit fördert|infusion pump|Die Infusionspumpe gibt Alarm: Luft im System.
+das|Infusionssystem|die Infusionssysteme|Schlauch mit Tropfkammer zwischen Infusionsflasche und Zugang|infusion set; giving set|Das Infusionssystem wird alle 24 Stunden gewechselt.
+die|Tropfkammer|die Tropfkammern|durchsichtiger Teil des Infusionssystems, in dem man die Tropfen sieht|drip chamber|Die Tropfkammer ist zur Hälfte gefüllt.
+der|Dreiwegehahn|die Dreiwegehähne|Ventil mit drei Anschlüssen am Zugang|three-way tap; stopcock|Über den Dreiwegehahn laufen zwei Infusionen.
+der|Mandrin|die Mandrins|Verschlussstopfen oder Führungsdraht für einen Zugang|stylet; obturator|Der Zugang ist mit einem Mandrin verschlossen.
+die|Venenverweilkanüle|die Venenverweilkanülen|Kunststoffkanüle, die in der Vene bleibt; umgangssprachlich: Braunüle|peripheral IV cannula|Die Venenverweilkanüle wird alle 72 Stunden kontrolliert.
+die|Spritzenpumpe|die Spritzenpumpen|Gerät, das eine Spritze langsam und gleichmäßig entleert; Markenname: Perfusor|syringe pump|Das Heparin läuft über die Spritzenpumpe.
+das|Blutdruckmessgerät|die Blutdruckmessgeräte|Gerät zur Messung des Blutdrucks|blood pressure monitor|Das elektronische Blutdruckmessgerät misst alle 15 Minuten.
+das|Ohrthermometer|die Ohrthermometer|Thermometer für die Messung im Ohr|ear thermometer|Mit dem Ohrthermometer geht die Messung schnell.
+die|Personenwaage|die Personenwaagen|Waage für das Körpergewicht|scales|Bitte stellen Sie sich auf die Personenwaage.
+die|Sitzwaage|die Sitzwaagen|Waage, auf der man im Sitzen gewogen wird|chair scales|Er wird mit der Sitzwaage gewogen.
+die|Bettwaage|die Bettwaagen|Waage für bettlägerige Patienten|bed scales|Mit der Bettwaage wiegen wir die bettlägerige Patientin.
+der|Sauerstoffanschluss|die Sauerstoffanschlüsse|Anschluss für Sauerstoff an der Wand|oxygen outlet|Der Sauerstoffanschluss ist über dem Bett.
+der|Sauerstoffbefeuchter|die Sauerstoffbefeuchter|Wasserbehälter, der den Sauerstoff anfeuchtet|oxygen humidifier|Ab 4 Litern Sauerstoff benutzen wir einen Befeuchter.
+die|Sauerstoffflasche|die Sauerstoffflaschen|tragbare Flasche mit Sauerstoff, z. B. für Transporte|oxygen cylinder|Für den Transport nehmen wir die Sauerstoffflasche mit.
+der|Vernebler|die Vernebler|Gerät, das Flüssigkeit für die Inhalation in feine Tröpfchen zerlegt|nebuliser|Die Inhalation erfolgt über den Vernebler.
+der|Absaugkatheter|die Absaugkatheter|dünner Schlauch zum Absaugen|suction catheter|Für jede Absaugung nehme ich einen neuen Absaugkatheter.
+der|Urometer|die Urometer|Beutel mit Messkammer für die stündliche Urinmenge|urine meter|Am Urometer lese ich stündlich die Menge ab.
+die|Toilettensitzerhöhung|die Toilettensitzerhöhungen|Aufsatz, der den Toilettensitz höher macht|raised toilet seat|Nach der Hüft-OP braucht sie eine Toilettensitzerhöhung.
+der|Greifer|die Greifer|Stab mit Zange, um Dinge vom Boden aufzuheben|grabber; reacher|Mit dem Greifer kann sie Dinge aufheben, ohne sich zu bücken.
+der|Strumpfanzieher|die Strumpfanzieher|Hilfsmittel zum Anziehen von Strümpfen|sock aid; stocking aid|Mit dem Strumpfanzieher zieht er die Kompressionsstrümpfe selbst an.
+das|Trinkgefäß|die Trinkgefäße|Becher oder Tasse zum Trinken|drinking vessel; cup|Wir geben ihm ein Trinkgefäß mit zwei Griffen.
+der|Schnabelbecher|die Schnabelbecher|Becher mit Trinkaufsatz; bei Schluckstörung oft ungeeignet|spouted cup; sippy cup|Wegen der Aspirationsgefahr nehmen wir keinen Schnabelbecher.
+das|Ess-Hilfsmittel|die Ess-Hilfsmittel|Besteck oder Teller, die das selbstständige Essen erleichtern|eating aid|Mit dem dicken Besteck als Ess-Hilfsmittel isst er allein.
+die|Lagerungshilfe|die Lagerungshilfen|Kissen, Rollen oder Keile für die Lagerung|positioning aid|Lagerungshilfen liegen im Schrank im Flur.
+die|Dekubitusmatratze|die Dekubitusmatratzen|spezielle Matratze zur Druckentlastung|pressure-relieving mattress|Für die Bewohnerin bestellen wir eine Dekubitusmatratze.
+das|Pflegehilfsmittel|die Pflegehilfsmittel|Produkte, die die häusliche Pflege erleichtern, z. B. Handschuhe, Bettschutz|care aids|Die Pflegekasse bezahlt Pflegehilfsmittel bis zu einem Betrag pro Monat.
+das|Hilfsmittel|die Hilfsmittel|Gegenstand, der eine Behinderung ausgleicht, z. B. Rollator oder Hörgerät|aid; assistive device|Welche Hilfsmittel nutzen Sie zu Hause?
+der|Teststreifen|die Teststreifen|Streifen für einen Schnelltest, z. B. Blutzucker oder Urin|test strip|Die Teststreifen sind fast aufgebraucht.
+die|Stechhilfe|die Stechhilfen|Gerät zum Stechen in die Fingerkuppe|lancing device|Mit der Stechhilfe nehme ich einen Tropfen Blut.
+die|Lanzette|die Lanzetten|kleine Nadel für die Stechhilfe|lancet|Die Lanzette wird nur einmal benutzt.
+der|Holzspatel|die Holzspatel|flaches Holzstäbchen, z. B. zum Ansehen des Rachens|tongue depressor|Mit dem Holzspatel sehe ich in den Rachen.
+die|Taschenlampe|die Taschenlampen|kleine Lampe, z. B. zur Pupillenkontrolle|torch; penlight|Mit der Taschenlampe prüfe ich die Pupillenreaktion.
+die|Einmalspritze|die Einmalspritzen|Spritze für den einmaligen Gebrauch|disposable syringe|Ich nehme eine 10-ml-Einmalspritze.
+das|Desinfektionstuch|die Desinfektionstücher|mit Desinfektionsmittel getränktes Tuch|disinfectant wipe|Mit dem Desinfektionstuch reinige ich das Stethoskop.
+der|Mülleimer|die Mülleimer|Behälter für Abfall|bin; waste bin|Benutzte Handschuhe gehören in den Mülleimer, nicht aufs Bett.
+der|Lagerraum|die Lagerräume|Raum, in dem Material aufbewahrt wird|storeroom|Neue Infusionssysteme hole ich aus dem Lagerraum.
+die|Bestellung|die Bestellungen|Anforderung von Material bei Apotheke oder Lager|order|Die Bestellung bei der Apotheke geht montags raus.
+|anfordern (fordert an, hat angefordert)||Material oder Hilfe bestellen|request; order|Ich habe einen Rollstuhl für den Transport angefordert.
+|auffüllen (füllt auf, hat aufgefüllt)||wieder voll machen|restock; refill|Im Nachtdienst fülle ich den Pflegewagen auf.
+
+## zeit-mengen|⏱️|Zeit, Häufigkeit und Mengen|Time, frequency and quantities|Wann, wie oft, wie viel? Zeitangaben und Mengen für Medikamente, Messungen, Übergabe und Dokumentation.|When, how often, how much? Expressions of time and quantity for medication, measurements, handovers and documentation.
+|vor dem Essen||Einnahme etwa 30 Minuten vor einer Mahlzeit|before meals|Den Magenschutz bitte vor dem Essen nehmen.
+|zum Essen||Einnahme während der Mahlzeit|with meals|Metformin nehmen Sie zum Essen.
+|nach dem Essen||Einnahme nach einer Mahlzeit|after meals|Ibuprofen am besten nach dem Essen.
+|vor dem Schlafengehen||Einnahme abends vor dem Einschlafen|at bedtime|Das Schlafmittel gibt es vor dem Schlafengehen.
+|einmal täglich||einmal am Tag|once daily|Die Tablette wird einmal täglich genommen.
+|zweimal täglich||zweimal am Tag, meist morgens und abends|twice daily|Das Antibiotikum bekommt er zweimal täglich.
+|dreimal täglich||dreimal am Tag|three times a day|Die Tropfen nimmt sie dreimal täglich.
+|alle acht Stunden||im Abstand von acht Stunden|every eight hours|Das Antibiotikum läuft alle acht Stunden.
+|stündlich||jede Stunde|hourly|Nach der OP messen wir stündlich die Vitalzeichen.
+|zweistündlich||alle zwei Stunden|every two hours|Er wird zweistündlich umgelagert.
+|halbstündlich||alle 30 Minuten|every half hour|In den ersten zwei Stunden messen wir halbstündlich.
+|im Wechsel||abwechselnd, z. B. Lagerung links und rechts|alternately|Wir lagern ihn im Wechsel links und rechts.
+|bei Bedarf||nur, wenn es nötig ist; Abkürzung: b. B.|as needed (PRN)|Bei Bedarf bekommt er Paracetamol, höchstens viermal täglich.
+|dauerhaft||ohne Ende, für immer oder sehr lange|permanently|Den Blutverdünner muss er dauerhaft nehmen.
+|vorübergehend||nur für kurze Zeit|temporarily|Das Medikament wird vorübergehend pausiert.
+|umgehend||so schnell wie möglich|promptly; without delay|Bitte den Befund umgehend an den Arzt weitergeben.
+|zeitgleich||zur gleichen Zeit|at the same time|Die Medikamente nicht zeitgleich mit der Sondenkost geben.
+|halb drei||14:30 Uhr (oder 2:30 Uhr); „halb“ bezieht sich immer auf die nächste volle Stunde. In der Dokumentation 24-Stunden-Format verwenden|half past two|„Ich komme um halb drei wieder“ – in der Kurve steht 14:30 Uhr.
+die|Hälfte|die Hälften|50 Prozent|half|Er hat die Hälfte des Frühstücks gegessen.
+das|Viertel|die Viertel|25 Prozent|quarter|Sie hat nur ein Viertel der Portion gegessen.
+der|Schluck|die Schlucke|kleine Menge Flüssigkeit, die man auf einmal schluckt|sip|Nehmen Sie bitte einen kleinen Schluck Wasser.
+der|Esslöffel|die Esslöffel|großer Löffel, etwa 15 ml; Abkürzung: EL|tablespoon|Zweimal täglich einen Esslöffel Saft.
+der|Teelöffel|die Teelöffel|kleiner Löffel, etwa 5 ml; Abkürzung: TL|teaspoon|Er bekommt einen Teelöffel Andickungsmittel pro Glas.
+der|Becher|die Becher|Trinkgefäß, auf Station meist 200 ml|cup; beaker|Er hat heute sechs Becher Tee getrunken.
+der|Liter|die Liter|Maßeinheit für Flüssigkeit, 1000 Milliliter; Abkürzung: l|litre|Die Trinkmenge soll 1,5 Liter betragen.
+der|Milliliter|die Milliliter|ein Tausendstel Liter; Abkürzung: ml|millilitre|Ich ziehe 2 Milliliter auf.
+das|Milligramm|die Milligramm|ein Tausendstel Gramm; Abkürzung: mg|milligram|Er bekommt 40 Milligramm Pantoprazol.
+die|Einheit|die Einheiten|Maßeinheit, z. B. bei Insulin: Internationale Einheit (I. E.)|unit|Sie spritzt 8 Einheiten Insulin.
+das|Prozent|die Prozente|Anteil von 100; Zeichen: %|percent|Die Sättigung liegt bei 94 Prozent.

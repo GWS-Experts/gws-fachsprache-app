@@ -50,6 +50,64 @@ die|Schleimhaut|die Schleimhäute|feuchte Haut im Mund, in der Nase und im Darm|
 das|Nervensystem|die Nervensysteme|Gehirn, Rückenmark und Nerven; leitet Reize und Befehle weiter|nervous system|Parkinson ist eine Erkrankung des Nervensystems.
 das|Immunsystem|die Immunsysteme|körpereigene Abwehr gegen Krankheitserreger|immune system|Ältere Menschen haben ein schwächeres Immunsystem.
 das|Blut|| rote Flüssigkeit, transportiert Sauerstoff und Nährstoffe|blood|Ich nehme Ihnen jetzt Blut ab.
+das|Gesicht|die Gesichter|vorderer Teil des Kopfes mit Augen, Nase und Mund|face|Ihr Gesicht wirkt heute sehr blass.
+das|Auge|die Augen|Sinnesorgan zum Sehen|eye|Können Sie die Augen öffnen?
+das|Augenlid|die Augenlider|Hautfalte, die das Auge schließt|eyelid|Das Augenlid ist geschwollen.
+die|Pupille|die Pupillen|schwarze Öffnung in der Mitte des Auges|pupil|Die Pupillen sind gleich groß und reagieren auf Licht.
+das|Ohr|die Ohren|Sinnesorgan zum Hören und für das Gleichgewicht|ear|Ich messe die Temperatur im Ohr.
+die|Nase|die Nasen|Organ zum Riechen und Atmen|nose|Die Sauerstoffbrille kommt in die Nase.
+der|Mund|die Münder|Öffnung im Gesicht zum Essen und Sprechen|mouth|Bitte öffnen Sie den Mund.
+die|Lippe|die Lippen|weicher Rand des Mundes|lip|Die Lippen sind bläulich verfärbt.
+die|Zunge|die Zungen|bewegliches Organ im Mund zum Schmecken, Sprechen und Schlucken|tongue|Die Zunge ist trocken und belegt.
+der|Zahn|die Zähne|harter Teil im Kiefer zum Kauen|tooth|Er hat nur noch wenige eigene Zähne.
+der|Kiefer|die Kiefer|Knochen, in dem die Zähne sitzen|jaw|Der Kiefer schmerzt beim Kauen.
+der|Rachen|die Rachen|Raum hinter Mund und Nase|throat; pharynx|Der Rachen ist gerötet.
+der|Kehlkopf|die Kehlköpfe|Organ am Hals mit den Stimmbändern; Fachwort: Larynx|larynx; voice box|Beim Schlucken verschließt der Kehldeckel den Kehlkopf.
+die|Mandel|die Mandeln|Lymphgewebe im Rachen; Fachwort: Tonsille|tonsil|Die Mandeln sind stark geschwollen.
+die|Brust|die Brüste|vorderer Teil des Oberkörpers; bei Frauen auch die Brustdrüse|chest; breast|Der Patient hat Schmerzen in der Brust.
+die|Achsel|die Achseln|Vertiefung unter dem Schultergelenk|armpit|Die Temperatur messe ich nicht mehr in der Achsel.
+das|Schlüsselbein|die Schlüsselbeine|Knochen zwischen Brustbein und Schulter|collarbone; clavicle|Sie hat sich beim Sturz das Schlüsselbein gebrochen.
+das|Brustbein|die Brustbeine|flacher Knochen in der Mitte des Brustkorbs; Fachwort: Sternum|breastbone; sternum|Bei der Herzdruckmassage drücke ich auf die Mitte des Brustbeins.
+das|Schulterblatt|die Schulterblätter|flacher Knochen hinten an der Schulter|shoulder blade|Über dem Schulterblatt ist die Haut gerötet.
+der|Unterarm|die Unterarme|Teil des Arms zwischen Ellenbogen und Hand|forearm|Der Zugang liegt am linken Unterarm.
+die|Ellenbeuge|die Ellenbeugen|Innenseite des Ellenbogens|crook of the elbow|In der Ellenbeuge sind die Venen gut sichtbar.
+die|Hand|die Hände|Körperteil am Ende des Arms zum Greifen|hand|Drücken Sie bitte meine Hand.
+der|Handrücken|die Handrücken|Außenseite der Hand|back of the hand|Die Braunüle liegt am Handrücken.
+der|Daumen|die Daumen|kurzer, kräftiger Finger|thumb|Sie kann den Daumen nicht mehr bewegen.
+die|Leiste|die Leisten|Übergang zwischen Bauch und Oberschenkel|groin|Nach der Herzkatheteruntersuchung kontrolliere ich die Leiste auf Blutungen.
+das|Bein|die Beine|Körperteil zum Stehen und Gehen|leg|Bitte heben Sie das rechte Bein.
+die|Wade|die Waden|hinterer, muskulöser Teil des Unterschenkels|calf|Eine schmerzhafte, geschwollene Wade kann auf eine Thrombose hinweisen.
+das|Schienbein|die Schienbeine|vorderer Knochen des Unterschenkels|shinbone; tibia|Am Schienbein hat er eine Platzwunde.
+die|Kniekehle|die Kniekehlen|Vertiefung hinten am Knie|back of the knee|In der Kniekehle darf der Strumpf keine Falten werfen.
+das|Sprunggelenk|die Sprunggelenke|Gelenk zwischen Unterschenkel und Fuß|ankle joint|Er ist umgeknickt, das Sprunggelenk ist geschwollen.
+der|Fuß|die Füße|Körperteil am Ende des Beins|foot|Die Füße sind kalt.
+die|Fußsohle|die Fußsohlen|Unterseite des Fußes|sole of the foot|Bei Diabetes kontrolliere ich täglich die Fußsohlen.
+der|Bauchnabel|die Bauchnabel|Narbe in der Mitte des Bauches|navel; belly button|Die Insulinspritze gebe ich nicht direkt am Bauchnabel.
+der|Oberbauch|die Oberbäuche|oberer Teil des Bauches|upper abdomen|Sie hat Schmerzen im rechten Oberbauch.
+der|Unterbauch|die Unterbäuche|unterer Teil des Bauches|lower abdomen|Der Unterbauch ist gespannt, die Blase ist voll.
+das|Zwerchfell|die Zwerchfelle|Muskelplatte zwischen Brust- und Bauchraum, wichtig für die Atmung|diaphragm|Beim Einatmen senkt sich das Zwerchfell.
+die|Bronchie|die Bronchien|Äste der Luftröhre in der Lunge|bronchus (pl. bronchi)|Die Bronchien sind verschleimt.
+die|Gallenblase|die Gallenblasen|kleines Organ unter der Leber, speichert die Galle|gallbladder|Ihr wurde die Gallenblase entfernt.
+der|Dünndarm|die Dünndärme|langer Darmabschnitt nach dem Magen, nimmt Nährstoffe auf|small intestine|Im Dünndarm werden die Nährstoffe aufgenommen.
+der|Dickdarm|die Dickdärme|letzter Darmabschnitt, entzieht dem Stuhl Wasser|large intestine; colon|Bei der Darmspiegelung wird der Dickdarm untersucht.
+der|Blinddarm|die Blinddärme|Anfang des Dickdarms mit dem Wurmfortsatz; Fachwort: Appendix (Wurmfortsatz)|appendix; caecum|Als Kind wurde ihm der Blinddarm entfernt.
+der|Enddarm|die Enddärme|letzter Teil des Darms vor dem After; Fachwort: Rektum|rectum|Das Zäpfchen wird in den Enddarm eingeführt.
+der|After|die After|Ausgang des Darms; Fachwort: Anus|anus|Am After ist die Haut wund.
+die|Gebärmutter|die Gebärmütter|weibliches Organ, in dem das Kind wächst; Fachwort: Uterus|womb; uterus|Ihr wurde die Gebärmutter entfernt.
+die|Prostata||Drüse des Mannes unter der Harnblase|prostate|Die vergrößerte Prostata erschwert das Wasserlassen.
+der|Hoden|die Hoden|männliche Keimdrüse im Hodensack|testicle|Der Hoden ist geschwollen und schmerzhaft.
+die|Lymphe|| Flüssigkeit in den Lymphgefäßen, wichtig für die Abwehr|lymph|Nach der Operation staut sich die Lymphe im Arm.
+der|Lymphknoten|die Lymphknoten|kleine Filterstation im Lymphsystem|lymph node|Die Lymphknoten am Hals sind vergrößert.
+das|Rückenmark|| Nervenstrang im Wirbelkanal|spinal cord|Bei einer Querschnittslähmung ist das Rückenmark verletzt.
+der|Nerv|die Nerven|Leitungsbahn, die Signale zwischen Gehirn und Körper überträgt|nerve|Der Nerv ist eingeklemmt.
+die|Sehne|die Sehnen|feste Verbindung zwischen Muskel und Knochen|tendon|Die Achillessehne ist gerissen.
+die|Bandscheibe|die Bandscheiben|elastische Scheibe zwischen zwei Wirbeln|intervertebral disc|Er hatte einen Bandscheibenvorfall an der Lendenwirbelsäule.
+der|Wirbel|die Wirbel|einzelner Knochen der Wirbelsäule|vertebra|Bei Osteoporose kann ein Wirbel einbrechen.
+die|Herzklappe|die Herzklappen|Ventil im Herzen, das das Blut nur in eine Richtung fließen lässt|heart valve|Sie hat eine künstliche Herzklappe.
+die|Herzkammer|die Herzkammern|einer der zwei großen Räume des Herzens|ventricle|Die linke Herzkammer pumpt das Blut in den Körper.
+der|Kreislauf|die Kreisläufe|Blutkreislauf: das Blut fließt vom Herzen durch den Körper und zurück; Fachwort: Herz-Kreislauf-System|circulation|Nach dem Aufstehen macht der Kreislauf nicht mit.
+das|Hormon|die Hormone|Botenstoff im Blut, z. B. Insulin|hormone|Insulin ist ein Hormon der Bauchspeicheldrüse.
+das|Gewebe|die Gewebe|Verband aus gleichartigen Zellen|tissue|Das Gewebe am Wundrand ist abgestorben.
 
 ## symptome|🤒|Symptome und Beschwerden|Symptoms and complaints|Wie Patienten ihre Beschwerden beschreiben und wie Pflegekräfte sie genau erfragen und benennen.|How patients describe their complaints and how nurses ask about and name them precisely.
 der|Schmerz|die Schmerzen|unangenehme Empfindung bei Verletzung oder Krankheit|pain|Wie stark sind Ihre Schmerzen auf einer Skala von 0 bis 10?
@@ -93,6 +151,50 @@ das|Beschwerdebild|die Beschwerdebilder|alle Beschwerden eines Patienten zusamme
 die|Beschwerde|die Beschwerden|etwas, das dem Patienten körperlich Probleme macht|complaint; symptom|Welche Beschwerden haben Sie?
 |akut||plötzlich und heftig auftretend|acute|Die Schmerzen sind akut aufgetreten.
 |chronisch||lange bestehend, länger als drei bis sechs Monate|chronic|Sie hat chronische Rückenschmerzen.
+die|Kopfschmerzen|| Schmerzen im Kopf (meist Plural); Fachwort: Zephalgie|headache|Seit dem Morgen hat sie starke Kopfschmerzen.
+die|Bauchschmerzen|| Schmerzen im Bauch (meist Plural)|abdominal pain; stomach ache|Wo genau haben Sie Bauchschmerzen?
+der|Brustschmerz|die Brustschmerzen|Schmerz in der Brust; Warnzeichen für Herzinfarkt|chest pain|Bei Brustschmerz informiere ich sofort den Arzt.
+das|Druckgefühl|die Druckgefühle|Gefühl, dass etwas drückt, z. B. auf der Brust|feeling of pressure|Er beschreibt ein Druckgefühl hinter dem Brustbein.
+das|Engegefühl|die Engegefühle|Gefühl, dass etwas eng ist, z. B. in der Brust oder im Hals|feeling of tightness|Sie hat ein Engegefühl in der Brust.
+|brennend||Schmerz wie Feuer oder wie nach einer Verbrennung|burning|Beim Wasserlassen hat sie brennende Schmerzen.
+|ziehend||Schmerz, der sich zieht und langsam ausbreitet|pulling; dragging|Er hat ziehende Schmerzen im Rücken.
+|pochend||Schmerz im Takt des Pulses|throbbing|Die Wunde tut pochend weh.
+|drückend||Schmerz wie durch Druck von außen|pressing|Der Schmerz ist drückend und strahlt in den Kiefer aus.
+|kolikartig||Schmerz, der in heftigen Wellen kommt, z. B. bei Gallen- oder Nierensteinen|colicky|Sie hat kolikartige Schmerzen im rechten Oberbauch.
+die|Schmerzlokalisation|die Schmerzlokalisationen|Ort, an dem der Schmerz auftritt|pain location|Zur Schmerzlokalisation frage ich: Wo tut es weh?
+der|Schmerzcharakter|| Art des Schmerzes, z. B. stechend, dumpf oder brennend|nature of the pain|Wie würden Sie den Schmerzcharakter beschreiben?
+die|Blähungen|| Luft im Bauch (meist Plural); Fachwort: Meteorismus|flatulence; bloating|Nach dem Essen hat er Blähungen.
+das|Völlegefühl|die Völlegefühle|Gefühl, zu viel gegessen zu haben, obwohl man wenig gegessen hat|feeling of fullness|Sie klagt über Völlegefühl und Übelkeit.
+das|Aufstoßen|| Luft aus dem Magen kommt durch den Mund nach oben|belching; burping|Nach den Mahlzeiten hat er häufig Aufstoßen.
+der|Durst|| Bedürfnis zu trinken|thirst|Ältere Menschen haben oft wenig Durst.
+die|Mundtrockenheit|| trockener Mund, z. B. durch Medikamente oder zu wenig Trinken|dry mouth|Gegen die Mundtrockenheit biete ich ihm Eiswürfel an.
+das|Schwitzen|| Ausscheiden von Schweiß über die Haut|sweating|Er hat starkes Schwitzen in der Nacht.
+der|Nachtschweiß|| starkes Schwitzen im Schlaf|night sweats|Sie berichtet über Nachtschweiß und Gewichtsverlust.
+der|Gewichtsverlust|die Gewichtsverluste|ungewollte Abnahme des Körpergewichts|weight loss|In drei Monaten hatte er einen Gewichtsverlust von 8 kg.
+die|Gewichtszunahme|die Gewichtszunahmen|Zunahme des Körpergewichts, bei Herzinsuffizienz oft durch Wasser|weight gain|Eine Gewichtszunahme von 2 kg in zwei Tagen melde ich dem Arzt.
+die|Heiserkeit|| raue, schwache Stimme|hoarseness|Nach der Narkose hat sie eine leichte Heiserkeit.
+die|Schluckbeschwerden|| Probleme oder Schmerzen beim Schlucken (meist Plural); Fachwort: Dysphagie|difficulty swallowing|Wegen der Schluckbeschwerden bekommt er passierte Kost.
+die|Sehstörung|die Sehstörungen|Probleme beim Sehen, z. B. verschwommenes Sehen oder Doppelbilder|visual disturbance|Plötzliche Sehstörungen können ein Zeichen für einen Schlaganfall sein.
+die|Hörminderung|die Hörminderungen|schlechteres Hören|hearing loss|Wegen ihrer Hörminderung spreche ich langsam und deutlich.
+das|Ohrensausen|| Geräusch im Ohr ohne äußere Ursache; Fachwort: Tinnitus|ringing in the ears; tinnitus|Seit gestern hat er Ohrensausen.
+die|Gangunsicherheit|die Gangunsicherheiten|unsicheres, wackliges Gehen|unsteady gait|Wegen der Gangunsicherheit geht sie nur mit dem Rollator.
+der|Muskelkrampf|die Muskelkrämpfe|plötzliche, schmerzhafte Anspannung eines Muskels|muscle cramp|In der Nacht hatte sie einen Muskelkrampf in der Wade.
+die|Steifigkeit|| eingeschränkte Beweglichkeit, z. B. der Gelenke am Morgen|stiffness|Morgens hat sie eine starke Steifigkeit in den Händen.
+die|Gelenkschmerzen|| Schmerzen in einem oder mehreren Gelenken (meist Plural)|joint pain|Die Gelenkschmerzen sind bei Bewegung schlimmer.
+die|Angst|die Ängste|Gefühl von Bedrohung und Sorge|anxiety; fear|Vor der Operation hat er große Angst.
+die|Niedergeschlagenheit|| traurige, gedrückte Stimmung|low mood; dejection|Seit dem Tod ihres Mannes zeigt sie Niedergeschlagenheit.
+die|Halluzination|die Halluzinationen|Wahrnehmung von etwas, das nicht da ist, z. B. Stimmen hören|hallucination|In der Nacht hatte er Halluzinationen und sah Tiere im Zimmer.
+die|Benommenheit|| leichter Schwindel, Gefühl wie im Nebel|light-headedness; drowsiness|Nach der Tablette klagt sie über Benommenheit.
+die|Ohnmacht|die Ohnmachten|kurze Bewusstlosigkeit; Fachwort: Synkope|fainting|Er ist beim Aufstehen in Ohnmacht gefallen.
+das|Herzstolpern|| Gefühl, dass das Herz unregelmäßig schlägt|palpitations; skipped beats|Sie spürt seit gestern Herzstolpern.
+das|Brennen beim Wasserlassen|| Schmerz beim Urinieren, typisch für einen Harnwegsinfekt; Fachwort: Dysurie|burning on urination|Sie klagt über Brennen beim Wasserlassen.
+das|Blut im Stuhl|| sichtbares Blut im Stuhl; schwarz als Teerstuhl, hellrot oft aus dem Enddarm|blood in the stool|Blut im Stuhl melde ich sofort dem Arzt.
+der|Teerstuhl|| schwarzer, glänzender Stuhl durch Blutung im Magen oder oberen Darm; Fachwort: Meläna|black tarry stool; melaena|Der Patient hatte heute Teerstuhl.
+die|Hitzewallung|die Hitzewallungen|plötzliches Hitzegefühl mit Schwitzen|hot flush|Sie hat mehrmals täglich Hitzewallungen.
+das|Kältegefühl|die Kältegefühle|Gefühl zu frieren|feeling cold; chills|Trotz warmer Decke hat er ein Kältegefühl.
+das|Frösteln|| leichtes Frieren mit Gänsehaut|shivering; chill|Vor dem Fieberanstieg hatte sie Frösteln.
+der|Verlauf|die Verläufe|Entwicklung einer Beschwerde oder Krankheit über die Zeit|course; progression|Der Verlauf ist bisher unauffällig.
+das|Symptom|die Symptome|Krankheitszeichen|symptom|Welche Symptome haben Sie bemerkt?
 
 ## krankheiten|🩺|Krankheitsbilder|Diseases and conditions|Die häufigsten Erkrankungen im Pflegealltag – im Fachwort und verständlich erklärt.|The most common diseases in everyday nursing – technical term and plain explanation.
 der|Diabetes mellitus|| Zuckerkrankheit: Blutzucker ist dauerhaft zu hoch|diabetes mellitus|Der Patient hat einen insulinpflichtigen Diabetes mellitus.
@@ -139,3 +241,47 @@ die|Grippe|die Grippen|Virusinfektion mit hohem Fieber, Husten und Gliederschmer
 die|Multiple Sklerose|| Erkrankung, bei der das Immunsystem die Nerven angreift; Abkürzung: MS|multiple sclerosis|Durch die Multiple Sklerose ist er auf den Rollstuhl angewiesen.
 die|periphere arterielle Verschlusskrankheit|| Durchblutungsstörung der Beine; Abkürzung: pAVK; Alltagssprache: Schaufensterkrankheit|peripheral arterial disease|Wegen der pAVK muss er nach 100 Metern stehen bleiben.
 das|Ulcus cruris|| offene Wunde am Unterschenkel, meist durch schlechte Venen; Alltagssprache: offenes Bein|leg ulcer|Das Ulcus cruris wird zweimal pro Woche verbunden.
+die|Angina pectoris|| anfallsartiger Brustschmerz durch Durchblutungsstörung des Herzens|angina pectoris|Bei einem Angina-pectoris-Anfall bekommt er Nitrospray.
+die|koronare Herzkrankheit|die koronaren Herzkrankheiten|Verengung der Herzkranzgefäße; Abkürzung: KHK|coronary heart disease|Wegen seiner koronaren Herzkrankheit nimmt er ASS.
+die|Herzrhythmusstörung|die Herzrhythmusstörungen|unregelmäßiger, zu schneller oder zu langsamer Herzschlag|cardiac arrhythmia|Im EKG zeigt sich eine Herzrhythmusstörung.
+die|Arteriosklerose|| Verkalkung und Verengung der Arterien|arteriosclerosis; hardening of the arteries|Rauchen fördert die Arteriosklerose.
+die|Krampfadern|| erweiterte, geschlängelte Venen an den Beinen (meist Plural); Fachwort: Varizen|varicose veins|Sie hat ausgeprägte Krampfadern an beiden Beinen.
+die|Bronchitis|die Bronchitiden|Entzündung der Bronchien|bronchitis|Er hustet seit einer Woche, der Arzt vermutet eine Bronchitis.
+die|Tuberkulose|| ansteckende bakterielle Infektion, meist der Lunge; Abkürzung: Tbc|tuberculosis (TB)|Bei Verdacht auf Tuberkulose wird der Patient isoliert.
+das|Lungenkarzinom|die Lungenkarzinome|Lungenkrebs|lung cancer|Er hat ein Lungenkarzinom und bekommt eine Chemotherapie.
+die|Hepatitis|die Hepatitiden|Leberentzündung, oft durch Viren (A, B, C)|hepatitis|Bei Hepatitis B ist Blut ansteckend.
+die|HIV-Infektion|die HIV-Infektionen|Infektion mit dem Humanen Immundefizienz-Virus, kann zu AIDS führen|HIV infection|Eine HIV-Infektion ist heute gut behandelbar.
+die|Pankreatitis|die Pankreatitiden|Entzündung der Bauchspeicheldrüse|pancreatitis|Bei akuter Pankreatitis darf er nichts essen.
+die|Blinddarmentzündung|die Blinddarmentzündungen|Entzündung des Wurmfortsatzes; Fachwort: Appendizitis|appendicitis|Wegen einer Blinddarmentzündung wurde sie notfallmäßig operiert.
+die|Gallensteine|| Steine in der Gallenblase oder im Gallengang (meist Plural); Fachwort: Cholelithiasis|gallstones|Gallensteine können kolikartige Schmerzen machen.
+das|Magengeschwür|die Magengeschwüre|offene Stelle in der Magenschleimhaut; Fachwort: Ulcus ventriculi|stomach ulcer; gastric ulcer|Ein Magengeschwür kann bluten.
+der|Darmverschluss|die Darmverschlüsse|Stuhl und Gase können den Darm nicht passieren; Fachwort: Ileus|bowel obstruction; ileus|Bei einem Darmverschluss ist der Bauch hart und aufgebläht.
+die|Divertikulitis|die Divertikulitiden|Entzündung von Ausstülpungen der Darmwand|diverticulitis|Wegen einer Divertikulitis bekommt er Antibiotika.
+der|Morbus Crohn|| chronisch-entzündliche Darmerkrankung, kann den ganzen Verdauungstrakt betreffen|Crohn's disease|Sie hat seit Jahren Morbus Crohn.
+die|Colitis ulcerosa|| chronisch-entzündliche Erkrankung des Dickdarms|ulcerative colitis|Bei Colitis ulcerosa hat er blutige Durchfälle.
+das|Kolonkarzinom|die Kolonkarzinome|Dickdarmkrebs|colon cancer|Nach der Operation des Kolonkarzinoms hat sie ein Stoma.
+das|Mammakarzinom|die Mammakarzinome|Brustkrebs|breast cancer|Sie wird wegen eines Mammakarzinoms bestrahlt.
+das|Prostatakarzinom|die Prostatakarzinome|Prostatakrebs|prostate cancer|Das Prostatakarzinom wurde früh entdeckt.
+die|Leukämie|die Leukämien|Blutkrebs|leukaemia|Wegen der Leukämie ist seine Abwehr sehr schwach.
+die|Nierensteine|| Steine in Niere oder Harnleiter (meist Plural)|kidney stones|Nierensteine verursachen starke, kolikartige Flankenschmerzen.
+die|Prostatavergrößerung|die Prostatavergrößerungen|gutartige Vergrößerung der Prostata, erschwert das Wasserlassen|enlarged prostate; BPH|Wegen der Prostatavergrößerung hat er viel Restharn.
+die|Schilddrüsenunterfunktion|die Schilddrüsenunterfunktionen|die Schilddrüse bildet zu wenig Hormone; Fachwort: Hypothyreose|underactive thyroid; hypothyroidism|Gegen die Schilddrüsenunterfunktion nimmt sie morgens L-Thyroxin.
+die|Schilddrüsenüberfunktion|die Schilddrüsenüberfunktionen|die Schilddrüse bildet zu viele Hormone; Fachwort: Hyperthyreose|overactive thyroid; hyperthyroidism|Bei Schilddrüsenüberfunktion ist der Puls oft schnell.
+die|Gicht|| Stoffwechselerkrankung mit schmerzhaften Gelenkentzündungen durch Harnsäure|gout|Der Gichtanfall betrifft das Großzehengrundgelenk.
+die|rheumatoide Arthritis|| chronische Entzündung vieler Gelenke; umgangssprachlich: Rheuma|rheumatoid arthritis|Durch die rheumatoide Arthritis sind ihre Finger verformt.
+der|Bandscheibenvorfall|die Bandscheibenvorfälle|Teile der Bandscheibe drücken auf Nerven|slipped disc; herniated disc|Wegen eines Bandscheibenvorfalls kann er das Bein kaum heben.
+die|Hirnblutung|die Hirnblutungen|Blutung im Gehirn, eine Form des Schlaganfalls|brain haemorrhage|Unter Blutverdünnern ist das Risiko für eine Hirnblutung erhöht.
+die|Gürtelrose|| schmerzhafter Hautausschlag durch das Windpockenvirus; Fachwort: Herpes zoster|shingles|Die Gürtelrose zieht sich halbseitig über den Rücken.
+die|Norovirus-Infektion|die Norovirus-Infektionen|sehr ansteckender Magen-Darm-Infekt mit Erbrechen und Durchfall|norovirus infection|Bei einer Norovirus-Infektion gilt Kontaktisolierung.
+die|Clostridioides-difficile-Infektion|die Clostridioides-difficile-Infektionen|Darminfektion mit schweren Durchfällen, oft nach Antibiotika; kurz: C. diff.|Clostridioides difficile infection|Bei einer Clostridioides-difficile-Infektion wirkt alkoholisches Händedesinfektionsmittel nicht ausreichend, deshalb zusätzlich Hände waschen.
+die|Krätze|| ansteckender Hautbefall mit Milben, starker Juckreiz; Fachwort: Skabies|scabies|Bei Krätze trage ich Schutzkittel und Handschuhe.
+die|Schizophrenie|die Schizophrenien|psychische Erkrankung mit Wahn, Halluzinationen und Denkstörungen|schizophrenia|Wegen seiner Schizophrenie nimmt er Neuroleptika.
+die|Angststörung|die Angststörungen|psychische Erkrankung mit übermäßiger Angst|anxiety disorder|Sie hat eine Angststörung und Panikattacken.
+die|Alkoholabhängigkeit|| Sucht nach Alkohol|alcohol dependence|Bei Alkoholabhängigkeit achten wir auf Entzugszeichen.
+das|Entzugssyndrom|die Entzugssyndrome|körperliche Beschwerden nach dem Absetzen eines Suchtmittels, z. B. Zittern, Schwitzen, Unruhe|withdrawal syndrome|Am zweiten Tag zeigt er ein Entzugssyndrom mit starkem Zittern.
+der|grüne Star|| Augenerkrankung mit erhöhtem Augendruck; Fachwort: Glaukom|glaucoma|Wegen des grünen Stars bekommt er Augentropfen.
+der|graue Star|| Trübung der Augenlinse; Fachwort: Katarakt|cataract|Nach der Operation des grauen Stars sieht sie wieder besser.
+die|Querschnittslähmung|die Querschnittslähmungen|Lähmung unterhalb einer Verletzung des Rückenmarks|paraplegia; spinal cord injury|Seit dem Unfall hat er eine Querschnittslähmung.
+die|Herzklappenerkrankung|die Herzklappenerkrankungen|Herzklappe schließt nicht richtig oder ist verengt|heart valve disease|Wegen einer Herzklappenerkrankung ist sie schnell außer Atem.
+die|Hirnhautentzündung|die Hirnhautentzündungen|Entzündung der Hirnhäute; Fachwort: Meningitis|meningitis|Eine Hirnhautentzündung ist ein Notfall.
+die|Polyneuropathie|die Polyneuropathien|Schädigung vieler Nerven, oft bei Diabetes; Kribbeln und Taubheit in den Füßen|polyneuropathy|Wegen der Polyneuropathie spürt er Verletzungen an den Füßen nicht.
