@@ -128,7 +128,7 @@ export function LessonEditor({ lesson, examPart = false }: { lesson: Lesson; exa
       )}
       {usesQuestions.includes(kind) && <QuestionsEditor questions={content.questions ?? []} onChange={(q: Question[]) => set("questions", q)} />}
 
-      <div className="sticky bottom-20 z-10 flex flex-wrap items-center gap-3 rounded-lg border border-line bg-surface p-3 shadow-md md:bottom-4">
+      <div className="sticky bottom-[calc(6.75rem+env(safe-area-inset-bottom))] z-10 flex flex-wrap items-center gap-3 rounded-lg border border-line bg-surface p-3 shadow-md xl:bottom-4">
         <button className="btn-primary" onClick={save} disabled={saving}>{saving ? t("saving") : t("save")}</button>
         <Link className="btn-outline" href={`/admin/content/lesson/${lesson.id}/preview`}>{t("preview")}</Link>
         {status?.ok && <span className="text-sm text-success">{t("saved")}</span>}

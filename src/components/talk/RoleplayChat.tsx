@@ -196,7 +196,7 @@ export function RoleplayChat({ id, partnerName, initialTurns }: { id: string; pa
       {finishing ? (
         <p className="card animate-pulse text-center font-semibold text-primary">⏳ {t("finishing")}</p>
       ) : (
-        <div className="card sticky bottom-20 z-10 space-y-3 md:bottom-4">
+        <div className="card sticky bottom-[calc(6.75rem+env(safe-area-inset-bottom))] z-10 space-y-3 xl:bottom-4">
           {!sttSupported && <p className="text-sm text-muted">{t("noSpeech")}</p>}
           <textarea
             className="input min-h-20"
