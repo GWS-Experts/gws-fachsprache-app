@@ -2,7 +2,7 @@ import Link from "next/link";
 import { getLocale, getTranslations } from "next-intl/server";
 import { requireCustomer } from "@/lib/auth";
 import { getMyBookings, getOpenSlots } from "@/lib/live-data";
-import { CANCEL_UNTIL_HOURS, MAX_OPEN_BOOKINGS, berlinDay, canCancel, endsAt, formatSlot, isJoinable, LIVE_TIMEZONE } from "@/lib/live";
+import { CANCEL_UNTIL_HOURS, MAX_OPEN_BOOKINGS, berlinDay, canCancel, endsAt, formatSlot, germanTime, indiaTime, isJoinable, LIVE_TIMEZONE } from "@/lib/live";
 import { BookSlotForm, CancelBookingForm } from "@/components/live/CustomerLiveForms";
 
 export const dynamic = "force-dynamic";
@@ -26,7 +26,6 @@ export default async function LivePage() {
   }
   const loc = locale === "en" ? "en-GB" : "de-DE";
   const dayFmt = new Intl.DateTimeFormat(loc, { timeZone: LIVE_TIMEZONE, weekday: "long", day: "numeric", month: "long" });
-  const timeFmt = new Intl.DateTimeFormat(loc, { timeZone: LIVE_TIMEZONE, hour: "2-digit", minute: "2-digit" });
 
   return (
     <div className="mx-auto max-w-4xl space-y-6">
@@ -112,11 +111,11 @@ export default async function LivePage() {
                   {slots.map((s) => (
                     <li key={s.id} className="flex flex-wrap items-center justify-between gap-3 px-4 py-3">
                       <span>
-                        <span className="font-semibold">
-                          {timeFmt.format(new Date(s.starts_at))}–{timeFmt.format(endsAt(s))}
+                        <span className="font-semibold">{germanTime(s, locale)}</span>
+                        <span className="block text-sm font-semibold text-accent">{indiaTime(s, locale)}</span>
+                        <span className="block text-sm">
+                          {s.title} <span className="text-xs text-muted">· {t("minutes", { min: s.duration_min })}</span>
                         </span>
-                        <span className="ml-2 text-sm">{s.title}</span>
-                        <span className="ml-2 text-xs text-muted">{t("minutes", { min: s.duration_min })}</span>
                         {s.note && <span className="block text-xs text-muted">{s.note}</span>}
                       </span>
                       <BookSlotForm slotId={s.id} disabled={limitReached} />

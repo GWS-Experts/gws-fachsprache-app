@@ -2,7 +2,7 @@ import Link from "next/link";
 import { getTranslations } from "next-intl/server";
 import { requireStaff } from "@/lib/auth";
 import { getStaffSlots, type StaffSlot } from "@/lib/live-data";
-import { LIVE_TIMEZONE, berlinDay, endsAt, formatSlot } from "@/lib/live";
+import { LIVE_TIMEZONE, berlinDay, formatSlot, germanTime, indiaTime } from "@/lib/live";
 import { CancelSlotForm, DeleteSlotForm, EditSlotForm, NewSlotsForm } from "@/components/live/StaffLiveForms";
 
 export const dynamic = "force-dynamic";
@@ -18,7 +18,6 @@ export default async function AdminLivePage() {
   const [upcoming, past] = await Promise.all([getStaffSlots("upcoming"), getStaffSlots("past")]);
 
   const dayFmt = new Intl.DateTimeFormat("de-DE", { timeZone: LIVE_TIMEZONE, weekday: "long", day: "numeric", month: "long", year: "numeric" });
-  const timeFmt = new Intl.DateTimeFormat("de-DE", { timeZone: LIVE_TIMEZONE, hour: "2-digit", minute: "2-digit" });
   const days = new Map<string, StaffSlot[]>();
   for (const s of upcoming) {
     const d = berlinDay(s.starts_at);
@@ -53,8 +52,9 @@ export default async function AdminLivePage() {
                     <div className="flex flex-wrap items-start justify-between gap-2">
                       <div>
                         <p className="font-semibold">
-                          {timeFmt.format(new Date(s.starts_at))}–{timeFmt.format(endsAt(s))} · {s.title}
+                          {germanTime(s, "de")} · {s.title}
                         </p>
+                        <p className="text-sm font-semibold text-accent">{indiaTime(s, "de")}</p>
                         {s.booking?.customer_note && <p className="text-sm text-muted">{t("admin.customerNote", { note: s.booking.customer_note })}</p>}
                         <p className="text-xs text-muted">
                           {s.meeting_url ? (
