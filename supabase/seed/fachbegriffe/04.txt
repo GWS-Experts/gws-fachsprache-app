@@ -96,7 +96,7 @@ die|Sturzrisikoeinschätzung|die Sturzrisikoeinschätzungen|systematische Bewert
 die|Sturzursache|die Sturzursachen|Grund, warum jemand gestürzt ist|cause of a fall|Häufige Sturzursachen sind Schwindel und Stolperfallen.
 die|Stolperfalle|die Stolperfallen|Gegenstand oder Stelle, an der man leicht stolpert|trip hazard|Das Kabel am Boden ist eine Stolperfalle.
 der|Hüftprotektor|die Hüftprotektoren|Hose mit Polstern, schützt bei einem Sturz die Hüfte|hip protector|Sie trägt tagsüber einen Hüftprotektor.
-die|Niedrigflurbett|die Niedrigflurbetten|Bett, das sich sehr tief absenken lässt|low-floor bed; ultra-low bed|Statt Bettgitter nutzen wir ein Niedrigflurbett.
+das|Niedrigflurbett|die Niedrigflurbetten|Bett, das sich sehr tief absenken lässt|low-floor bed; ultra-low bed|Statt Bettgitter nutzen wir ein Niedrigflurbett.
 die|Antirutschsocken|| Socken mit Gummisohle gegen Ausrutschen (Plural)|non-slip socks|Bitte ziehen Sie nachts die Antirutschsocken an.
 die|Sensormatte|die Sensormatten|Matte vor dem Bett, die beim Betreten einen Alarm auslöst|sensor mat|Die Sensormatte meldet, wenn er aufsteht.
 die|Spitzfußprophylaxe|| Maßnahmen gegen einen Spitzfuß, z. B. Abstützen der Füße|foot drop prevention|Zur Spitzfußprophylaxe kommt ein Kissen an das Fußende.
