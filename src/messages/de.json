@@ -535,8 +535,8 @@
     "remindEmail": "Zusätzlich per E-Mail erinnern"
   },
   "exam": {
-    "title": "Probeprüfung",
-    "intro": "Teste dich unter echten Bedingungen: alle Prüfungsteile nacheinander, mit Zeitlimit und Auswertung am Ende.",
+    "title": "Probeprüfungen",
+    "intro": "Teste dich unter echten Bedingungen: alle Prüfungsteile nacheinander, mit Zeitlimit und Auswertung am Ende. Jede Probeprüfung hat eigene Fälle, Texte und Hörtexte. Wähle eine aus, deine Ergebnisse siehst du jeweils bei der Prüfung.",
     "empty": "Noch keine Probeprüfung freigeschaltet.",
     "minutes": "{count} Minuten",
     "minutesShort": "{count} Min.",
