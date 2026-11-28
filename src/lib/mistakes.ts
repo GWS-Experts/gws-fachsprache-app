@@ -2,7 +2,7 @@ import type { Question } from "@/lib/types";
 
 // Fehlertrainer: gemeinsame Typen und Hilfsfunktionen für Browser und Server.
 
-export type MistakeSource = "lesson" | "exam" | "writing";
+export type MistakeSource = "lesson" | "exam" | "writing" | "talk";
 
 export interface Mistake {
   id: string;

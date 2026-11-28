@@ -8,6 +8,7 @@ import { StudyToday } from "@/components/study/StudyToday";
 import { getStudyOverview } from "@/lib/study-data";
 import { InstallApp } from "@/components/pwa/InstallApp";
 import { MistakeCard } from "@/components/mistakes/MistakeCard";
+import { TalkCard } from "@/components/talk/TalkCard";
 
 export default async function LearnPage() {
   const profile = await requireCustomer();
@@ -35,6 +36,8 @@ export default async function LearnPage() {
       <StudyToday overview={study} compact />
 
       <MistakeCard userId={profile.id} />
+
+      <TalkCard />
 
       {stats.modules.length === 0 ? (
         <p className="card text-muted">{t("empty")}</p>

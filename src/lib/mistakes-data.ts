@@ -10,7 +10,7 @@ type AnswerValue = string | number | null | undefined;
 // Ergebnisse einer Übung oder eines Prüfungsteils in den Fehlertrainer übernehmen:
 // falsche Antworten werden gesammelt (oder erneut gezählt), richtige Antworten auf
 // bereits gesammelte Fehler zählen als Fortschritt. Fehler hier dürfen die Übung nie stören.
-export async function recordQuestionResults(supabase: Client, userId: string, lesson: Lesson, answers: AnswerValue[], source: Exclude<MistakeSource, "writing">) {
+export async function recordQuestionResults(supabase: Client, userId: string, lesson: Lesson, answers: AnswerValue[], source: Exclude<MistakeSource, "writing" | "talk">) {
   try {
     const questions = lesson.content?.questions ?? [];
     if (questions.length === 0) return;
