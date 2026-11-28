@@ -15,6 +15,7 @@ export const TABLES = [
   "profiles", "modules", "lessons", "progress", "submissions", "messages",
   "glossary_topics", "glossary_terms", "glossary_reviews", "feedback_drafts",
   "exams", "exam_attempts", "study_plans", "study_activity", "push_subscriptions", "mistakes",
+  "roleplays", "reports",
 ];
 // Primärschlüssel, falls nicht "id" (für upsert bei der Wiederherstellung).
 export const KEYS = {
