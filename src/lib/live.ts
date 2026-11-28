@@ -109,14 +109,45 @@ export function addDaysIso(date: string, n: number) {
   return d.toISOString().slice(0, 10);
 }
 
-/** Termin lesbar in deutscher Zeit, z. B. "Mo., 1. Dez. 2026, 14:00–14:30 Uhr". */
+/** Zweite Zeitzone, die überall mit angezeigt wird (Kunden aus Indien). */
+export const INDIA_TIMEZONE = "Asia/Kolkata";
+
+const intlLocale = (locale: "de" | "en") => (locale === "en" ? "en-GB" : "de-DE");
+
+/** Uhrzeit von–bis in einer Zeitzone, z. B. "14:00–14:30". */
+export function timeRange(slot: Pick<LiveSlot, "starts_at" | "duration_min">, timeZone: string, locale: "de" | "en") {
+  const fmt = new Intl.DateTimeFormat(intlLocale(locale), { timeZone, hour: "2-digit", minute: "2-digit" });
+  return `${fmt.format(new Date(slot.starts_at))}–${fmt.format(endsAt(slot))}`;
+}
+
+/**
+ * Indische Uhrzeit eines Termins, z. B. "18:30–19:00 Uhr indische Zeit". Fällt der Beginn in Indien auf
+ * einen anderen Kalendertag als in Deutschland, steht das Datum dabei ("Mi., 2. Dez., 00:30–01:00 …").
+ */
+export function indiaTime(slot: Pick<LiveSlot, "starts_at" | "duration_min">, locale: "de" | "en") {
+  const range = timeRange(slot, INDIA_TIMEZONE, locale);
+  const otherDay = berlinDay(slot.starts_at) !== berlinDay(slot.starts_at, INDIA_TIMEZONE);
+  const day = otherDay
+    ? new Intl.DateTimeFormat(intlLocale(locale), { timeZone: INDIA_TIMEZONE, weekday: "short", day: "numeric", month: "short" }).format(new Date(slot.starts_at)) + ", "
+    : "";
+  return locale === "en" ? `${day}${range} India time` : `${day}${range} Uhr indische Zeit`;
+}
+
+/** Deutsche Uhrzeit eines Termins, z. B. "14:00–14:30 Uhr deutsche Zeit". */
+export function germanTime(slot: Pick<LiveSlot, "starts_at" | "duration_min">, locale: "de" | "en") {
+  const range = timeRange(slot, LIVE_TIMEZONE, locale);
+  return locale === "en" ? `${range} German time` : `${range} Uhr deutsche Zeit`;
+}
+
+/**
+ * Termin lesbar in deutscher und indischer Zeit, z. B.
+ * "Di., 1. Dez. 2026, 14:00–14:30 Uhr deutsche Zeit / 18:30–19:00 Uhr indische Zeit".
+ */
 export function formatSlot(slot: Pick<LiveSlot, "starts_at" | "duration_min">, locale: "de" | "en") {
-  const start = new Date(slot.starts_at);
-  const loc = locale === "en" ? "en-GB" : "de-DE";
-  const day = new Intl.DateTimeFormat(loc, { timeZone: LIVE_TIMEZONE, weekday: "short", day: "numeric", month: "short", year: "numeric" }).format(start);
-  const time = new Intl.DateTimeFormat(loc, { timeZone: LIVE_TIMEZONE, hour: "2-digit", minute: "2-digit" });
-  const range = `${time.format(start)}–${time.format(endsAt(slot))}`;
-  return locale === "en" ? `${day}, ${range} (German time)` : `${day}, ${range} Uhr`;
+  const day = new Intl.DateTimeFormat(intlLocale(locale), { timeZone: LIVE_TIMEZONE, weekday: "short", day: "numeric", month: "short", year: "numeric" }).format(
+    new Date(slot.starts_at),
+  );
+  return `${day}, ${germanTime(slot, locale)} / ${indiaTime(slot, locale)}`;
 }
 
 // Kalenderdatei (.ics) ----------------------------------------------------------
