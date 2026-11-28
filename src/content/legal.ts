@@ -25,7 +25,7 @@ export const LEGAL = {
   // Standort des App-Servers bei Hostinger
   serverLocation: "Deutschland (Frankfurt am Main)",
   // Stand der Texte
-  updated: "21.11.2026",
+  updated: "28.11.2026",
 } as const;
 
 export function isPlaceholder(value: string) {

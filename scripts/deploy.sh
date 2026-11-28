@@ -74,6 +74,9 @@ main() {
   echo "==> App bauen"
   npm run build
 
+  echo "==> Zeitgesteuerte Aufrufe prüfen (Wochenbericht, Lern-Erinnerungen)"
+  bash "$APP_DIR/scripts/ops/ensure-cron.sh" || echo "    WARNUNG: crontab konnte nicht eingerichtet werden. Die App läuft trotzdem."
+
   echo "==> Neue Version bereitlegen"
   rm -rf "$NEW"
   mkdir -p "$NEW/.next"

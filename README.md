@@ -17,6 +17,11 @@ Next.js 16 (App Router) mit Supabase für Login, Datenbank, Speicher und Zugriff
   bis sie zweimal hintereinander richtig sind. GWS sieht die häufigsten offenen Fehler auf der Kundenseite.
 - **Übungszertifikat** (PDF, `/api/certificate/<Versuch>`): nach einer bestandenen und vollständig bewerteten
   Probeprüfung, mit GWS-Logo. Ausdrücklich kein Nachweis der offiziellen Fachsprachprüfung.
+- **Wochenbericht per E-Mail:** jeden Montag ab 7 Uhr bekommt jeder Kunde seinen Lernstand der Vorwoche (Lernzeit,
+  Lerntage, Lektionen, Gespräche, Berichte, Fehlertrainer, Probeprüfung), was noch hakt und einen Tipp mit Link. GWS bekommt
+  an `STAFF_NOTIFY_EMAIL` eine Übersicht über alle Kunden (wer Hilfe braucht, offene Abgaben/Nachrichten/Bewertungen).
+  Kunden bestellen im Profil oder per Link in der E-Mail ab. Vorschau und Testversand für GWS unter „Wochenbericht“
+  (`/admin/weekly`). Der stündliche Aufruf (`/api/cron/weekly-report`) wird von `scripts/deploy.sh` automatisch eingerichtet.
 - Oberfläche auf Deutsch und Englisch umschaltbar, die Wahl wird im Profil gespeichert.
 - Hörtexte und Dialoge haben fertige Audiodateien mit verschiedenen Stimmen (`public/audio`). Ohne Audiodatei liest
   die Sprachausgabe des Browsers vor, bei Dialogen mit wechselnden Stimmen.

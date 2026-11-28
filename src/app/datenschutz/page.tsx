@@ -46,14 +46,14 @@ export default function PrivacyPage() {
       <p>
         Wir verarbeiten deine Daten, um dir das Sprachtraining zur Vorbereitung auf die
         Fachsprachprüfung bereitzustellen: Zugang zur App, Speicherung deines Fortschritts, Feedback zu
-        deinen Übungen, Nachrichten mit GWS und Lern-Erinnerungen per E-Mail. Rechtsgrundlage ist die
+        deinen Übungen, Nachrichten mit GWS, Lern-Erinnerungen und einen wöchentlichen Lernbericht per E-Mail. Rechtsgrundlage ist die
         Durchführung des Vertrags bzw. der vorvertraglichen Maßnahmen mit dir (Art. 6 Abs. 1 lit. b
         DSGVO).
       </p>
       <p>
         Server-Protokolle verarbeiten wir, um die App sicher und stabil zu betreiben (berechtigtes
         Interesse, Art. 6 Abs. 1 lit. f DSGVO). Lern-Erinnerungen kannst du jederzeit im Lernplan
-        abschalten.
+        abschalten, den Wochenbericht im Profil oder über den Link am Ende jeder Wochenbericht-E-Mail.
       </p>
 
       <h2>4. Hosting und Dienstleister</h2>
@@ -61,7 +61,7 @@ export default function PrivacyPage() {
       <ul>
         <li>
           <strong>Hostinger</strong> (Hostinger International Ltd., Zypern): Server, auf dem die App läuft, und
-          Versand von E-Mails (Einladungen, Hinweise auf Feedback und Antworten, Lern-Erinnerungen).
+          Versand von E-Mails (Einladungen, Hinweise auf Feedback und Antworten, Lern-Erinnerungen, Wochenbericht).
           Serverstandort: {LEGAL.serverLocation}.
         </li>
         <li>
