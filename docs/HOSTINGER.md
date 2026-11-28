@@ -183,6 +183,21 @@ curl -s -H "Authorization: Bearer $(grep ^CRON_SECRET= .env.local | cut -d= -f2)
 
 Kunden können im Lernplan wählen, ob sie zusätzlich zur Push-Benachrichtigung (Abschnitt 7) auch eine E-Mail bekommen.
 
+### Wochenbericht per E-Mail
+
+Muss nicht von Hand eingerichtet werden: Bei jedem Update legt `scripts/deploy.sh` (über `scripts/ops/ensure-cron.sh`)
+das `CRON_SECRET` an, falls es fehlt, und trägt in der crontab einen stündlichen Aufruf für montags und dienstags ein
+(Eintrag mit `# gws-weekly-report`). Fehlt der Eintrag für die Lern-Erinnerungen, wird er ebenfalls ergänzt.
+Verschickt wird montags ab 7 Uhr, jeder Kunde und die GWS-Übersicht höchstens einmal pro Woche. Protokoll:
+`/var/backups/gws/weekly-report.log`.
+
+Nur zur Kontrolle (verschickt nichts, zeigt wie viele Kunden einen Bericht bekämen):
+
+```bash
+cd /var/www/gws
+curl -s -H "Authorization: Bearer $(grep ^CRON_SECRET= .env.local | cut -d= -f2)" "http://127.0.0.1:3010/api/cron/weekly-report?dry=1"
+```
+
 ## 7. Handy-App und Push-Benachrichtigungen
 
 Die App ist eine installierbare Web-App (PWA): Auf Android bietet Chrome „App installieren“ an, auf dem
