@@ -39,6 +39,7 @@ export default function PrivacyPage() {
         <li><strong>Abgaben:</strong> deine Texte aus Schreibübungen und deine Sprachaufnahmen aus Sprechübungen sowie das Feedback von GWS dazu.</li>
         <li><strong>Probeprüfungen:</strong> Antworten, Texte, Aufnahmen und Ergebnisse deiner Prüfungsversuche sowie das daraus erstellte Übungszertifikat.</li>
         <li><strong>Nachrichten:</strong> der Nachrichtenverlauf zwischen dir und GWS.</li>
+        <li><strong>Live-Termine:</strong> deine gebuchten und stornierten Termine für Sprechtrainings mit GWS und dein optionaler Übungswunsch dazu.</li>
         <li><strong>Technische Daten:</strong> beim Aufruf der App IP-Adresse, Datum und Uhrzeit, aufgerufene Seite und Browser-Kennung (Server-Protokolle).</li>
       </ul>
 
@@ -46,7 +47,7 @@ export default function PrivacyPage() {
       <p>
         Wir verarbeiten deine Daten, um dir das Sprachtraining zur Vorbereitung auf die
         Fachsprachprüfung bereitzustellen: Zugang zur App, Speicherung deines Fortschritts, Feedback zu
-        deinen Übungen, Nachrichten mit GWS, Lern-Erinnerungen und einen wöchentlichen Lernbericht per E-Mail. Rechtsgrundlage ist die
+        deinen Übungen, Nachrichten mit GWS, buchbare Live-Termine, Lern-Erinnerungen und einen wöchentlichen Lernbericht per E-Mail. Rechtsgrundlage ist die
         Durchführung des Vertrags bzw. der vorvertraglichen Maßnahmen mit dir (Art. 6 Abs. 1 lit. b
         DSGVO).
       </p>
@@ -61,7 +62,7 @@ export default function PrivacyPage() {
       <ul>
         <li>
           <strong>Hostinger</strong> (Hostinger International Ltd., Zypern): Server, auf dem die App läuft, und
-          Versand von E-Mails (Einladungen, Hinweise auf Feedback und Antworten, Lern-Erinnerungen, Wochenbericht).
+          Versand von E-Mails (Einladungen, Hinweise auf Feedback und Antworten, Lern-Erinnerungen, Wochenbericht, Terminbestätigungen und -erinnerungen).
           Serverstandort: {LEGAL.serverLocation}.
         </li>
         <li>

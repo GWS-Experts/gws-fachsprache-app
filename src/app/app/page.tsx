@@ -10,6 +10,7 @@ import { InstallApp } from "@/components/pwa/InstallApp";
 import { MistakeCard } from "@/components/mistakes/MistakeCard";
 import { TalkCard } from "@/components/talk/TalkCard";
 import { WriteCard } from "@/components/write/WriteCard";
+import { LiveCard } from "@/components/live/LiveCard";
 
 export default async function LearnPage() {
   const profile = await requireCustomer();
@@ -35,6 +36,8 @@ export default async function LearnPage() {
       <InstallApp variant="banner" />
 
       <StudyToday overview={study} compact />
+
+      <LiveCard userId={profile.id} />
 
       <MistakeCard userId={profile.id} />
 
