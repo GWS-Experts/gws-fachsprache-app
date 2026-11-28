@@ -28,6 +28,48 @@ die|Visite|die Visiten|Arzt und Pflege besuchen gemeinsam die Patienten und besp
 die|körperliche Untersuchung|die körperlichen Untersuchungen|Arzt untersucht durch Ansehen, Abtasten, Abhören und Abklopfen|physical examination|Bei der körperlichen Untersuchung war der Bauch weich.
 |abhören (hört ab, hat abgehört)||mit dem Stethoskop Herz und Lunge hören; Fachwort: auskultieren|listen (with a stethoscope); auscultate|Die Ärztin hört die Lunge ab.
 |abtasten (tastet ab, hat abgetastet)||mit den Händen fühlen; Fachwort: palpieren|palpate; feel|Der Arzt tastet den Bauch ab.
+das|Labor|die Labore|Abteilung, in der Blut, Urin und andere Proben untersucht werden|laboratory|Die Blutröhrchen gehen sofort ins Labor.
+das|Blutröhrchen|die Blutröhrchen|Röhrchen für Blutproben, je nach Untersuchung mit anderer Farbe|blood collection tube|Für das Blutbild nehme ich das EDTA-Röhrchen.
+der|Laborschein|die Laborscheine|Auftragsformular für das Labor|laboratory request form|Auf dem Laborschein stehen Name und Geburtsdatum.
+die|Patientenidentifikation|| Prüfen, ob es der richtige Patient ist, z. B. mit Name, Geburtsdatum und Armband|patient identification|Vor der Blutentnahme kommt die Patientenidentifikation.
+das|Patientenarmband|die Patientenarmbänder|Armband mit Name und Geburtsdatum des Patienten|patient wristband|Bitte zeigen Sie mir Ihr Patientenarmband.
+der|Stauschlauch|die Stauschläuche|Band, das am Arm die Venen staut|tourniquet|Ich lege den Stauschlauch eine Handbreit über der Einstichstelle an.
+die|Einstichstelle|die Einstichstellen|Stelle, an der die Nadel in die Haut geht|puncture site|Drücken Sie bitte fünf Minuten auf die Einstichstelle.
+die|Butterfly-Kanüle|die Butterfly-Kanülen|kleine Kanüle mit Flügeln für schwierige Venen|butterfly needle|Bei ihren dünnen Venen nehme ich eine Butterfly-Kanüle.
+die|kapilläre Blutentnahme|| Blut aus der Fingerkuppe oder dem Ohrläppchen|capillary blood sample|Für den Blutzucker reicht eine kapilläre Blutentnahme.
+der|Hämoglobinwert|die Hämoglobinwerte|Menge des roten Blutfarbstoffs im Blut; Abkürzung: Hb|haemoglobin level|Der Hämoglobinwert ist nach der OP auf 8 g/dl gefallen.
+die|Leukozyten|| weiße Blutkörperchen, wichtig für die Abwehr; erhöht bei Entzündung (Plural)|white blood cells; leukocytes|Die Leukozyten sind auf 15 000 gestiegen.
+die|Erythrozyten|| rote Blutkörperchen, transportieren Sauerstoff (Plural)|red blood cells; erythrocytes|Er bekommt zwei Erythrozytenkonzentrate.
+die|Thrombozyten|| Blutplättchen, wichtig für die Blutgerinnung (Plural)|platelets; thrombocytes|Bei niedrigen Thrombozyten ist die Blutungsgefahr hoch.
+der|Entzündungswert|die Entzündungswerte|Laborwert, der bei Entzündung steigt, z. B. CRP und Leukozyten|inflammatory marker|Die Entzündungswerte sind rückläufig.
+der|Gerinnungswert|die Gerinnungswerte|Laborwert zur Blutgerinnung, z. B. INR oder Quick|clotting value; coagulation value|Vor der OP kontrollieren wir die Gerinnungswerte.
+der|INR-Wert|die INR-Werte|Laborwert zur Kontrolle der Blutverdünnung mit Marcumar|INR value|Der INR-Wert liegt im Zielbereich zwischen 2 und 3.
+der|Kaliumwert|die Kaliumwerte|Menge an Kalium im Blut; zu hoch oder zu niedrig gefährlich für das Herz|potassium level|Der Kaliumwert ist zu hoch, der Arzt ist informiert.
+der|Natriumwert|die Natriumwerte|Menge an Natrium im Blut|sodium level|Ein niedriger Natriumwert kann Verwirrtheit auslösen.
+der|Kreatininwert|die Kreatininwerte|Laborwert für die Nierenfunktion|creatinine level|Der Kreatininwert ist gestiegen, die Niere arbeitet schlechter.
+der|Leberwert|die Leberwerte|Laborwert für die Leberfunktion|liver function test (LFT)|Die Leberwerte sind leicht erhöht.
+der|Langzeitblutzucker|| Blutzuckerwert der letzten zwei bis drei Monate; Abkürzung: HbA1c|long-term blood glucose; HbA1c|Der Langzeitblutzucker liegt bei 8,5 %.
+der|Urinstreifentest|die Urinstreifentests|schneller Urintest mit einem Teststreifen|urine dipstick test|Der Urinstreifentest zeigt Leukozyten und Nitrit.
+die|Blutgasanalyse|die Blutgasanalysen|Messung von Sauerstoff, Kohlendioxid und pH im Blut; Abkürzung: BGA|blood gas analysis|Der Arzt macht eine Blutgasanalyse aus der Arterie.
+das|Langzeit-EKG|die Langzeit-EKGs|EKG über 24 Stunden mit einem tragbaren Gerät|Holter monitor; 24-hour ECG|Mit dem Langzeit-EKG darf er nicht duschen.
+das|Belastungs-EKG|die Belastungs-EKGs|EKG während körperlicher Anstrengung, z. B. auf dem Fahrrad|exercise ECG; stress test|Das Belastungs-EKG wurde wegen Brustschmerz abgebrochen.
+der|Herzultraschall|die Herzultraschalle|Ultraschall des Herzens; Fachwort: Echokardiografie|heart ultrasound; echocardiogram|Im Herzultraschall ist die Pumpleistung eingeschränkt.
+die|Herzkatheteruntersuchung|die Herzkatheteruntersuchungen|Untersuchung der Herzkranzgefäße mit einem Katheter über die Leiste oder den Arm|cardiac catheterisation|Nach der Herzkatheteruntersuchung muss er sechs Stunden Bettruhe einhalten.
+der|Druckverband|die Druckverbände|fester Verband, der eine Blutung verhindert|pressure bandage|Der Druckverband an der Leiste bleibt bis morgen.
+die|Szintigrafie|die Szintigrafien|Untersuchung mit schwach radioaktiven Stoffen, z. B. der Schilddrüse|scintigraphy|Für die Szintigrafie bekommt sie eine Injektion.
+die|Endoskopie|die Endoskopien|Spiegelung von Körperhöhlen mit einer Kamera|endoscopy|Vor der Endoskopie muss er nüchtern sein.
+die|Bronchoskopie|die Bronchoskopien|Spiegelung der Bronchien|bronchoscopy|Bei der Bronchoskopie wird auch eine Probe entnommen.
+die|Lumbalpunktion|die Lumbalpunktionen|Entnahme von Nervenwasser aus dem unteren Rücken|lumbar puncture|Nach der Lumbalpunktion soll sie flach liegen.
+das|Stethoskop|die Stethoskope|Instrument zum Abhören von Herz und Lunge|stethoscope|Ich lege das Stethoskop auf Ihren Rücken.
+das|Röntgenbild|die Röntgenbilder|Aufnahme mit Röntgenstrahlen|X-ray image|Auf dem Röntgenbild sieht man eine Fraktur.
+die|Strahlenbelastung|die Strahlenbelastungen|Menge an Strahlung, die der Körper bei einer Untersuchung bekommt|radiation exposure|Die Strahlenbelastung beim CT ist höher als beim Röntgen.
+der|Untersuchungstermin|die Untersuchungstermine|vereinbarte Zeit für eine Untersuchung|appointment for an examination|Ihr Untersuchungstermin ist morgen um 9 Uhr.
+die|Vorbereitung|die Vorbereitungen|alles, was vor einer Untersuchung gemacht werden muss|preparation|Zur Vorbereitung dürfen Sie ab Mitternacht nichts essen.
+der|Normbereich|die Normbereiche|Bereich, in dem ein Laborwert normal ist|normal range; reference range|Der Wert liegt im Normbereich.
+|auffällig||nicht normal, abweichend|abnormal; conspicuous|Der Befund ist auffällig.
+|unauffällig||normal, ohne krankhafte Veränderung|normal; unremarkable|Der Röntgenbefund ist unauffällig.
+|ausstehend||noch nicht da, wird noch erwartet|pending|Der Laborbefund ist noch ausstehend.
+|befunden (befundet, hat befundet)||ein Untersuchungsergebnis beurteilen und schriftlich festhalten|report on (a test result)|Das Röntgenbild ist noch nicht befundet.
 
 ## notfall|🚨|Notfall und Erste Hilfe|Emergencies and first aid|Notfälle erkennen, richtig handeln und klar kommunizieren.|Recognise emergencies, act correctly and communicate clearly.
 der|Notfall|die Notfälle|plötzliche, lebensbedrohliche Situation|emergency|Im Notfall drücke ich den Notrufknopf.
@@ -50,6 +92,42 @@ die|Atemwege|| Weg der Luft von Mund und Nase bis in die Lunge (Plural)|airway|I
 das|ABCDE-Schema|| Reihenfolge der Notfalleinschätzung: Atemwege, Atmung, Kreislauf, neurologischer Zustand, Exposition|ABCDE approach|Ich gehe nach dem ABCDE-Schema vor.
 der|Notarzt|die Notärzte|Arzt, der im Notfall schnell kommt|emergency physician|Der Notarzt ist in fünf Minuten da.
 |kaltschweißig||Haut ist kalt und nass vom Schweiß; Zeichen für Schock oder Unterzucker|cold and clammy|Die Patientin ist blass und kaltschweißig.
+der|Kreislaufstillstand|die Kreislaufstillstände|Herz pumpt kein Blut mehr, keine Atmung, keine Reaktion|cardiac arrest|Bei Kreislaufstillstand beginne ich sofort mit der Herzdruckmassage.
+die|Bewusstseinskontrolle|die Bewusstseinskontrollen|Prüfen, ob ein Mensch auf Ansprache und Berührung reagiert|checking for responsiveness|Bei der Bewusstseinskontrolle spreche ich ihn laut an und rüttle an den Schultern.
+die|Atemkontrolle|die Atemkontrollen|Prüfen, ob ein Mensch normal atmet: sehen, hören, fühlen|checking for breathing|Die Atemkontrolle dauert höchstens zehn Sekunden.
+die|Atemspende|die Atemspenden|Beatmen ohne Gerät, Mund-zu-Mund oder Mund-zu-Nase|rescue breath|Nach 30 Herzdruckmassagen folgen 2 Atemspenden.
+der|Beatmungsbeutel|die Beatmungsbeutel|Beutel mit Maske zum Beatmen|bag-valve mask; Ambu bag|Mit dem Beatmungsbeutel beatme ich zweimal.
+der|Druckpunkt|die Druckpunkte|Stelle für die Herzdruckmassage: Mitte des Brustkorbs, untere Hälfte des Brustbeins|compression point|Ich suche den Druckpunkt in der Mitte des Brustkorbs.
+die|Drucktiefe|| wie tief bei der Herzdruckmassage gedrückt wird: 5 bis 6 cm|compression depth|Die Drucktiefe beträgt 5 bis 6 Zentimeter.
+die|Frequenz|die Frequenzen|Anzahl pro Minute; bei der Herzdruckmassage 100 bis 120|rate; frequency|Ich drücke mit einer Frequenz von 100 bis 120 pro Minute.
+der|automatisierte externe Defibrillator|| Gerät, das den Herzrhythmus analysiert und einen Stromstoß abgeben kann; Abkürzung: AED|automated external defibrillator (AED)|Der AED gibt Sprachanweisungen.
+die|Elektroden|| Klebepads des Defibrillators oder EKGs (Plural)|electrode pads|Ich klebe die Elektroden auf den freien Oberkörper.
+der|Schockraum|die Schockräume|Raum in der Notaufnahme für lebensbedrohliche Notfälle|resuscitation room|Der Patient wird direkt in den Schockraum gebracht.
+die|Notrufnummer|die Notrufnummern|Telefonnummer für Notfälle, in Deutschland 112|emergency number|Die Notrufnummer in Deutschland ist 112.
+die|W-Fragen beim Notruf|| Wo? Was? Wie viele? Welche Verletzungen? Warten auf Rückfragen!|emergency call questions|Die W-Fragen beim Notruf helfen, ruhig zu bleiben.
+die|Atemwegsverlegung|die Atemwegsverlegungen|die Atemwege sind blockiert, z. B. durch einen Fremdkörper|airway obstruction|Bei Atemwegsverlegung durch Essen klopfe ich fünfmal auf den Rücken.
+der|Fremdkörper|die Fremdkörper|Gegenstand, der nicht in den Körper gehört, z. B. ein Bissen in der Luftröhre|foreign body|Ein Fremdkörper steckt im Hals.
+der|Heimlich-Handgriff|die Heimlich-Handgriffe|Oberbauchkompression, um einen Fremdkörper aus den Atemwegen zu lösen|Heimlich manoeuvre; abdominal thrusts|Nach fünf Schlägen auf den Rücken versuche ich den Heimlich-Handgriff.
+die|Blutstillung|die Blutstillungen|Maßnahmen, um eine Blutung zu stoppen|stopping bleeding; haemostasis|Zur Blutstillung drücke ich fest auf die Wunde.
+die|Unterzuckerung|die Unterzuckerungen|zu niedriger Blutzucker; Fachwort: Hypoglykämie|low blood sugar; hypo|Bei Unterzuckerung bekommt er Traubenzucker.
+der|Traubenzucker|| schnell wirkender Zucker|glucose tablets; dextrose|Bei einer leichten Unterzuckerung gebe ich Traubenzucker.
+die|Überzuckerung|die Überzuckerungen|zu hoher Blutzucker; Fachwort: Hyperglykämie|high blood sugar|Bei Überzuckerung riecht der Atem manchmal nach Aceton.
+der|Status epilepticus|| Krampfanfall, der länger als fünf Minuten dauert, oder Anfälle ohne Erholung dazwischen|status epilepticus|Ein Status epilepticus ist ein lebensbedrohlicher Notfall.
+die|allergische Reaktion|die allergischen Reaktionen|Abwehrreaktion des Körpers auf einen Stoff, z. B. mit Juckreiz, Schwellung, Atemnot|allergic reaction|Nach der Infusion zeigt sie eine allergische Reaktion mit Quaddeln.
+die|Quaddel|die Quaddeln|juckende, erhabene Schwellung der Haut|wheal; hive|Am ganzen Körper hat er Quaddeln.
+das|Adrenalin|| Notfallmedikament bei Kreislaufstillstand und schwerer Allergie|adrenaline; epinephrine|Bei anaphylaktischem Schock wird Adrenalin gegeben.
+der|Volumenmangelschock|| Schock durch großen Blut- oder Flüssigkeitsverlust|hypovolaemic shock|Nach der starken Blutung droht ein Volumenmangelschock.
+der|Schlaganfall-Schnelltest|| FAST-Test: Face (Gesicht), Arms (Arme), Speech (Sprache), Time (Zeit)|FAST test|Beim Schlaganfall-Schnelltest bitte ich ihn zu lächeln.
+das|Zeitfenster|die Zeitfenster|begrenzte Zeit, in der eine Behandlung möglich ist, z. B. beim Schlaganfall|time window|Beim Schlaganfall ist das Zeitfenster für die Lyse klein.
+die|Lyse|die Lysen|Medikament löst ein Blutgerinnsel auf|thrombolysis|Der Patient bekommt eine Lyse.
+die|Stroke Unit|die Stroke Units|Spezialstation für Schlaganfallpatienten|stroke unit|Er wird auf die Stroke Unit verlegt.
+die|Unfallstelle|die Unfallstellen|Ort eines Unfalls|scene of the accident|Zuerst sichere ich die Unfallstelle.
+die|Eigensicherung|| zuerst auf die eigene Sicherheit achten|personal safety|Eigensicherung geht vor Fremdhilfe.
+|ansprechen (spricht an, hat angesprochen)||jemanden mit Worten zu einer Reaktion bringen|speak to; address|Ich spreche den Patienten laut an.
+|alarmieren (alarmiert, hat alarmiert)||Hilfe rufen, z. B. das Reanimationsteam|alert; call for help|Ich alarmiere sofort das Reanimationsteam.
+|reanimieren (reanimiert, hat reanimiert)||wiederbeleben|resuscitate|Wir haben ihn 20 Minuten reanimiert.
+|bewusstlos||ohne Bewusstsein, reagiert nicht|unconscious|Der Patient ist bewusstlos, atmet aber normal.
+|lebensbedrohlich||so gefährlich, dass man daran sterben kann|life-threatening|Die Blutung ist lebensbedrohlich.
 
 ## operation|🏥|Operation und perioperative Pflege|Surgery and perioperative care|Vor und nach der Operation: Vorbereitung, Narkose, Überwachung und Schmerztherapie.|Before and after surgery: preparation, anaesthesia, monitoring and pain management.
 die|Operation|die Operationen|chirurgischer Eingriff; kurz OP|operation; surgery|Die Operation ist für morgen 8 Uhr geplant.
@@ -72,3 +150,34 @@ die|Komplikation|die Komplikationen|unerwünschtes Problem während oder nach ei
 die|Entlassung|die Entlassungen|Patient verlässt das Krankenhaus|discharge|Die Entlassung ist für Freitag geplant.
 das|Entlassmanagement|| Planung der Versorgung nach dem Krankenhaus, z. B. Reha, Pflegedienst, Hilfsmittel|discharge planning|Das Entlassmanagement organisiert den Pflegedienst.
 die|Rehabilitation|die Rehabilitationen|Behandlung nach Krankheit oder OP, um wieder selbstständig zu werden; kurz Reha|rehabilitation|Nach der Hüft-OP geht er drei Wochen in die Reha.
+die|Vollnarkose|die Vollnarkosen|Narkose, bei der der Patient ganz schläft; Fachwort: Allgemeinanästhesie|general anaesthesia|Die Operation wird in Vollnarkose durchgeführt.
+die|Regionalanästhesie|die Regionalanästhesien|Betäubung eines größeren Körperbereichs, der Patient ist wach|regional anaesthesia|Für die Knie-OP bekommt sie eine Regionalanästhesie.
+die|Spinalanästhesie|die Spinalanästhesien|Betäubung der unteren Körperhälfte durch eine Spritze in den Rücken|spinal anaesthesia|Nach der Spinalanästhesie kann er die Beine noch nicht bewegen.
+der|Narkosearzt|die Narkoseärzte|Arzt, der die Narkose macht; Fachwort: Anästhesist|anaesthetist|Der Narkosearzt kommt heute zum Aufklärungsgespräch.
+das|Aufklärungsgespräch|die Aufklärungsgespräche|Gespräch, in dem der Arzt über Eingriff und Risiken informiert|informed consent discussion|Nach dem Aufklärungsgespräch unterschreibt sie die Einwilligung.
+die|OP-Einwilligung|die OP-Einwilligungen|unterschriebene Zustimmung des Patienten zur Operation|surgical consent form|Ohne OP-Einwilligung darf er nicht in den OP.
+das|OP-Gebiet|die OP-Gebiete|Körperstelle, an der operiert wird|operative site|Das OP-Gebiet wird markiert.
+die|Seitenmarkierung|die Seitenmarkierungen|Markierung der richtigen Körperseite vor der Operation|site marking|Die Seitenmarkierung ist am rechten Knie.
+die|Haarentfernung|die Haarentfernungen|Kürzen der Haare im OP-Gebiet mit einem Clipper, nicht rasieren|hair removal|Die Haarentfernung erfolgt kurz vor der OP mit dem Clipper.
+der|Schmuck|| Ringe, Ketten, Piercings; muss vor der OP abgelegt werden|jewellery|Bitte legen Sie allen Schmuck ab.
+die|Wertsachen|| wertvolle Gegenstände wie Geld, Schmuck und Handy (Plural)|valuables|Ihre Wertsachen kommen in den Safe.
+die|OP-Freigabe|die OP-Freigaben|Bestätigung, dass alles für die Operation bereit ist|clearance for surgery|Die OP-Freigabe durch den Narkosearzt liegt vor.
+die|Einschleusung|die Einschleusungen|Übergabe des Patienten an das OP-Team an der OP-Schleuse|transfer into the operating suite|Bei der Einschleusung kontrolliere ich noch einmal das Patientenarmband.
+die|Ausleitung|die Ausleitungen|Beenden der Narkose|emergence from anaesthesia|Nach der Ausleitung kommt er in den Aufwachraum.
+die|Vigilanz|| Wachheit, Aufmerksamkeit|alertness; vigilance|Die Vigilanz ist noch eingeschränkt, er schläft immer wieder ein.
+die|Nachsorge|| Behandlung und Kontrolle nach einer Operation oder Therapie|aftercare; follow-up care|Zur Nachsorge kommt sie in drei Monaten wieder.
+die|Redon-Drainage|die Redon-Drainagen|Drainage mit Unterdruckflasche, die Wundsekret absaugt|Redon drain; closed suction drain|Die Redon-Drainage hat 50 ml blutiges Sekret gefördert.
+die|Fördermenge|die Fördermengen|Menge an Sekret, die eine Drainage ableitet|drain output|Die Fördermenge der Drainage wird in jeder Schicht dokumentiert.
+der|Wundschmerz|die Wundschmerzen|Schmerz im Bereich der OP-Wunde|wound pain|Gegen den Wundschmerz bekommt sie ein Schmerzmittel.
+der|Schmerzkatheter|die Schmerzkatheter|dünner Schlauch, über den Schmerzmittel direkt an die Nerven oder in den Rücken laufen|pain catheter; nerve block catheter|Über den Schmerzkatheter läuft ein Lokalanästhetikum.
+die|PCA-Pumpe|die PCA-Pumpen|Schmerzpumpe, bei der der Patient selbst per Knopfdruck Schmerzmittel abruft|PCA pump; patient-controlled analgesia|Mit der PCA-Pumpe kann er selbst eine Dosis abrufen.
+die|Miktion|die Miktionen|Wasserlassen, Blasenentleerung|urination; micturition|Nach der OP kontrollieren wir die erste Miktion.
+die|Darmtätigkeit|| Arbeit des Darms, hörbar als Darmgeräusche|bowel activity|Die Darmtätigkeit kommt wieder in Gang.
+die|Darmgeräusche|| Geräusche der Darmbewegung, mit dem Stethoskop hörbar (Plural)|bowel sounds|Die Darmgeräusche sind wieder normal.
+der|Wundverschluss|die Wundverschlüsse|Verschließen einer Wunde mit Naht, Klammern oder Kleber|wound closure|Der Wundverschluss erfolgte mit Hautklammern.
+die|Wiederaufnahme|die Wiederaufnahmen|erneute Aufnahme ins Krankenhaus nach der Entlassung|readmission|Wegen einer Wundinfektion kam es zur Wiederaufnahme.
+die|Anschlussheilbehandlung|die Anschlussheilbehandlungen|Reha direkt nach dem Krankenhausaufenthalt; Abkürzung: AHB|follow-up rehabilitation|Nach der Hüft-OP geht er zur Anschlussheilbehandlung.
+die|Arbeitsunfähigkeit|| Patient kann wegen Krankheit nicht arbeiten; Bescheinigung: AU|incapacity for work; sick leave|Die Bescheinigung über die Arbeitsunfähigkeit bekommen Sie bei der Entlassung.
+|operieren (operiert, hat operiert)||einen chirurgischen Eingriff machen|operate|Sie wird morgen früh operiert.
+|nachbluten (blutet nach, hat nachgeblutet)||nach einer Operation erneut bluten|bleed again (after surgery)|Die Wunde hat nachgeblutet, der Verband ist rot.
+|aufwachen (wacht auf, ist aufgewacht)||nach Schlaf oder Narkose wach werden|wake up|Er ist im Aufwachraum gut aufgewacht.

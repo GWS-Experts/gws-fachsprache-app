@@ -27,6 +27,46 @@ die|Schürfwunde|die Schürfwunden|oberflächliche Wunde durch Reiben über eine
 die|Schnittwunde|die Schnittwunden|Wunde durch einen scharfen Gegenstand|cut; incision|Die Schnittwunde muss genäht werden.
 die|Verbrennung|die Verbrennungen|Verletzung der Haut durch Hitze|burn|Sie hat eine Verbrennung ersten Grades an der Hand.
 das|diabetische Fußsyndrom|| schlecht heilende Wunden am Fuß bei Diabetes|diabetic foot syndrome|Beim diabetischen Fußsyndrom kontrollieren wir täglich die Füße.
+die|Wundgröße|die Wundgrößen|Länge, Breite und Tiefe einer Wunde in Zentimetern|wound size|Die Wundgröße beträgt 3 × 2 cm.
+die|Wundtiefe|| wie tief eine Wunde ist|wound depth|Die Wundtiefe messe ich mit einem sterilen Watteträger.
+die|Wundumgebung|| Haut rund um die Wunde|surrounding skin|Die Wundumgebung ist gerötet und überwärmt.
+der|Wundgeruch|die Wundgerüche|Geruch einer Wunde; stark bei Infektion oder Nekrose|wound odour|Ein fauliger Wundgeruch spricht für eine Infektion.
+das|Exsudat|die Exsudate|Flüssigkeit, die aus einer Wunde austritt|exudate|Die Wunde hat viel Exsudat, der Verband ist durchnässt.
+|serös||klar bis gelblich, wässrig|serous|Das Wundsekret ist serös.
+|blutig||mit Blut|bloody|Der Verband ist leicht blutig.
+|nässend||ständig feucht, Flüssigkeit tritt aus|weeping; oozing|Die Wunde ist stark nässend.
+|überwärmt||wärmer als die Umgebung, Zeichen einer Entzündung|warm to the touch|Die Haut um die Naht ist gerötet und überwärmt.
+|durchgeblutet||Verband ist mit Blut durchtränkt|soaked with blood|Der Verband ist durchgeblutet, ich informiere den Arzt.
+das|Granulationsgewebe|| neues, rotes, körniges Gewebe in einer heilenden Wunde|granulation tissue|Im Wundgrund zeigt sich frisches Granulationsgewebe.
+die|Epithelisierung|| Phase, in der sich neue Haut über der Wunde bildet|epithelialisation|Vom Wundrand aus beginnt die Epithelisierung.
+der|Fibrinbelag|die Fibrinbeläge|gelblicher, schmieriger Belag auf der Wunde|fibrin slough|Der Fibrinbelag wird mechanisch entfernt.
+die|Mazeration|die Mazerationen|aufgeweichte, weiße Haut durch zu viel Feuchtigkeit|maceration|Am Wundrand ist eine Mazeration zu sehen.
+das|Débridement|die Débridements|Entfernen von abgestorbenem Gewebe aus einer Wunde|debridement|Der Arzt macht morgen ein chirurgisches Débridement.
+die|Wundspülung|die Wundspülungen|Reinigen einer Wunde mit einer Spüllösung|wound irrigation|Für die Wundspülung nehme ich eine sterile Lösung.
+das|Wundantiseptikum|die Wundantiseptika|keimtötendes Mittel für Wunden|wound antiseptic|Das Wundantiseptikum muss eine Minute einwirken.
+das|Hydrokolloid|die Hydrokolloide|Wundauflage, die Exsudat aufnimmt und ein feuchtes Milieu schafft|hydrocolloid dressing|Auf die Wunde kommt ein Hydrokolloid.
+der|Schaumverband|die Schaumverbände|saugfähige Wundauflage aus Schaumstoff|foam dressing|Der Schaumverband bleibt drei Tage auf der Wunde.
+die|Vakuumtherapie|die Vakuumtherapien|Wundbehandlung mit Unterdruck; Abkürzung: VAC|negative pressure wound therapy|Die große Wunde wird mit Vakuumtherapie behandelt.
+das|Fixiervlies|die Fixiervliese|Klebevlies zur Befestigung einer Wundauflage|adhesive fixation tape|Ich schneide das Fixiervlies passend zu.
+die|Pinzette|die Pinzetten|Instrument zum Greifen kleiner Dinge|tweezers; forceps|Den Verband entferne ich mit der Pinzette.
+die|Schere|die Scheren|Instrument zum Schneiden|scissors|Mit der sterilen Schere schneide ich die Kompresse zu.
+der|Tupfer|die Tupfer|kleiner Ball aus Mull zum Reinigen|swab|Mit einem sterilen Tupfer reinige ich die Wunde von innen nach außen.
+das|Fädenziehen|| Entfernen der Nahtfäden nach der Wundheilung|suture removal|Das Fädenziehen ist am zehnten Tag nach der OP.
+die|Klammerentfernung|| Entfernen der Hautklammern|staple removal|Für die Klammerentfernung brauche ich den Klammerentferner.
+die|Wunddehiszenz|die Wunddehiszenzen|Wundränder gehen wieder auseinander|wound dehiscence|Nach starkem Husten kam es zu einer Wunddehiszenz.
+die|Wundinfektion|die Wundinfektionen|Infektion einer Wunde mit Keimen|wound infection|Rötung, Wärme und Eiter sprechen für eine Wundinfektion.
+die|Narbe|die Narben|Gewebe, das nach der Heilung einer Wunde bleibt|scar|Die Narbe ist gut verheilt.
+der|Dekubitusgrad|die Dekubitusgrade|Schweregrad eines Dekubitus (Kategorie 1 bis 4)|pressure ulcer category|Es handelt sich um einen Dekubitus Kategorie 2.
+|nicht wegdrückbar||Rötung, die beim Fingerdruck nicht weiß wird; Zeichen für Dekubitus Kategorie 1|non-blanchable|Die Rötung am Steißbein ist nicht wegdrückbar.
+die|Hautblase|die Hautblasen|mit Flüssigkeit gefüllte Abhebung der Haut; umgangssprachlich kurz: Blase|blister|An der Ferse hat sich eine Hautblase gebildet.
+die|Platzwunde|die Platzwunden|Wunde, bei der die Haut durch einen Schlag aufplatzt|laceration|Er hat eine Platzwunde an der Stirn.
+die|Bisswunde|die Bisswunden|Wunde durch einen Biss|bite wound|Bisswunden sind stark infektionsgefährdet.
+die|Prellung|die Prellungen|Verletzung durch Stoß ohne offene Wunde|bruise; contusion|Nach dem Sturz hat sie eine Prellung am Knie.
+die|Hautverletzung|die Hautverletzungen|Verletzung der Haut|skin injury|Bei der dünnen Haut kommt es leicht zu Hautverletzungen.
+der|Hauteinriss|die Hauteinrisse|Riss in sehr dünner, alter Haut|skin tear|Beim Transfer entstand ein Hauteinriss am Unterarm.
+|abheilen (heilt ab, ist abgeheilt)||vollständig gesund werden|heal (completely)|Die Wunde ist gut abgeheilt.
+|nässen (nässt, hat genässt)||Flüssigkeit absondern|weep; ooze|Die Wunde nässt stark.
+|abdecken (deckt ab, hat abgedeckt)||mit einer Auflage bedecken|cover|Ich decke die Wunde steril ab.
 
 ## hygiene|🧴|Hygiene und Infektionsschutz|Hygiene and infection control|Händedesinfektion, Schutzkleidung, Isolierung und steriles Arbeiten.|Hand disinfection, protective clothing, isolation and sterile technique.
 die|Hygiene|| alle Maßnahmen, die vor Krankheitserregern schützen|hygiene|Hygiene ist im Krankenhaus besonders wichtig.
@@ -58,3 +98,41 @@ die|Nadelstichverletzung|die Nadelstichverletzungen|Verletzung mit einer benutzt
 der|Hygieneplan|die Hygienepläne|Dokument mit allen Hygieneregeln einer Einrichtung|hygiene plan|Im Hygieneplan steht, wie oft desinfiziert wird.
 die|Schleuse|die Schleusen|Vorraum vor einem Isolierzimmer zum An- und Ausziehen der Schutzkleidung|anteroom; airlock|In der Schleuse liegt die Schutzkleidung bereit.
 die|Dienstkleidung|| Kleidung, die nur bei der Arbeit getragen wird|work uniform|Die Dienstkleidung wird in der Klinik gewaschen.
+die|Basishygiene|| Hygienemaßnahmen, die bei allen Patienten immer gelten|standard precautions|Händedesinfektion ist der wichtigste Teil der Basishygiene.
+die|Händehygiene|| alle Maßnahmen zur Sauberkeit der Hände|hand hygiene|Gute Händehygiene schützt vor Infektionen.
+die|fünf Momente der Händedesinfektion|| vor Patientenkontakt, vor aseptischen Tätigkeiten, nach Kontakt mit Körperflüssigkeiten, nach Patientenkontakt, nach Kontakt mit der Patientenumgebung|five moments for hand hygiene|Die fünf Momente der Händedesinfektion kommen oft in der Prüfung vor.
+das|Händewaschen|| Reinigen der Hände mit Wasser und Seife|hand washing|Bei sichtbarer Verschmutzung ist Händewaschen nötig.
+der|Spender|die Spender|Behälter, aus dem Seife oder Desinfektionsmittel kommt|dispenser|Der Spender mit Desinfektionsmittel hängt neben der Tür.
+die|Schutzbrille|die Schutzbrillen|Brille, die die Augen vor Spritzern schützt|safety goggles|Beim Absaugen trage ich eine Schutzbrille.
+das|Visier|die Visiere|durchsichtiger Gesichtsschutz|face shield|Bei Aerosolen tragen wir ein Visier.
+die|persönliche Schutzausrüstung|| Schutzkittel, Handschuhe, Maske und Brille; Abkürzung: PSA|personal protective equipment (PPE)|Vor dem Zimmer lege ich die persönliche Schutzausrüstung an.
+das|Anlegen der Schutzkleidung|| Reihenfolge: Kittel, Maske, Brille, Handschuhe|putting on PPE (donning)|Beim Anlegen der Schutzkleidung kommen die Handschuhe zuletzt.
+das|Ablegen der Schutzkleidung|| Reihenfolge: Handschuhe, Händedesinfektion, Kittel, Brille, Maske, erneut Händedesinfektion|taking off PPE (doffing)|Beim Ablegen der Schutzkleidung ziehe ich zuerst die Handschuhe aus.
+die|sterilen Handschuhe|| keimfreie Handschuhe für sterile Tätigkeiten (Plural)|sterile gloves|Für den Katheter brauche ich sterile Handschuhe.
+die|Kontaktisolierung|die Kontaktisolierungen|Isolierung bei Erregern, die durch Berührung übertragen werden|contact precautions|Wegen MRSA besteht Kontaktisolierung.
+die|Tröpfchenisolierung|die Tröpfchenisolierungen|Isolierung bei Erregern, die durch Tröpfchen übertragen werden|droplet precautions|Bei Grippe gilt Tröpfchenisolierung.
+die|Umkehrisolierung|die Umkehrisolierungen|Schutz eines abwehrgeschwächten Patienten vor Keimen von außen|protective isolation; reverse isolation|Nach der Chemotherapie liegt er in Umkehrisolierung.
+das|Einzelzimmer|die Einzelzimmer|Zimmer für nur einen Patienten|single room|Der Patient mit Norovirus kommt ins Einzelzimmer.
+die|Kohortenisolierung|die Kohortenisolierungen|mehrere Patienten mit demselben Erreger in einem Zimmer|cohort isolation|Die zwei Norovirus-Patienten liegen in Kohortenisolierung.
+die|Besiedlung|die Besiedlungen|Keime sind auf der Haut oder Schleimhaut, ohne krank zu machen; Fachwort: Kolonisation|colonisation|Er hat eine MRSA-Besiedlung in der Nase.
+der|Keimträger|die Keimträger|Person, die einen Erreger trägt, ohne krank zu sein|carrier|Auch ohne Symptome ist sie Keimträgerin.
+das|Screening|die Screenings|Untersuchung auf bestimmte Erreger bei der Aufnahme, z. B. MRSA-Abstrich|screening|Beim Aufnahme-Screening nehmen wir einen Nasen-Rachen-Abstrich.
+die|Sanierung|die Sanierungen|Behandlung, um einen Keim wie MRSA von Haut und Schleimhaut zu entfernen|decolonisation|Die MRSA-Sanierung dauert fünf Tage.
+die|Resistenz|die Resistenzen|Erreger wirkt ein Antibiotikum nicht mehr|resistance|Die Bakterien haben eine Resistenz gegen Penicillin.
+die|Meldepflicht|| Pflicht, bestimmte Infektionen dem Gesundheitsamt zu melden|duty to notify|Für Tuberkulose besteht Meldepflicht.
+das|Gesundheitsamt|die Gesundheitsämter|Behörde für öffentliche Gesundheit|public health office|Der Ausbruch wird dem Gesundheitsamt gemeldet.
+der|Ausbruch|die Ausbrüche|mehrere Infektionen mit dem gleichen Erreger zur gleichen Zeit|outbreak|Auf der Station gibt es einen Norovirus-Ausbruch.
+die|Hygienefachkraft|die Hygienefachkräfte|Pflegekraft mit Weiterbildung in Krankenhaushygiene|infection control nurse|Bei Fragen zur Isolierung rufe ich die Hygienefachkraft an.
+die|Aufbereitung|die Aufbereitungen|Reinigung, Desinfektion und Sterilisation von Instrumenten|reprocessing|Benutzte Instrumente gehen zur Aufbereitung.
+die|Sterilisation|die Sterilisationen|Abtöten aller Keime, z. B. mit heißem Dampf|sterilisation|Nach der Sterilisation sind die Instrumente keimfrei.
+das|Sterilgut|| sterile Materialien in Verpackung|sterile supplies|Sterilgut lagere ich trocken und staubfrei.
+die|Wischdesinfektion|die Wischdesinfektionen|Desinfektion durch Abwischen mit einem getränkten Tuch|wipe disinfection|Den Nachttisch reinige ich mit Wischdesinfektion.
+die|Schlussdesinfektion|die Schlussdesinfektionen|gründliche Desinfektion des Zimmers nach Entlassung eines isolierten Patienten|terminal disinfection|Nach der Entlassung erfolgt die Schlussdesinfektion.
+die|Schmutzwäsche|| benutzte, verschmutzte Wäsche|soiled linen|Die Schmutzwäsche kommt direkt in den Wäschesack.
+der|Wäschesack|die Wäschesäcke|Sack für benutzte Wäsche|laundry bag|Infektiöse Wäsche kommt in einen gesonderten Wäschesack.
+der|Kanülenabwurf|die Kanülenabwürfe|stichfester Behälter für gebrauchte Kanülen|sharps container|Die Kanüle kommt sofort in den Kanülenabwurf.
+das|Recapping|| Wiederaufsetzen der Schutzkappe auf eine benutzte Kanüle – verboten|recapping|Recapping ist verboten, weil man sich leicht sticht.
+die|Infektionskette|die Infektionsketten|Weg eines Erregers von der Quelle zum neuen Wirt|chain of infection|Mit der Händedesinfektion unterbrechen wir die Infektionskette.
+|infektiös||ansteckend|infectious|Der Patient ist noch infektiös.
+|desinfizierend||Keime abtötend|disinfecting|Ich nehme ein desinfizierendes Reinigungsmittel.
+|abwehrgeschwächt||mit schwachem Immunsystem|immunocompromised|Abwehrgeschwächte Patienten sind besonders gefährdet.

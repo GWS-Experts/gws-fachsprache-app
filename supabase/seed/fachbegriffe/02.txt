@@ -55,6 +55,87 @@ das|Antiemetikum|die Antiemetika|Mittel gegen Übelkeit und Erbrechen|antiemetic
 |afebril||ohne Fieber|afebrile|Der Patient ist seit zwei Tagen afebril.
 |subfebril||leicht erhöhte Temperatur, 37,5 bis 38 °C|subfebrile; low-grade fever|Die Temperatur ist subfebril, 37,8 °C.
 |adipös||stark übergewichtig|obese|Der adipöse Patient braucht zwei Pflegekräfte beim Transfer.
+der|Meteorismus|| Blähungen, viel Luft im Bauch|bloating; flatulence|Der Bauch ist durch Meteorismus aufgebläht.
+die|Hämatemesis|| Bluterbrechen|vomiting blood; haematemesis|Bei Hämatemesis rufe ich sofort den Arzt.
+die|Meläna|| Teerstuhl, schwarzer Stuhl durch Blut|black tarry stool; melaena|Die Meläna weist auf eine Blutung im Magen hin.
+die|Hämoptyse|| Bluthusten, blutiger Auswurf|coughing up blood; haemoptysis|Er hat seit heute Morgen Hämoptyse.
+die|Zephalgie|die Zephalgien|Kopfschmerzen|headache; cephalgia|Die Patientin klagt über Zephalgie.
+der|Vertigo|| Schwindel|dizziness; vertigo|Wegen Vertigo steht er nur mit Hilfe auf.
+die|Arrhythmie|die Arrhythmien|unregelmäßiger Herzschlag|arrhythmia|Der Puls ist arrhythmisch, im EKG zeigt sich eine Arrhythmie.
+die|Hypoxie|die Hypoxien|Sauerstoffmangel im Gewebe|lack of oxygen; hypoxia|Die Zyanose ist ein Zeichen für Hypoxie.
+die|Hyperventilation|die Hyperventilationen|zu schnelles und tiefes Atmen|over-breathing; hyperventilation|Bei der Panikattacke kam es zur Hyperventilation.
+die|Orthopnoe|| starke Atemnot im Liegen, nur im Sitzen gebessert|breathlessness when lying flat; orthopnoea|Wegen Orthopnoe schläft er im Sessel.
+der|Stridor|| pfeifendes Atemgeräusch bei verengten Atemwegen|stridor; noisy breathing|Ein inspiratorischer Stridor ist ein Notfall.
+die|Nykturie|| häufiges nächtliches Wasserlassen|passing urine at night; nocturia|Wegen Nykturie steht sie dreimal pro Nacht auf.
+die|Pollakisurie|| häufiges Wasserlassen kleiner Mengen|frequent urination|Brennen und Pollakisurie sprechen für einen Harnwegsinfekt.
+die|Harninkontinenz|| ungewollter Urinverlust|urinary incontinence|Bei Harninkontinenz biete ich regelmäßig den Toilettengang an.
+die|Stuhlinkontinenz|| ungewollter Stuhlabgang|faecal incontinence|Wegen Stuhlinkontinenz ist die Haut im Intimbereich gereizt.
+die|Dysarthrie|die Dysarthrien|undeutliche, verwaschene Sprache durch Störung der Sprechmuskulatur|slurred speech; dysarthria|Seit dem Schlaganfall hat er eine Dysarthrie.
+die|Hemiplegie|die Hemiplegien|vollständige Halbseitenlähmung|paralysis of one side; hemiplegia|Er hat eine Hemiplegie rechts.
+die|Paraplegie|die Paraplegien|Lähmung beider Beine|paraplegia|Nach dem Unfall besteht eine Paraplegie.
+die|Tetraplegie|die Tetraplegien|Lähmung von Armen und Beinen|tetraplegia; quadriplegia|Bei Tetraplegie übernehmen wir die gesamte Körperpflege.
+die|Ataxie|die Ataxien|gestörte Koordination der Bewegungen|lack of coordination; ataxia|Durch die Ataxie geht sie sehr unsicher.
+die|Agitation|| starke motorische Unruhe und Erregung|agitation|Nachts zeigt der Patient eine ausgeprägte Agitation.
+die|Apathie|| Teilnahmslosigkeit, kein Interesse an der Umgebung|apathy; listlessness|Seit einigen Tagen fällt eine Apathie auf.
+die|Insomnie|die Insomnien|Schlaflosigkeit|sleeplessness; insomnia|Wegen Insomnie bekommt sie bei Bedarf ein Schlafmittel.
+die|Amnesie|die Amnesien|Gedächtnisverlust|memory loss; amnesia|Nach dem Sturz besteht eine Amnesie für das Ereignis.
+der|Ikterus|| Gelbsucht, gelbe Verfärbung von Haut und Augen|jaundice|Der Ikterus weist auf eine Lebererkrankung hin.
+die|Petechien|| punktförmige Blutungen in der Haut (Plural)|pinpoint bleeding; petechiae|Am Unterschenkel sieht man Petechien.
+das|Erythem|die Erytheme|Hautrötung|reddening of the skin; erythema|Über dem Kreuzbein ist ein nicht wegdrückbares Erythem.
+das|Ulkus|die Ulzera|Geschwür, tiefer Defekt der Haut oder Schleimhaut|ulcer|Am Unterschenkel hat er ein venöses Ulkus.
+der|Abszess|die Abszesse|abgekapselte Eiteransammlung im Gewebe|abscess|Der Abszess wurde eröffnet und gespült.
+die|Fistel|die Fisteln|krankhafter Gang zwischen zwei Organen oder nach außen|fistula|Aus der Fistel tritt Sekret aus.
+die|Stenose|die Stenosen|Verengung, z. B. eines Blutgefäßes|narrowing; stenosis|Er hat eine Stenose der Halsschlagader.
+die|Ischämie|die Ischämien|Minderdurchblutung eines Gewebes|reduced blood flow; ischaemia|Eine Ischämie des Herzmuskels kann zum Infarkt führen.
+der|Infarkt|die Infarkte|Absterben von Gewebe durch fehlende Durchblutung|infarction|Nach dem Infarkt ist die Herzleistung eingeschränkt.
+die|Insuffizienz|die Insuffizienzen|ungenügende Leistung eines Organs|insufficiency; failure|Bei Niereninsuffizienz ist die Trinkmenge oft begrenzt.
+die|Embolie|die Embolien|Verschluss eines Blutgefäßes durch verschleppten Thrombus oder Luft|embolism|Eine Lungenembolie ist eine gefährliche Embolie.
+der|Thrombus|die Thromben|Blutgerinnsel in einem Gefäß|blood clot; thrombus|Im Ultraschall sieht man einen Thrombus in der Beinvene.
+die|Amputation|die Amputationen|operative Abtrennung eines Körperteils|amputation|Nach der Amputation des Unterschenkels lernt er mit der Prothese zu gehen.
+die|Resektion|die Resektionen|operative Entfernung eines Organteils|surgical removal; resection|Bei der Darmresektion wurde ein Teil des Dickdarms entfernt.
+die|Inzision|die Inzisionen|Einschnitt, Schnitt mit dem Skalpell|incision|Die Inzision am Bauch ist reizlos.
+die|Anamnese|die Anamnesen|Krankengeschichte, Erfragen früherer und aktueller Beschwerden|medical history|In der Anamnese gibt sie eine Penicillinallergie an.
+die|Prognose|die Prognosen|vermuteter Verlauf und Ausgang einer Krankheit|prognosis; outlook|Die Prognose ist leider ungünstig.
+das|Rezidiv|die Rezidive|Rückfall, Wiederauftreten einer Krankheit|relapse; recurrence|Nach zwei Jahren kam es zu einem Rezidiv des Tumors.
+das|Syndrom|die Syndrome|Gruppe von Symptomen, die zusammen auftreten|syndrome|Das Delir ist ein akutes Syndrom.
+|kongenital||angeboren|congenital; present from birth|Er hat einen kongenitalen Herzfehler.
+|idiopathisch||ohne bekannte Ursache|idiopathic; of unknown cause|Die Epilepsie ist idiopathisch.
+|proximal||näher zur Körpermitte hin|proximal; nearer the centre of the body|Die Fraktur liegt am proximalen Oberarm.
+|distal||weiter von der Körpermitte entfernt|distal; further from the centre of the body|Distal der Fraktur sind Puls und Gefühl in Ordnung.
+|ventral||bauchwärts, vorne|ventral; towards the front|Die Wunde liegt ventral am Oberschenkel.
+|dorsal||rückenwärts, hinten; am Fuß und an der Hand: Ober- bzw. Rückseite|dorsal; towards the back|Den Fußpuls taste ich dorsal am Fuß.
+|kranial||kopfwärts|cranial; towards the head|Die Drainage liegt kranial der Wunde.
+|kaudal||steißwärts, zu den Füßen hin|caudal; towards the feet|Die Schmerzen ziehen nach kaudal.
+|medial||zur Mitte hin|medial; towards the midline|Am medialen Knöchel ist ein Ulkus.
+|lateral||seitlich, von der Mitte weg|lateral; towards the side|Die Prellung liegt lateral am Knie.
+|unilateral||einseitig|unilateral; one-sided|Die Ödeme sind unilateral, nur links.
+|peripher||am Rand, außen; z. B. an Armen und Beinen|peripheral|Die peripheren Pulse sind gut tastbar.
+|letal||tödlich|lethal; fatal|Eine unbehandelte Sepsis kann letal enden.
+|palliativ||lindernd, nicht mehr heilend|palliative|Die Therapie ist jetzt palliativ.
+|kurativ||heilend|curative|Die Operation ist kurativ, der Tumor wurde vollständig entfernt.
+|inoperabel||nicht operierbar|inoperable|Der Tumor ist leider inoperabel.
+|febril||mit Fieber|febrile; with fever|Der Patient ist seit gestern febril.
+|exsikkiert||ausgetrocknet, mit Flüssigkeitsmangel|dehydrated|Die Bewohnerin ist exsikkiert, die Haut ist trocken.
+|kachektisch||stark abgemagert|cachectic; severely emaciated|Der Patient wirkt kachektisch.
+|somnolent||schläfrig, aber weckbar|drowsy; somnolent|Er ist somnolent, öffnet aber auf Ansprache die Augen.
+|soporös||schwer weckbar, nur auf starke Reize|stuporous|Die Patientin ist soporös und reagiert nur auf Schmerzreize.
+|komatös||bewusstlos, auch durch Schmerz nicht weckbar|comatose|Der Patient ist komatös.
+|zyanotisch||bläulich verfärbt durch Sauerstoffmangel|cyanotic; bluish|Die Lippen sind zyanotisch.
+|ödematös||geschwollen durch Wasser im Gewebe|oedematous; swollen|Beide Unterschenkel sind ödematös.
+|dement||an Demenz erkrankt|living with dementia; demented|Die demente Bewohnerin sucht nachts ihren Mann.
+|desorientiert||zeitlich, örtlich, situativ oder zur Person nicht orientiert|disoriented|Er ist zeitlich und örtlich desorientiert.
+|hypoton||mit niedrigem Blutdruck|hypotensive|Nach der Operation ist sie hypoton.
+|hyperton||mit hohem Blutdruck|hypertensive|Der Patient ist seit Jahren hyperton.
+|tachykard||mit schnellem Puls|tachycardic|Bei Fieber ist er tachykard.
+|bradykard||mit langsamem Puls|bradycardic|Unter dem Betablocker ist sie bradykard.
+|dyspnoisch||mit Atemnot|short of breath; dyspnoeic|Beim Treppensteigen ist er dyspnoisch.
+|kardial||das Herz betreffend|cardiac|Die Beschwerden sind wahrscheinlich kardial bedingt.
+|pulmonal||die Lunge betreffend|pulmonary|Er hat eine pulmonale Infektion.
+|renal||die Niere betreffend|renal|Die Medikamente werden renal ausgeschieden.
+|zerebral||das Gehirn betreffend|cerebral|Nach der zerebralen Blutung ist sie halbseitig gelähmt.
+|gastrointestinal||Magen und Darm betreffend|gastrointestinal|Er hat gastrointestinale Beschwerden.
+|vaskulär||die Blutgefäße betreffend|vascular|Die Demenz ist vaskulär bedingt.
+der|Apoplex|die Apoplexe|Schlaganfall; im Bericht oft als „Z. n. Apoplex“|stroke; apoplexy|Er hatte vor zwei Jahren einen Apoplex.
 
 ## vitalzeichen|📈|Vitalzeichen und Krankenbeobachtung|Vital signs and observation|Messen, beschreiben und weitergeben: Puls, Blutdruck, Atmung, Temperatur, Bewusstsein und mehr.|Measure, describe and report: pulse, blood pressure, breathing, temperature, consciousness and more.
 die|Vitalzeichen|| Grundwerte des Körpers: Puls, Blutdruck, Atmung, Temperatur, Bewusstsein (Wort nur im Plural)|vital signs|Ich messe jetzt Ihre Vitalzeichen.
@@ -89,3 +170,38 @@ der|Normwert|die Normwerte|Wert, der bei gesunden Menschen normal ist|normal val
 |stabil||gleichbleibend, ohne gefährliche Veränderungen|stable|Der Patient ist kreislaufstabil.
 die|Schmerzskala|die Schmerzskalen|Skala von 0 bis 10, mit der Patienten ihren Schmerz einschätzen|pain scale|Auf der Schmerzskala gibt sie eine 7 an.
 die|Flüssigkeitsbilanz|die Flüssigkeitsbilanzen|Vergleich von Einfuhr und Ausfuhr an Flüssigkeit|fluid balance|Die Flüssigkeitsbilanz ist negativ, sie trinkt zu wenig.
+die|Pulsqualität|die Pulsqualitäten|Eigenschaften des Pulses: Frequenz, Rhythmus und Stärke|pulse quality|Zur Pulsqualität gehört auch, ob der Puls kräftig oder schwach ist.
+|tastbar||mit den Fingern zu fühlen|palpable|Der Puls ist am Handgelenk gut tastbar.
+|fadenförmig||sehr schwacher, schneller Puls, typisch beim Schock|thready|Der Puls ist fadenförmig und kaum tastbar.
+der|Pulsdefizit|die Pulsdefizite|Unterschied zwischen Herzschlägen am Herzen und tastbarem Puls|pulse deficit|Bei Vorhofflimmern besteht ein Pulsdefizit.
+die|Blutdruckmessung|die Blutdruckmessungen|Bestimmung des Blutdrucks am Arm|blood pressure measurement|Die Blutdruckmessung erfolgt immer am gleichen Arm.
+die|Langzeitblutdruckmessung|die Langzeitblutdruckmessungen|Blutdruckmessung über 24 Stunden mit einem tragbaren Gerät|24-hour blood pressure monitoring|Für die Langzeitblutdruckmessung trägt er das Gerät bis morgen.
+der|Blutdruckabfall|die Blutdruckabfälle|plötzliches Sinken des Blutdrucks|drop in blood pressure|Beim Aufstehen kam es zu einem Blutdruckabfall.
+die|Blutdruckentgleisung|die Blutdruckentgleisungen|starker, gefährlicher Anstieg des Blutdrucks; Fachwort: hypertensive Krise|hypertensive crisis|Bei einer Blutdruckentgleisung über 200 mmHg informiere ich den Arzt.
+der|Atemrhythmus|die Atemrhythmen|Gleichmäßigkeit der Atemzüge|breathing rhythm|Der Atemrhythmus ist unregelmäßig.
+die|Atemtiefe|| wie tief ein Patient einatmet|depth of breathing|Die Atemtiefe ist flach.
+das|Atemgeräusch|die Atemgeräusche|hörbarer Ton beim Atmen, z. B. Rasseln, Pfeifen, Brodeln|breath sound|Ich höre ein brodelndes Atemgeräusch.
+|flach||mit geringer Atemtiefe|shallow|Die Atmung ist schnell und flach.
+|vertieft||mit großer Atemtiefe|deep|Bei der Ketoazidose ist die Atmung stark vertieft.
+die|Schnappatmung|| einzelne, schnappende Atemzüge kurz vor dem Atemstillstand|agonal breathing; gasping|Schnappatmung ist keine normale Atmung – sofort Reanimation beginnen.
+der|Atemstillstand|die Atemstillstände|keine Atmung mehr|respiratory arrest|Bei Atemstillstand beginne ich mit der Reanimation.
+die|Sauerstoffgabe|die Sauerstoffgaben|Verabreichen von zusätzlichem Sauerstoff|oxygen administration|Die Sauerstoffgabe erfolgt mit 2 Litern pro Minute über die Nasenbrille.
+die|Nasenbrille|die Nasenbrillen|dünner Schlauch mit zwei Spitzen für die Nase zur Sauerstoffgabe|nasal cannula|Bitte lassen Sie die Nasenbrille in der Nase.
+die|Sauerstoffmaske|die Sauerstoffmasken|Maske über Mund und Nase zur Sauerstoffgabe|oxygen mask|Bei starker Atemnot bekommt sie eine Sauerstoffmaske.
+die|Fiebermessung|die Fiebermessungen|Bestimmung der Körpertemperatur|temperature measurement|Die Fiebermessung erfolgt im Ohr.
+der|Fieberanstieg|die Fieberanstiege|Phase, in der das Fieber steigt, oft mit Frieren|rising fever|Im Fieberanstieg friert der Patient und bekommt eine warme Decke.
+die|Bewusstseinsstörung|die Bewusstseinsstörungen|eingeschränkte Wachheit oder Klarheit|impaired consciousness|Eine neue Bewusstseinsstörung melde ich sofort.
+die|Glasgow-Koma-Skala|| Punkteskala zur Einschätzung des Bewusstseins (Augen, Sprache, Motorik); Abkürzung: GCS|Glasgow Coma Scale|Auf der Glasgow-Koma-Skala hat er 13 Punkte.
+die|Pupillenreaktion|die Pupillenreaktionen|Verengung der Pupille bei Licht|pupillary reaction|Die Pupillenreaktion ist beidseits prompt.
+der|Nüchternblutzucker|| Blutzucker morgens vor dem Frühstück|fasting blood glucose|Der Nüchternblutzucker liegt bei 110 mg/dl.
+das|Blutzuckertagesprofil|die Blutzuckertagesprofile|mehrere Blutzuckermessungen über den Tag verteilt|daily blood glucose profile|Heute machen wir ein Blutzuckertagesprofil vor den Mahlzeiten.
+die|Körpergröße|die Körpergrößen|wie groß ein Mensch ist|height|Für den BMI brauche ich Körpergröße und Gewicht.
+|rosig||gesund rötlich gefärbt|pink; rosy|Die Haut ist rosig und warm.
+|blass||ohne die normale Farbe, bleich|pale|Sie ist heute sehr blass.
+|gerötet||rot verfärbt|reddened; flushed|Das Gesicht ist gerötet, er hat Fieber.
+|marmoriert||fleckig rot-bläulich, Zeichen schlechter Durchblutung|mottled|Die Beine sind marmoriert.
+|schweißig||mit Schweiß bedeckt|sweaty; clammy|Die Haut ist kalt und schweißig.
+|trocken||ohne Feuchtigkeit|dry|Haut und Schleimhäute sind trocken.
+die|Ausscheidungskontrolle|die Ausscheidungskontrollen|Beobachtung von Urin- und Stuhlmenge, Farbe und Häufigkeit|monitoring of excretion|Bei Herzinsuffizienz ist die Ausscheidungskontrolle wichtig.
+die|Monitorüberwachung|die Monitorüberwachungen|ständige Überwachung von EKG, Blutdruck und Sättigung am Monitor|continuous monitoring|Nach dem Herzinfarkt bleibt er an der Monitorüberwachung.
+der|Alarm|die Alarme|Warnsignal eines Geräts|alarm|Der Monitor gibt Alarm, die Sättigung ist auf 85 % gefallen.

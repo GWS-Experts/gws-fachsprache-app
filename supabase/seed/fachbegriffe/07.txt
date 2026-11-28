@@ -24,6 +24,46 @@ der|Pflegegrad|die Pflegegrade|Stufe von 1 bis 5, wie viel Unterstützung ein Me
 das|Assessment|die Assessments|strukturiertes Einschätzungsinstrument, z. B. für Schmerz oder Sturzrisiko|assessment tool|Das Sturzrisiko erfassen wir mit einem Assessment.
 |sachlich||neutral und genau, ohne eigene Wertung|objective; factual|Der Pflegebericht muss sachlich formuliert sein.
 die|Schweigepflicht|| Pflicht, über Patienten keine Informationen an Unbefugte weiterzugeben|confidentiality; duty of confidentiality|Wegen der Schweigepflicht gebe ich am Telefon keine Auskunft.
+das|Stammblatt|die Stammblätter|Seite der Pflegedokumentation mit den Grunddaten des Patienten|patient master record|Auf dem Stammblatt stehen Hausarzt und Angehörige.
+die|Fieberkurve|die Fieberkurven|Formular, auf dem Vitalzeichen, Medikamente und Anordnungen eingetragen werden; kurz: Kurve|vital signs chart|Den Blutdruck trage ich in die Fieberkurve ein.
+die|elektronische Patientenakte|die elektronischen Patientenakten|digitale Akte mit allen Patientendaten; Abkürzung: ePA|electronic health record|In der elektronischen Patientenakte sehe ich die letzten Laborwerte.
+der|Eintrag|die Einträge|etwas, das in die Dokumentation geschrieben wurde|entry|Jeder Eintrag braucht Datum, Uhrzeit und Handzeichen.
+die|Durchführungskontrolle|die Durchführungskontrollen|Nachweis, dass eine Maßnahme gemacht wurde|record of care delivered|Die Durchführungskontrolle zeichne ich nach jeder Lagerung ab.
+der|Leistungsnachweis|die Leistungsnachweise|Formular, auf dem erbrachte Pflegeleistungen abgezeichnet werden|care record; service record|Im Leistungsnachweis ist die Grundpflege abgezeichnet.
+der|Bewegungsplan|die Bewegungspläne|Plan, wann und wie ein Patient gelagert wird|repositioning chart|Laut Bewegungsplan ist um 14 Uhr Rückenlage dran.
+das|Bilanzblatt|die Bilanzblätter|Formular für Ein- und Ausfuhr|fluid balance chart|Im Bilanzblatt steht eine positive Bilanz von 800 ml.
+das|Wundfoto|die Wundfotos|Foto einer Wunde mit Maßband zur Verlaufskontrolle|wound photo|Das Wundfoto wird einmal pro Woche gemacht.
+das|Schmerzprotokoll|die Schmerzprotokolle|Aufzeichnung von Schmerzstärke und Maßnahmen|pain chart|Im Schmerzprotokoll steht NRS 6 um 10 Uhr.
+das|Fixierungsprotokoll|die Fixierungsprotokolle|Dokumentation jeder freiheitsentziehenden Maßnahme mit Begründung und Kontrollen|restraint record|Ohne richterliche Genehmigung und Fixierungsprotokoll keine Fixierung.
+die|Pflegediagnose|die Pflegediagnosen|Beschreibung eines Pflegeproblems in Fachsprache|nursing diagnosis|Die Pflegediagnose lautet: Sturzgefahr.
+die|Strukturierte Informationssammlung (SIS)|| Einstiegsgespräch und Risikoeinschätzung in der Langzeitpflege; Teil des Strukturmodells|structured information collection (SIS)|In der SIS beschreibt die Bewohnerin selbst, was ihr wichtig ist.
+der|Maßnahmenplan|die Maßnahmenpläne|Plan, welche Pflegemaßnahmen wann gemacht werden|care plan; action plan|Der Maßnahmenplan wird nach der Evaluation angepasst.
+die|Verlaufsdokumentation|die Verlaufsdokumentationen|fortlaufende Beschreibung, wie es dem Patienten geht|progress notes|In der Verlaufsdokumentation beschreibe ich die Veränderung.
+die|Pflegeüberleitung|die Pflegeüberleitungen|Weitergabe von Pflegeinformationen bei Verlegung oder Entlassung|nursing transfer report|Der Überleitungsbogen geht mit ins Pflegeheim.
+der|Überleitungsbogen|die Überleitungsbögen|Formular mit allen wichtigen Pflegeinformationen bei Verlegung|transfer form|Den Überleitungsbogen fülle ich vor der Verlegung aus.
+der|Arztbrief|die Arztbriefe|Brief des Arztes mit Diagnosen und Therapie, z. B. bei Entlassung|discharge letter; doctor's letter|Der Arztbrief geht an den Hausarzt.
+die|Übergabe am Bett|| Übergabe im Patientenzimmer, der Patient wird einbezogen|bedside handover|Bei der Übergabe am Bett kann der Patient selbst etwas ergänzen.
+die|Dienstübergabe|die Dienstübergaben|Übergabe an die nächste Schicht|shift handover|Bei der Dienstübergabe berichte ich über alle Patienten.
+die|Besonderheit|die Besonderheiten|etwas Ungewöhnliches, das man wissen muss|special feature; anything unusual|Gab es in der Nacht Besonderheiten?
+die|Veränderung|die Veränderungen|etwas ist anders als vorher|change|Jede Veränderung des Zustands dokumentiere ich.
+der|Allgemeinzustand|| gesamter körperlicher Zustand eines Patienten; Abkürzung: AZ|general condition|Der Allgemeinzustand ist reduziert.
+der|Zustand|die Zustände|wie es einem Patienten gerade geht|condition|Sein Zustand hat sich verschlechtert.
+die|Beobachtung|die Beobachtungen|was man gesehen, gehört oder gemessen hat|observation|Ich schreibe nur meine eigenen Beobachtungen auf.
+die|Interpretation|die Interpretationen|eigene Deutung statt sachlicher Beobachtung; in der Dokumentation vermeiden|interpretation|„Patient ist faul“ ist eine Interpretation, keine Beobachtung.
+die|Wertung|die Wertungen|persönliche Meinung, z. B. gut oder schlecht; im Bericht vermeiden|judgement; value judgement|Der Pflegebericht soll frei von Wertungen sein.
+die|Fachsprache|| Sprache eines Berufs mit Fachbegriffen|professional language; technical language|Im Pflegebericht verwende ich Fachsprache.
+die|Unterschrift|die Unterschriften|eigener Name mit der Hand geschrieben|signature|Die Anordnung braucht die Unterschrift des Arztes.
+die|telefonische Anordnung|die telefonischen Anordnungen|Anordnung des Arztes per Telefon; wird wiederholt und dokumentiert|telephone order|Die telefonische Anordnung lese ich dem Arzt noch einmal vor.
+die|Nachvollziehbarkeit|| andere können verstehen, was gemacht wurde und warum|traceability; transparency|Die Dokumentation sichert die Nachvollziehbarkeit.
+die|Dokumentationspflicht|| gesetzliche Pflicht, Pflege und Behandlung zu dokumentieren|duty to document|Wegen der Dokumentationspflicht schreibe ich alles sofort auf.
+der|Nachtrag|die Nachträge|nachträglich ergänzter Eintrag, als solcher gekennzeichnet|late entry; addendum|Ein Nachtrag wird mit dem aktuellen Datum gekennzeichnet.
+|leserlich||gut lesbar|legible|Bitte schreiben Sie leserlich.
+|zeitnah||kurz nach dem Ereignis|promptly; in a timely manner|Die Dokumentation erfolgt zeitnah.
+|eintragen (trägt ein, hat eingetragen)||in ein Formular oder eine Liste schreiben|enter; record|Ich trage den Wert in die Kurve ein.
+|ergänzen (ergänzt, hat ergänzt)||etwas hinzufügen, das fehlt|add; supplement|Möchtest du noch etwas ergänzen?
+|berichten (berichtet, hat berichtet)||mündlich oder schriftlich mitteilen, was passiert ist|report|Ich berichte über Frau Schulz in Zimmer 5.
+|weiterleiten (leitet weiter, hat weitergeleitet)||Informationen an die zuständige Person geben|pass on; forward|Ich leite die Information an den Stationsarzt weiter.
+|evaluieren (evaluiert, hat evaluiert)||prüfen, ob ein Ziel erreicht wurde|evaluate|Wir evaluieren die Pflegeplanung jede Woche.
 
 ## kommunikation|💬|Kommunikation mit Patienten und Angehörigen|Communication with patients and relatives|Wichtige Begriffe und Redemittel für Aufnahme, Aufklärung, schwierige Gespräche und Telefonate.|Key terms and phrases for admissions, explanations, difficult conversations and phone calls.
 das|Aufnahmegespräch|die Aufnahmegespräche|erstes Gespräch mit dem Patienten bei der Aufnahme|admission interview|Im Aufnahmegespräch frage ich nach Allergien und Medikamenten.
@@ -51,6 +91,39 @@ die|Sie-Form|| höfliche Anrede mit „Sie“ – im Krankenhaus gegenüber Pati
 die|Patientenaufklärung|die Patientenaufklärungen|Patienten in verständlichen Worten über Maßnahmen informieren|patient education|Bei der Patientenaufklärung verwende ich keine Fachwörter.
 die|Anleitung|die Anleitungen|Patienten oder Angehörigen zeigen, wie etwas geht, z. B. Insulin spritzen|instruction; guidance|Die Anleitung zum Insulinspritzen dauert mehrere Tage.
 die|Beratung|die Beratungen|Gespräch mit Informationen und Empfehlungen|counselling; advice|Bei der Beratung erkläre ich die Sturzprophylaxe.
+die|Begrüßung|die Begrüßungen|Grüßen am Anfang eines Gesprächs|greeting|Zur Begrüßung stelle ich mich mit Namen und Funktion vor.
+die|Vorstellung|die Vorstellungen|sich mit Namen und Beruf bekannt machen|introduction|Nach der Vorstellung frage ich nach dem Befinden.
+das|Befinden|| wie es jemandem geht|well-being; how someone feels|Wie ist Ihr Befinden heute?
+die|Gesprächsführung|| Art und Weise, ein Gespräch zu lenken|conducting a conversation|Gute Gesprächsführung braucht Zeit und Ruhe.
+die|Körpersprache|| Kommunikation durch Haltung, Gestik und Mimik|body language|Seine Körpersprache zeigt, dass er Angst hat.
+die|Mimik|| Gesichtsausdruck|facial expression|An ihrer Mimik sehe ich, dass sie Schmerzen hat.
+die|Gestik|| Bewegungen der Hände und Arme beim Sprechen|gestures|Mit Gestik kann ich mich auch ohne Sprache verständigen.
+der|Blickkontakt|die Blickkontakte|sich beim Sprechen in die Augen schauen|eye contact|Ich halte Blickkontakt und spreche ruhig.
+die|nonverbale Kommunikation|| Verständigung ohne Worte|non-verbal communication|Bei Aphasie ist nonverbale Kommunikation besonders wichtig.
+die|Ich-Botschaft|die Ich-Botschaften|Aussage über eigene Gefühle statt Vorwurf, z. B. „Ich mache mir Sorgen“|I-statement|Mit einer Ich-Botschaft bleibt das Gespräch ruhig.
+das|Paraphrasieren|| Wiederholen der Aussage des anderen mit eigenen Worten|paraphrasing|Durch Paraphrasieren zeige ich, dass ich zugehört habe.
+das|Spiegeln|| Gefühle des Gesprächspartners in Worte fassen|reflecting (feelings)|Beim Spiegeln sage ich: „Sie sind wütend, weil Sie warten mussten.“
+die|Schweigepflichtentbindung|die Schweigepflichtentbindungen|Erlaubnis des Patienten, Informationen an bestimmte Personen weiterzugeben|consent to disclose information|Ohne Schweigepflichtentbindung darf ich der Nachbarin keine Auskunft geben.
+die|Auskunft|die Auskünfte|Information auf eine Frage|information|Telefonisch geben wir keine Auskunft über Diagnosen.
+die|Kritik|die Kritiken|Äußerung, was nicht gut ist|criticism|Ich nehme die Kritik ernst und kümmere mich darum.
+der|Konflikt|die Konflikte|Streit oder Auseinandersetzung|conflict|Den Konflikt mit dem Angehörigen kläre ich in einem ruhigen Gespräch.
+die|Deeskalation|| Beruhigen einer angespannten Situation|de-escalation|Bei Aggression helfen Techniken der Deeskalation.
+die|Aggression|die Aggressionen|feindseliges, angreifendes Verhalten|aggression|Der Patient zeigt verbale Aggression.
+die|Sprachbarriere|die Sprachbarrieren|Verständigungsproblem, weil man keine gemeinsame Sprache spricht|language barrier|Wegen der Sprachbarriere holen wir einen Dolmetscher.
+die|Bildkarte|die Bildkarten|Karte mit Bildern zur Verständigung|picture card|Mit Bildkarten kann er zeigen, was er braucht.
+die|leichte Sprache|| einfache, kurze Sätze ohne Fachwörter|plain language; easy-to-read language|Ich erkläre den Ablauf in leichter Sprache.
+die|Schmerzäußerung|die Schmerzäußerungen|Zeichen, dass jemand Schmerzen hat, z. B. Stöhnen oder Grimassieren|expression of pain|Bei Demenz achte ich auf nonverbale Schmerzäußerungen.
+das|Angehörigengespräch|die Angehörigengespräche|geplantes Gespräch mit der Familie des Patienten|meeting with relatives|Das Angehörigengespräch findet morgen mit dem Arzt statt.
+das|Entlassungsgespräch|die Entlassungsgespräche|Gespräch vor der Entlassung über Medikamente, Termine und Versorgung|discharge conversation|Im Entlassungsgespräch erkläre ich den Medikamentenplan.
+die|Überbringung schlechter Nachrichten|| Mitteilen einer schweren Diagnose oder eines Todesfalls|breaking bad news|Die Überbringung schlechter Nachrichten ist Aufgabe des Arztes, die Pflege begleitet.
+die|Schulung|die Schulungen|gezieltes Lernen einer Fertigkeit, z. B. Insulin spritzen|training; instruction|Vor der Entlassung bekommt er eine Insulinschulung.
+|sich vorstellen (stellt sich vor, hat sich vorgestellt)||den eigenen Namen und die Funktion nennen|introduce oneself|Darf ich mich vorstellen? Ich bin Pflegefachkraft Anna.
+|nachvollziehen (vollzieht nach, hat nachvollzogen)||verstehen, warum jemand etwas denkt oder fühlt|understand; relate to|Ich kann gut nachvollziehen, dass Sie sich ärgern.
+|sich beschweren (beschwert sich, hat sich beschwert)||sagen, dass man unzufrieden ist|complain|Die Tochter hat sich über das Essen beschwert.
+|sich entschuldigen (entschuldigt sich, hat sich entschuldigt)||um Verzeihung bitten|apologise|Ich entschuldige mich für die Wartezeit.
+|ermutigen (ermutigt, hat ermutigt)||jemandem Mut machen|encourage|Ich ermutige sie, selbst ein paar Schritte zu gehen.
+|trösten (tröstet, hat getröstet)||jemandem in Trauer oder Sorge beistehen|comfort; console|Die Tochter weint, ich tröste sie.
+|aufklären (klärt auf, hat aufgeklärt)||über eine Behandlung und ihre Risiken informieren|inform; explain (risks)|Der Arzt hat ihn über die Risiken aufgeklärt.
 
 ## recht-organisation|⚖️|Krankenhaus, Berufe und Recht|Hospital, professions and law|Stationen, Berufsgruppen und rechtliche Grundlagen, die in der Prüfung vorkommen.|Wards, professions and legal basics that come up in the exam.
 die|Station|die Stationen|Abteilung im Krankenhaus mit Patientenzimmern|ward; unit|Ich arbeite auf der Station 3B, Innere Medizin.
@@ -82,3 +155,59 @@ die|Delegation|die Delegationen|Arzt überträgt eine Aufgabe an die Pflege, z. 
 die|Haftung|| rechtliche Verantwortung für Schäden|liability|Wer eine Aufgabe übernimmt, trägt die Durchführungsverantwortung und Haftung.
 der|Datenschutz|| Schutz persönlicher Daten vor Missbrauch|data protection|Wegen des Datenschutzes liegen keine Patientenakten offen herum.
 die|Berufsanerkennung|die Berufsanerkennungen|Verfahren, damit ein ausländischer Berufsabschluss in Deutschland gilt|recognition of professional qualifications|Für die Berufsanerkennung brauche ich das Zertifikat der Fachsprachprüfung.
+das|Krankenhaus|die Krankenhäuser|Einrichtung zur Behandlung kranker Menschen; Abkürzung: KH|hospital|Er liegt seit einer Woche im Krankenhaus.
+die|Klinik|die Kliniken|Krankenhaus oder Fachabteilung|clinic; hospital|Sie wird in eine andere Klinik verlegt.
+die|Abteilung|die Abteilungen|Bereich eines Krankenhauses für ein Fachgebiet|department|Die Abteilung für Kardiologie ist im dritten Stock.
+die|Kardiologie|| Fachgebiet für Herzerkrankungen|cardiology|Nach dem Herzinfarkt liegt er in der Kardiologie.
+die|Neurologie|| Fachgebiet für Erkrankungen von Gehirn und Nerven|neurology|Nach dem Schlaganfall wird sie in der Neurologie behandelt.
+die|Orthopädie|| Fachgebiet für Knochen, Gelenke und Muskeln|orthopaedics|Die neue Hüfte bekommt er in der Orthopädie.
+die|Onkologie|| Fachgebiet für Krebserkrankungen|oncology|In der Onkologie bekommt sie die Chemotherapie.
+die|Psychiatrie|| Fachgebiet für psychische Erkrankungen|psychiatry|Er wird in die Psychiatrie verlegt.
+die|Gynäkologie|| Frauenheilkunde|gynaecology|Die Patientin liegt in der Gynäkologie.
+die|Pädiatrie|| Kinderheilkunde|paediatrics|In der Pädiatrie sind die Eltern oft mit aufgenommen.
+die|Urologie|| Fachgebiet für Niere, Harnwege und männliche Geschlechtsorgane|urology|Wegen der Nierensteine liegt er in der Urologie.
+die|Altenpflege|| Pflege alter Menschen, z. B. im Pflegeheim|care of the elderly; geriatric care|Sie hat lange in der Altenpflege gearbeitet.
+die|Kurzzeitpflege|| vorübergehende Pflege im Heim, z. B. nach dem Krankenhaus|short-term care; respite care|Nach der Entlassung geht er für drei Wochen in die Kurzzeitpflege.
+die|Tagespflege|| Betreuung tagsüber in einer Einrichtung, nachts zu Hause|day care|Zweimal pro Woche besucht sie die Tagespflege.
+das|betreute Wohnen|| Wohnform mit eigener Wohnung und Hilfe bei Bedarf|assisted living|Seit einem Jahr lebt er im betreuten Wohnen.
+die|Pflegedienstleitung|die Pflegedienstleitungen|Leitung des gesamten Pflegedienstes; Abkürzung: PDL|director of nursing|Die Pflegedienstleitung macht die Dienstpläne.
+die|Praxisanleitung|die Praxisanleitungen|Pflegekraft, die Auszubildende und neue Kollegen anleitet|practice instructor|Die Praxisanleitung zeigt mir den Verbandwechsel.
+der|Chefarzt|die Chefärzte|leitender Arzt einer Abteilung|head physician; consultant|Der Chefarzt kommt am Montag zur Visite.
+der|Assistenzarzt|die Assistenzärzte|Arzt in der Facharztweiterbildung|junior doctor; resident|Der Assistenzarzt hat Nachtdienst.
+der|Hausarzt|die Hausärzte|Arzt für die allgemeine Versorgung in der Praxis|general practitioner (GP)|Der Arztbrief geht an den Hausarzt.
+die|medizinische Fachangestellte|die medizinischen Fachangestellten|Mitarbeiterin in einer Arztpraxis; Abkürzung: MFA|medical assistant|Die medizinische Fachangestellte vereinbart den Termin.
+der|Dienstplan|die Dienstpläne|Plan, wer wann arbeitet|duty roster|Im Dienstplan stehe ich nächste Woche im Nachtdienst.
+die|Überstunde|die Überstunden|zusätzliche Arbeitszeit|overtime|Diesen Monat habe ich zehn Überstunden.
+der|Bereitschaftsdienst|die Bereitschaftsdienste|Dienst, bei dem man bei Bedarf gerufen wird|on-call duty|Der Arzt im Bereitschaftsdienst kommt sofort.
+die|Arbeitszeit|die Arbeitszeiten|Zeit, in der man arbeitet|working hours|Die Arbeitszeit im Frühdienst ist von 6 bis 14 Uhr.
+die|Probezeit|die Probezeiten|erste Monate eines Arbeitsverhältnisses|probationary period|Die Probezeit dauert sechs Monate.
+der|Arbeitsvertrag|die Arbeitsverträge|schriftliche Vereinbarung zwischen Arbeitgeber und Arbeitnehmer|employment contract|Im Arbeitsvertrag steht die Anzahl der Urlaubstage.
+die|Anerkennung|die Anerkennungen|Bestätigung, dass ein ausländischer Abschluss gleichwertig ist|recognition (of qualifications)|Für die Anerkennung brauche ich die Fachsprachprüfung.
+die|Kenntnisprüfung|die Kenntnisprüfungen|Prüfung zum Nachweis gleichwertiger Kenntnisse für die Berufsanerkennung|knowledge test (for recognition)|Statt des Anpassungslehrgangs mache ich die Kenntnisprüfung.
+der|Anpassungslehrgang|die Anpassungslehrgänge|Lehrgang, um fehlende Kenntnisse für die Anerkennung auszugleichen|adaptation course|Der Anpassungslehrgang dauert sechs Monate.
+die|Berufserlaubnis|die Berufserlaubnisse|staatliche Erlaubnis, die Berufsbezeichnung Pflegefachfrau oder Pflegefachmann zu führen|licence to practise|Nach bestandener Prüfung bekomme ich die Berufserlaubnis.
+das|Pflegeberufegesetz|| Gesetz über die Pflegeausbildung in Deutschland|Nursing Professions Act|Das Pflegeberufegesetz regelt die vorbehaltenen Tätigkeiten.
+die|vorbehaltene Tätigkeit|die vorbehaltenen Tätigkeiten|Aufgaben, die nur Pflegefachpersonen machen dürfen, z. B. Pflegeprozess steuern|reserved activity (for registered nurses)|Die Pflegeplanung ist eine vorbehaltene Tätigkeit.
+die|Krankenversicherung|die Krankenversicherungen|Versicherung, die Behandlungskosten bezahlt|health insurance|Bitte zeigen Sie mir Ihre Karte der Krankenversicherung.
+die|Pflegeversicherung|die Pflegeversicherungen|Versicherung, die Leistungen bei Pflegebedürftigkeit bezahlt|long-term care insurance|Die Pflegeversicherung zahlt je nach Pflegegrad.
+der|Medizinische Dienst|| prüft im Auftrag der Pflegekasse z. B. den Pflegegrad; Abkürzung: MD|Medical Service (of health insurance)|Der Medizinische Dienst kommt nächste Woche zur Begutachtung.
+die|Qualitätsprüfung|die Qualitätsprüfungen|Kontrolle der Pflegequalität in einer Einrichtung|quality inspection|Bei der Qualitätsprüfung wird die Dokumentation geprüft.
+das|Qualitätsmanagement|| Maßnahmen zur Sicherung und Verbesserung der Qualität|quality management|Das Qualitätsmanagement erstellt die Standards.
+der|Pflegestandard|die Pflegestandards|verbindliche Beschreibung, wie eine Pflegemaßnahme durchgeführt wird|nursing standard; procedure|Laut Pflegestandard wird der Katheter steril gelegt.
+das|Fehlermeldesystem|die Fehlermeldesysteme|anonymes System zum Melden von Fehlern und Beinahe-Fehlern; Abkürzung: CIRS|incident reporting system|Die Verwechslung melde ich im Fehlermeldesystem.
+der|Beinahe-Fehler|die Beinahe-Fehler|Fehler, der fast passiert wäre, aber rechtzeitig bemerkt wurde|near miss|Auch einen Beinahe-Fehler melde ich.
+die|Patientensicherheit|| Schutz der Patienten vor Fehlern und Schäden|patient safety|Die Checkliste dient der Patientensicherheit.
+der|Arbeitsschutz|| Schutz der Mitarbeiter vor Unfällen und Gesundheitsschäden|occupational safety|Rückenschonendes Arbeiten gehört zum Arbeitsschutz.
+der|Arbeitsunfall|die Arbeitsunfälle|Unfall bei der Arbeit oder auf dem Arbeitsweg|accident at work|Die Nadelstichverletzung ist ein Arbeitsunfall und wird gemeldet.
+der|Betriebsarzt|die Betriebsärzte|Arzt, der für die Gesundheit der Mitarbeiter zuständig ist|occupational physician|Nach der Nadelstichverletzung gehe ich zum Betriebsarzt.
+die|Sorgfaltspflicht|| Pflicht, mit Patienten gewissenhaft und fachgerecht umzugehen|duty of care|Wer die Sorgfaltspflicht verletzt, kann haften.
+die|Remonstration|| Recht, eine Aufgabe abzulehnen, die man sich nicht zutraut oder die rechtswidrig ist|right to refuse (a delegated task)|Ich mache von meinem Recht der Remonstration Gebrauch.
+die|Durchführungsverantwortung|| Verantwortung dafür, eine Aufgabe richtig auszuführen|responsibility for carrying out a task|Bei der Injektion habe ich die Durchführungsverantwortung.
+die|Anordnungsverantwortung|| Verantwortung des Arztes für die richtige Anordnung|responsibility for the order|Der Arzt trägt die Anordnungsverantwortung.
+die|Körperverletzung|die Körperverletzungen|Straftat: Verletzung eines Menschen; auch ein Eingriff ohne Einwilligung|bodily harm; assault|Eine Operation ohne Einwilligung ist rechtlich eine Körperverletzung.
+die|Freiheitsberaubung|| Straftat: jemanden ohne rechtliche Grundlage festhalten|false imprisonment|Ein Bettgitter ohne Genehmigung kann Freiheitsberaubung sein.
+das|Betreuungsgericht|die Betreuungsgerichte|Gericht, das z. B. freiheitsentziehende Maßnahmen genehmigt|guardianship court|Das Betreuungsgericht hat die Maßnahme genehmigt.
+der|Betreuer|die Betreuer|vom Gericht bestellte Person, die rechtliche Angelegenheiten regelt|legal guardian|Der Betreuer muss der Operation zustimmen.
+der|Bevollmächtigte|die Bevollmächtigten|Person, die durch eine Vorsorgevollmacht entscheiden darf|authorised representative; proxy|Die Tochter ist Bevollmächtigte für Gesundheitsfragen.
+die|Einwilligungsfähigkeit|| Fähigkeit, die Bedeutung einer Behandlung zu verstehen und zuzustimmen|capacity to consent|Wegen der fortgeschrittenen Demenz fehlt die Einwilligungsfähigkeit.
+der|mutmaßliche Wille|| was der Patient vermutlich wollen würde, wenn er sich äußern könnte|presumed will|Der Arzt richtet sich nach dem mutmaßlichen Willen des Patienten.
